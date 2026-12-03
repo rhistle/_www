@@ -1,77 +1,132 @@
-"use client";
-
-import { m } from "motion/react";
-import Image, { type StaticImageData } from "next/image";
-import GridLines from "@/components/ui/GridLines";
+import { useTranslations } from "next-intl";
+import type { ReactNode } from "react";
+import { buttonVariants } from "@/components/ui/button";
+import { Link } from "@/i18n/navigation";
+import { delay, fadeUp, riseUp } from "@/lib/motion";
+import { type SolutionId, solutions } from "@/lib/solutions";
+import { cn } from "@/lib/utils";
 
 const PageHero = ({
-  code,
-  name,
-  tagline,
-  description,
-  gradient = "from-rhistle via-brand-700 to-brand-900",
-  image,
+	code,
+	name,
+	tagline,
+	description,
+	aside,
+	current,
 }: {
-  code: string;
-  name: string;
-  tagline: string;
-  description?: string;
-  gradient?: string;
-  image?: StaticImageData;
-}) => (
-  <section className="relative overflow-hidden bg-rhistle text-white">
-    {image ? (
-      <>
-        <Image src={image} alt="" fill sizes="100vw" loading="eager" className="object-cover" />
-        <div className="absolute inset-0 bg-linear-to-br from-brand-900/85 via-brand-700/65 to-brand-900/85" />
-      </>
-    ) : (
-      <div className={`absolute inset-0 bg-linear-to-br ${gradient}`} />
-    )}
-    <GridLines tone="onDark" />
-    <m.div
-      aria-hidden
-      initial={{ opacity: 0.15, scale: 0.8 }}
-      animate={{ opacity: 0.35, scale: 1 }}
-      transition={{ duration: 1.4, ease: "easeOut" }}
-      className="absolute -top-24 -right-24 size-96 rounded-full bg-white/20 blur-3xl"
-    />
-    <div className="relative mx-auto max-w-7xl px-8 pt-40 pb-24 md:pt-48 md:pb-32">
-      <m.p
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        className="font-semibold text-white/70 uppercase tracking-[0.18em]"
-      >
-        {name}
-      </m.p>
-      <m.h1
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.7, delay: 0.1 }}
-        className="mt-4 font-audiowide text-5xl leading-none sm:text-7xl md:text-8xl xl:text-9xl"
-      >
-        {code}
-      </m.h1>
-      <m.p
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.25 }}
-        className="mt-8 font-bold text-xl md:text-2xl"
-      >
-        {tagline}
-      </m.p>
-      {description && (
-        <m.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.35 }}
-          className="mt-4 text-white/70 md:text-lg"
-        >
-          {description}
-        </m.p>
-      )}
-    </div>
-  </section>
-);
+	code: string;
+	name: string;
+	tagline: string;
+	description?: string;
+	aside?: ReactNode;
+	current?: SolutionId;
+}) => {
+	const t = useTranslations("home.flow");
+	const self = solutions.find((s) => s.id === current);
+
+	return (
+		<section className="dark text-foreground bg-slate-900">
+			<div className="mx-auto max-w-7xl px-4 pt-36 pb-16 sm:px-8 md:pt-44 md:pb-20">
+				<div className="grid gap-10 lg:grid-cols-12 lg:items-end lg:gap-12">
+					<div className="flex flex-col gap-6 lg:col-span-7">
+						<p
+							className={cn(
+								"text-chart-1 font-mono text-sm tracking-wide md:text-base",
+								fadeUp,
+							)}
+						>
+							{name}
+						</p>
+						<h1 className="my-[-0.2em] overflow-hidden py-[0.2em]">
+							<span
+								className={cn(
+									"block leading-none",
+									current
+										? "font-audiowide text-6xl sm:text-8xl md:text-9xl"
+										: "text-6xl font-bold tracking-tight sm:text-7xl md:text-8xl",
+									riseUp,
+								)}
+								style={delay(0.1)}
+							>
+								{code}
+							</span>
+						</h1>
+						<p
+							className={cn(
+								"text-2xl font-bold text-balance break-keep md:text-3xl",
+								fadeUp,
+							)}
+							style={delay(0.3)}
+						>
+							{tagline}
+						</p>
+					</div>
+
+					{(description || aside) && (
+						<div
+							className={cn("flex flex-col gap-8 lg:col-span-5", fadeUp)}
+							style={delay(0.45)}
+						>
+							{description && (
+								<p className="text-muted-foreground text-pretty break-keep md:text-lg">
+									{description}
+								</p>
+							)}
+							{aside}
+						</div>
+					)}
+				</div>
+
+				{current && (
+					<div
+						className={cn(
+							"mt-14 flex flex-col gap-6 border-t pt-8 md:mt-20 lg:flex-row lg:items-center lg:justify-between",
+							fadeUp,
+						)}
+						style={delay(0.6)}
+					>
+						<p className="text-muted-foreground flex flex-wrap items-center gap-x-3 gap-y-2 text-sm break-keep">
+							<span className="rounded-lg border border-dashed px-3 py-1.5">
+								{t(`${current}.in.name`)}
+							</span>
+							<span
+								aria-hidden="true"
+								className="bg-chart-2 h-px w-6 sm:w-10"
+							/>
+							<span className="text-chart-1 font-semibold">{self?.name}</span>
+							<span
+								aria-hidden="true"
+								className="bg-chart-2 h-px w-6 sm:w-10"
+							/>
+							<span className="rounded-lg border border-dashed px-3 py-1.5">
+								{t(`${current}.out.name`)}
+							</span>
+						</p>
+						<nav aria-label={t("label")}>
+							<ul className="flex flex-wrap gap-2">
+								{solutions.map((s) => {
+									const isCurrent = s.id === current;
+									return (
+										<li key={s.id}>
+											<Link
+												aria-current={isCurrent ? "page" : undefined}
+												className={buttonVariants({
+													variant: isCurrent ? "default" : "secondary",
+													size: "lg",
+												})}
+												href={s.href}
+											>
+												{s.name}
+											</Link>
+										</li>
+									);
+								})}
+							</ul>
+						</nav>
+					</div>
+				)}
+			</div>
+		</section>
+	);
+};
 export default PageHero;

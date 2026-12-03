@@ -1,26 +1,39 @@
+import { Download } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { buttonClass } from "@/components/ui/buttonClass";
+import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 
 const CtaBand = ({ href, name }: { href?: string; name?: string }) => {
-  const t = useTranslations("home.cta");
+	const t = useTranslations("home.cta");
+	const message = t("message");
+	const cut = message.indexOf(", ");
+	const lead = cut < 0 ? message : message.slice(0, cut + 2);
+	const rest = cut < 0 ? "" : message.slice(cut + 2);
 
-  return (
-    <section className="border-line border-t">
-      <div className="mx-auto max-w-7xl items-center justify-between space-y-2 px-8 py-10 text-sm sm:flex md:py-15 md:text-base xl:py-20 xl:text-xl">
-        <p>{t("message")}</p>
-        <div className="space-x-2 space-y-2">
-          {href && name && (
-            <a href={href} download={t(`download.${name}`)} className={buttonClass("primary")}>
-              {t(`name.${name}`)}
-            </a>
-          )}
-          <Link href={"/contact"} className={buttonClass("primary")}>
-            {t("contact")}
-          </Link>
-        </div>
-      </div>
-    </section>
-  );
+	return (
+		<section className="dark text-foreground bg-slate-900">
+			<div className="mx-auto flex max-w-7xl flex-col gap-10 px-4 py-20 sm:px-8 md:py-28 lg:flex-row lg:items-end lg:justify-between">
+				<h2 className="max-w-3xl text-4xl leading-[1.05] font-bold tracking-tight text-balance break-keep md:text-6xl">
+					{lead}
+					{rest && <span className="text-chart-1">{rest}</span>}
+				</h2>
+				<div className="flex flex-wrap gap-3">
+					<Link className={buttonVariants()} href="/contact">
+						{t("contact")}
+					</Link>
+					{href && name && (
+						<a
+							className={buttonVariants({ variant: "secondary" })}
+							download={t(`download.${name}`)}
+							href={href}
+						>
+							<Download aria-hidden="true" data-icon="inline-start" />
+							{t(`name.${name}`)}
+						</a>
+					)}
+				</div>
+			</div>
+		</section>
+	);
 };
 export default CtaBand;

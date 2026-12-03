@@ -1,98 +1,116 @@
 "use client";
 
-import { ArrowUpRight } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useEffect, useState } from "react";
-import { Link } from "@/i18n/navigation";
+import { useRef } from "react";
+import { buttonVariants } from "@/components/ui/button";
+import {
+	NavigationMenu,
+	NavigationMenuContent,
+	NavigationMenuItem,
+	NavigationMenuLink,
+	NavigationMenuList,
+	NavigationMenuTrigger,
+	navigationMenuTriggerStyle,
+} from "@/components/ui/navigation-menu";
+import { useDarkBehind, useScrolled } from "@/hooks/use-scrolled";
+import { Link, usePathname } from "@/i18n/navigation";
+import { solutions } from "@/lib/solutions";
+import { cn } from "@/lib/utils";
 import LocaleSwitcher from "./LocaleSwitcher";
 import MobileNav from "./MobileNav";
 
 const SiteHeader = () => {
-  const t = useTranslations("header");
-  const [isScrolled, setIsScrolled] = useState(false);
+	const t = useTranslations("header");
+	const tFlow = useTranslations("home.flow");
+	const headerRef = useRef<HTMLElement>(null);
+	const pathname = usePathname();
+	const isScrolled = useScrolled(0);
+	const darkBehind = useDarkBehind(headerRef, pathname);
+	const inCompany = pathname === "/company";
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const scrollY = window.scrollY;
-      setIsScrolled(scrollY > 0);
-    };
+	return (
+		<header
+			className={cn(
+				"text-foreground fixed inset-x-0 top-0 z-30",
+				darkBehind && "dark",
+				isScrolled && "backdrop-blur-sm",
+			)}
+			ref={headerRef}
+		>
+			<div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-8 md:h-20 md:gap-6">
+				<Link
+					className="text-primary font-audiowide text-2xl sm:text-3xl"
+					href="/"
+				>
+					RHISTLE
+				</Link>
 
-    handleScroll();
+				<NavigationMenu aria-label={t("mainNav")} className="hidden md:flex">
+					<NavigationMenuList className="gap-2 lg:gap-4">
+						<NavigationMenuItem>
+							<NavigationMenuTrigger>{t("solutions")}</NavigationMenuTrigger>
+							<NavigationMenuContent>
+								<ul className="flex flex-col gap-2">
+									{solutions.map((s) => {
+										const isCurrent = pathname === s.href;
+										return (
+											<li key={s.id}>
+												<NavigationMenuLink
+													aria-current={isCurrent ? "page" : undefined}
+													closeOnClick
+													data-active={isCurrent ? "true" : undefined}
+													render={
+														<Link href={s.href}>
+															<div className="flex flex-col">
+																<p className="font-semibold">{s.name}</p>
+																<p className="text-muted-foreground">
+																	{tFlow(`${s.id}.desc`)}
+																</p>
+															</div>
+														</Link>
+													}
+												/>
+											</li>
+										);
+									})}
+								</ul>
+							</NavigationMenuContent>
+						</NavigationMenuItem>
+						<NavigationMenuItem>
+							<NavigationMenuLink
+								aria-current={inCompany ? "page" : undefined}
+								className={navigationMenuTriggerStyle()}
+								render={<Link href="/company">{t("company")}</Link>}
+							/>
+						</NavigationMenuItem>
+						<NavigationMenuItem>
+							<NavigationMenuLink
+								className={navigationMenuTriggerStyle()}
+								render={
+									<a
+										className="flex items-center"
+										href="https://tech.rhistle.com"
+										rel="noopener noreferrer"
+										target="_blank"
+									>
+										{t("blog")}
+										<span className="sr-only">{t("newTab")}</span>
+									</a>
+								}
+							/>
+						</NavigationMenuItem>
+					</NavigationMenuList>
+				</NavigationMenu>
 
-    window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, []);
-
-  return (
-    <header
-      className={`fixed z-30 w-full py-3 font-bold md:py-4 xl:py-5 ${isScrolled ? "border-line border-b bg-white" : "bg-transparent text-white"}`}
-    >
-      <nav className="mx-auto max-w-7xl px-8 text-xl">
-        <div className="hidden items-center justify-between md:flex">
-          <h1>
-            <Link
-              href="/"
-              className={`font-audiowide text-3xl ${isScrolled ? "text-rhistle" : "text-white"}`}
-            >
-              RHISTLE
-            </Link>
-          </h1>
-
-          <div className="group relative">
-            <p>{t("solutions")}</p>
-            <div className="card invisible absolute top-full left-0 z-40 flex translate-y-1 flex-col gap-2 p-4 text-base text-graphite opacity-0 shadow-raise transition group-hover:visible group-hover:translate-y-0 group-hover:opacity-100">
-              <Link href="/solutions/corecode" className="hover:text-rhistle">
-                CoreCode
-              </Link>
-              <div className="flex flex-col gap-1">
-                <p className="font-semibold text-mist text-sm">Nexumm</p>
-                <div className="flex flex-col gap-2">
-                  <Link href="/solutions/lx" className="hover:text-rhistle">
-                    LX
-                  </Link>
-                  <Link href="/solutions/vx" className="hover:text-rhistle">
-                    VX
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-          <Link href="/company">{t("company")}</Link>
-          <Link href="https://tech.rhistle.com" target="_blank" className="flex items-center">
-            {t("blog")}
-            <ArrowUpRight aria-hidden="true" />
-          </Link>
-
-          <div className="flex items-center gap-4">
-            <Link
-              href="/contact"
-              className={`rounded-md px-3 py-2 ${isScrolled ? "bg-brand-50 text-rhistle" : "bg-white/15 text-white"}`}
-            >
-              {t("contact")}
-            </Link>
-            <LocaleSwitcher />
-          </div>
-        </div>
-
-        <div className="flex items-center justify-between md:hidden">
-          <h1>
-            <Link
-              href="/"
-              className={`font-audiowide text-3xl ${isScrolled ? "text-rhistle" : "text-white"}`}
-            >
-              RHISTLE
-            </Link>
-          </h1>
-          <div className="flex items-center gap-4">
-            <MobileNav />
-            <LocaleSwitcher />
-          </div>
-        </div>
-      </nav>
-    </header>
-  );
+				<div className="flex items-center gap-1 sm:gap-2">
+					<Link className={buttonVariants()} href="/contact">
+						{t("contact")}
+					</Link>
+					<LocaleSwitcher />
+					<MobileNav />
+				</div>
+			</div>
+		</header>
+	);
 };
 export default SiteHeader;

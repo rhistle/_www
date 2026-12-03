@@ -1,113 +1,151 @@
+"use client";
+
 import { ArrowUpRight, ChevronDown, Menu } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { Button, buttonVariants } from "@/components/ui/button";
 import {
-  Sheet,
-  SheetClose,
-  SheetContent,
-  SheetDescription,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
+	Collapsible,
+	CollapsibleContent,
+	CollapsibleTrigger,
+} from "@/components/ui/collapsible";
+import {
+	Item,
+	ItemContent,
+	ItemDescription,
+	ItemTitle,
+} from "@/components/ui/item";
+import {
+	Sheet,
+	SheetClose,
+	SheetContent,
+	SheetDescription,
+	SheetHeader,
+	SheetTitle,
+	SheetTrigger,
 } from "@/components/ui/sheet";
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
+import { solutions } from "@/lib/solutions";
+import { cn } from "@/lib/utils";
+
+const linkClass = (current = false) =>
+	cn(
+		buttonVariants({ variant: current ? "secondary" : "ghost" }),
+		"w-full justify-start",
+	);
 
 const MobileNav = () => {
-  const t = useTranslations("header");
+	const t = useTranslations("header");
+	const tFlow = useTranslations("home.flow");
+	const pathname = usePathname();
+	const inSolutions = pathname.startsWith("/solutions");
+	const inCompany = pathname === "/company";
 
-  return (
-    <Sheet>
-      <SheetTrigger asChild>
-        <button type="button" className="cursor-pointer" aria-label={t("menu")}>
-          <Menu />
-        </button>
-      </SheetTrigger>
-      <SheetContent side="right" className="bg-surface text-ink">
-        <SheetHeader>
-          <SheetTitle className="sr-only">{t("menu")}</SheetTitle>
-          <SheetDescription className="sr-only">{t("menuDescription")}</SheetDescription>
-        </SheetHeader>
-        <nav className="mt-6">
-          <ul className="flex flex-col gap-6 font-medium text-ink text-lg">
-            <li>
-              <details className="group">
-                <summary className="flex w-full cursor-pointer list-none items-center justify-center gap-1 py-4 hover:bg-surface-2 hover:text-rhistle">
-                  {t("solutions")}
-                  <ChevronDown
-                    className="size-4 transition-transform group-open:rotate-180"
-                    aria-hidden="true"
-                  />
-                </summary>
-                <ul className="flex flex-col text-base">
-                  <li>
-                    <SheetClose asChild>
-                      <Link
-                        href="/solutions/corecode"
-                        className="flex w-full items-center justify-center py-3 hover:bg-surface-2 hover:text-rhistle"
-                      >
-                        CoreCode
-                      </Link>
-                    </SheetClose>
-                  </li>
-                  <li className="py-2 text-center font-semibold text-mist text-sm">Nexumm</li>
-                  <li>
-                    <SheetClose asChild>
-                      <Link
-                        href="/solutions/lx"
-                        className="flex w-full items-center justify-center py-3 hover:bg-surface-2 hover:text-rhistle"
-                      >
-                        LX
-                      </Link>
-                    </SheetClose>
-                  </li>
-                  <li>
-                    <SheetClose asChild>
-                      <Link
-                        href="/solutions/vx"
-                        className="flex w-full items-center justify-center py-3 hover:bg-surface-2 hover:text-rhistle"
-                      >
-                        VX
-                      </Link>
-                    </SheetClose>
-                  </li>
-                </ul>
-              </details>
-            </li>
-            <li>
-              <SheetClose asChild>
-                <Link
-                  href="/company"
-                  className="flex w-full items-center justify-center py-4 hover:bg-surface-2 hover:text-rhistle"
-                >
-                  {t("company")}
-                </Link>
-              </SheetClose>
-            </li>
-            <li>
-              <SheetClose asChild>
-                <Link
-                  href="https://tech.rhistle.com"
-                  target="_blank"
-                  className="flex w-full items-center justify-center py-4 hover:bg-surface-2 hover:text-rhistle"
-                >
-                  {t("blog")}
-                  <ArrowUpRight aria-hidden="true" />
-                </Link>
-              </SheetClose>
-            </li>
-            <li>
-              <SheetClose asChild>
-                <Link
-                  href="/contact"
-                  className="flex w-full items-center justify-center py-4 hover:bg-surface-2 hover:text-rhistle"
-                >
-                  {t("contact")}
-                </Link>
-              </SheetClose>
-            </li>
-          </ul>
-        </nav>
-      </SheetContent>
-    </Sheet>
-  );
+	return (
+		<Sheet>
+			<SheetTrigger
+				render={
+					<Button
+						aria-label={t("menu")}
+						className="md:hidden"
+						size="icon-lg"
+						variant="ghost"
+					/>
+				}
+			>
+				<Menu />
+			</SheetTrigger>
+			<SheetContent side="right">
+				<SheetHeader>
+					<SheetTitle className="sr-only">{t("menu")}</SheetTitle>
+					<SheetDescription className="sr-only">
+						{t("menuDescription")}
+					</SheetDescription>
+				</SheetHeader>
+				<nav aria-label={t("mainNav")} className="px-4">
+					<ul className="flex flex-col gap-1">
+						<li>
+							<Collapsible defaultOpen={inSolutions}>
+								<CollapsibleTrigger
+									render={
+										<Button
+											className="w-full justify-start"
+											size="lg"
+											variant={inSolutions ? "secondary" : "ghost"}
+										/>
+									}
+								>
+									{t("solutions")}
+									<ChevronDown
+										className="ms-auto transition-transform group-data-panel-open/button:rotate-180"
+										data-icon="inline-end"
+									/>
+								</CollapsibleTrigger>
+								<CollapsibleContent>
+									<ul className="flex flex-col gap-1 pt-1">
+										{solutions.map((s) => {
+											const isCurrent = pathname === s.href;
+											return (
+												<li key={s.id}>
+													<SheetClose
+														nativeButton={false}
+														render={
+															<Item
+																aria-current={isCurrent ? "page" : undefined}
+																render={<Link href={s.href} />}
+																size="sm"
+																variant={isCurrent ? "muted" : "default"}
+															/>
+														}
+													>
+														<ItemContent>
+															<ItemTitle>{s.name}</ItemTitle>
+															<ItemDescription>
+																{tFlow(`${s.id}.desc`)}
+															</ItemDescription>
+														</ItemContent>
+													</SheetClose>
+												</li>
+											);
+										})}
+									</ul>
+								</CollapsibleContent>
+							</Collapsible>
+						</li>
+						<li>
+							<SheetClose
+								nativeButton={false}
+								render={
+									<Link
+										aria-current={inCompany ? "page" : undefined}
+										className={linkClass(inCompany)}
+										href="/company"
+									/>
+								}
+							>
+								{t("company")}
+							</SheetClose>
+						</li>
+						<li>
+							<SheetClose
+								nativeButton={false}
+								render={
+									<a
+										className={linkClass()}
+										href="https://tech.rhistle.com"
+										rel="noopener noreferrer"
+										target="_blank"
+									/>
+								}
+							>
+								{t("blog")}
+								<ArrowUpRight aria-hidden="true" data-icon="inline-end" />
+								<span className="sr-only">{t("newTab")}</span>
+							</SheetClose>
+						</li>
+					</ul>
+				</nav>
+			</SheetContent>
+		</Sheet>
+	);
 };
 export default MobileNav;

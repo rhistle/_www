@@ -1,9 +1,7 @@
-"use client";
-
 import Image from "next/image";
 import { useTranslations } from "next-intl";
-import Reveal from "@/components/motion/Reveal";
-import Eyebrow from "@/components/ui/Eyebrow";
+import PageSection from "@/components/layout/PageSection";
+import SectionHeading from "@/components/sections/SectionHeading";
 import hyundaiAutoeverImg from "@/public/image/hyundaiAutoever.png";
 import kpmgImg from "@/public/image/kpmg.png";
 import lgCNSImg from "@/public/image/lgCNS.png";
@@ -14,41 +12,43 @@ import skCnCImg from "@/public/image/skCnC.png";
 import thiraImg from "@/public/image/thira.png";
 
 const partners = [
-  { name: "hyundaiAutoever", image: hyundaiAutoeverImg },
-  { name: "lgCNS", image: lgCNSImg },
-  { name: "poscoICT", image: poscoICTImg },
-  { name: "samsungSDS", image: samsungSDSImg },
-  { name: "skCnC", image: skCnCImg },
-  { name: "thira", image: thiraImg },
-  { name: "kpmg", image: kpmgImg },
-  { name: "pwc", image: pwcImg },
+	{ name: "Hyundai AutoEver", image: hyundaiAutoeverImg },
+	{ name: "LG CNS", image: lgCNSImg },
+	{ name: "POSCO ICT", image: poscoICTImg },
+	{ name: "Samsung SDS", image: samsungSDSImg },
+	{ name: "SK C&C", image: skCnCImg },
+	{ name: "THIRA", image: thiraImg },
+	{ name: "KPMG", image: kpmgImg },
+	{ name: "PwC", image: pwcImg },
 ];
 
 const PartnerGrid = () => {
-  const t = useTranslations("home");
+	const t = useTranslations("home");
 
-  return (
-    <section className="container-page section">
-      <Eyebrow>Partners</Eyebrow>
-      <h2 className="break-keep font-bold text-h1">{t("partners")}</h2>
+	return (
+		<PageSection className="grid gap-12 lg:grid-cols-12 lg:items-start">
+			<SectionHeading className="lg:col-span-4" title={t("partners")} />
 
-      <ul className="mt-16 grid grid-cols-2 place-items-center gap-12 md:grid-cols-4">
-        {partners.map((partner, i) => (
-          <li key={partner.name} className="relative h-30 w-30 md:h-40 md:w-40 xl:h-50 xl:w-50">
-            <Reveal delay={i * 0.06} className="absolute inset-0">
-              <Image
-                src={partner.image}
-                alt={`${partner.name} 로고`}
-                fill
-                sizes="(min-width: 1280px) 200px, (min-width: 768px) 160px, 120px"
-                className="object-contain grayscale transition hover:grayscale-0"
-              />
-            </Reveal>
-          </li>
-        ))}
-      </ul>
-    </section>
-  );
+			<ul className="grid grid-cols-2 border-s border-t sm:grid-cols-4 lg:col-span-8">
+				{partners.map((partner) => (
+					<li
+						className="flex h-24 items-center justify-center border-e border-b px-6 md:h-32"
+						key={partner.name}
+					>
+						<div className="relative h-10 w-full max-w-36 md:h-12">
+							<Image
+								alt={t("partnerAlt", { name: partner.name })}
+								className="object-contain grayscale transition hover:grayscale-0 motion-reduce:transition-none"
+								fill
+								sizes="144px"
+								src={partner.image}
+							/>
+						</div>
+					</li>
+				))}
+			</ul>
+		</PageSection>
+	);
 };
 
 export default PartnerGrid;

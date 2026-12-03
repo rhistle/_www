@@ -1,70 +1,60 @@
 "use client";
 
 import { Globe } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useLocale, useTranslations } from "next-intl";
+import { Button } from "@/components/ui/button";
+import {
+	DropdownMenu,
+	DropdownMenuContent,
+	DropdownMenuGroup,
+	DropdownMenuRadioGroup,
+	DropdownMenuRadioItem,
+	DropdownMenuTrigger,
+} from "@/components/ui/dropdown-menu";
 import { usePathname, useRouter } from "@/i18n/navigation";
 
+const locales = [
+	{ value: "ko", label: "한국어" },
+	{ value: "en", label: "English" },
+] as const;
+
 const LocaleSwitcher = () => {
-  const [isOpen, setIsOpen] = useState(false);
-  const dropdownRef = useRef<HTMLDivElement>(null); // 외부 클릭 감지용
-  const pathName = usePathname();
-  const router = useRouter();
+	const t = useTranslations("header");
+	const locale = useLocale();
+	const pathname = usePathname();
+	const router = useRouter();
 
-  useEffect(() => {
-    const handleClickOutside = (event: MouseEvent) => {
-      const target = event.target;
-
-      if (dropdownRef.current && target instanceof Node && !dropdownRef.current.contains(target)) {
-        setIsOpen(false);
-      }
-    };
-
-    window.addEventListener("mousedown", handleClickOutside);
-
-    return () => {
-      window.removeEventListener("mousedown", handleClickOutside);
-    };
-  }, []);
-
-  const handleLocaleChange = (nextLocale: string) => {
-    router.replace(pathName, { locale: nextLocale });
-    setIsOpen(false);
-  };
-
-  return (
-    <div ref={dropdownRef} className="relative">
-      <button
-        type="button"
-        onClick={() => setIsOpen(!isOpen)}
-        aria-label="Language"
-        aria-expanded={isOpen}
-        className="flex cursor-pointer items-center justify-center"
-      >
-        <Globe aria-hidden="true" />
-      </button>
-      {isOpen && (
-        <ul className="card absolute left-1/2 z-50 mt-2 flex min-w-24 -translate-x-1/2 flex-col p-1 text-base text-graphite shadow-raise">
-          <li>
-            <button
-              type="button"
-              onClick={() => handleLocaleChange("ko")}
-              className="w-full cursor-pointer rounded-sm px-4 py-2 text-center hover:bg-surface-2 hover:text-rhistle"
-            >
-              KOR
-            </button>
-          </li>
-          <li>
-            <button
-              type="button"
-              onClick={() => handleLocaleChange("en")}
-              className="w-full cursor-pointer rounded-sm px-4 py-2 text-center hover:bg-surface-2 hover:text-rhistle"
-            >
-              ENG
-            </button>
-          </li>
-        </ul>
-      )}
-    </div>
-  );
+	return (
+		<DropdownMenu>
+			<DropdownMenuTrigger
+				render={
+					<Button aria-label={t("language")} variant="ghost">
+						<Globe />
+					</Button>
+				}
+			/>
+			<DropdownMenuContent>
+				<DropdownMenuGroup>
+					<DropdownMenuRadioGroup
+						onValueChange={(next: string) =>
+							router.replace(pathname, { locale: next })
+						}
+						value={locale}
+					>
+						{locales.map(({ value, label }) => (
+							<DropdownMenuRadioItem
+								closeOnClick
+								key={value}
+								lang={value}
+								value={value}
+							>
+								{label}
+							</DropdownMenuRadioItem>
+						))}
+					</DropdownMenuRadioGroup>
+				</DropdownMenuGroup>
+			</DropdownMenuContent>
+		</DropdownMenu>
+	);
 };
 export default LocaleSwitcher;
