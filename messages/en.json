@@ -5,17 +5,28 @@
     "contact": "Contact",
     "blog": "Blog",
     "menu": "Full menu",
-    "menuDescription": "Site navigation menu."
+    "menuDescription": "Site navigation menu.",
+    "mainNav": "Main navigation",
+    "language": "Select language",
+    "newTab": "(opens in a new tab)",
+    "scrollTop": "Back to top"
   },
   "home": {
     "description": "RHISTLE, an IT expert dedicated to enriching customer value through smart and impactful technology.",
     "hero": {
       "title": "RHISTLE delivers exceptional value to customers through premier IT services",
-      "subtitle": "Challenge Limits, Benefit All."
+      "subtitle": "Challenge Limits, Benefit All.",
+      "play": "Play background video",
+      "pause": "Pause background video"
     },
     "stats": {
       "first": "Proving Our Journey",
-      "second": "in Numbers"
+      "second": "in Numbers",
+      "items": {
+        "deployed": "Solutions Deployed",
+        "customers": "Customers",
+        "projects": "Projects Completed"
+      }
     },
     "business": {
       "title": "Digital Transformation Success Stories",
@@ -64,7 +75,7 @@
           "Improved preventive operation efficiency through integrated data monitoring and analysis"
         ],
         "benefits": [
-          "Saved 7.6 billion KRW annually in operational costs",
+          "Saved 5 billion KRW annually in operational costs",
           "Enhanced operational efficiency by 50%"
         ]
       },
@@ -96,7 +107,7 @@
     },
     "partners": "Innovation Partners",
     "cta": {
-      "message": "Achieve successful digital transformation with RHISTLE",
+      "message": "Successful digital transformation, together with RHISTLE.",
       "name": {
         "company": "Company Brochure",
         "corecode": "CoreCode Brochure",
@@ -110,6 +121,38 @@
         "nexummVx": "Nexumm_VX_Brochure_RHISTLE_Co.,Ltd.pdf"
       },
       "contact": "Contact Us"
+    },
+    "scrollDown": "Scroll down",
+    "partnerAlt": "{name} logo",
+    "flow": {
+      "label": "Solution flow",
+      "corecode": {
+        "desc": "Data interface",
+        "in": {
+          "name": "Equipment · systems"
+        },
+        "out": {
+          "name": "MES · ERP"
+        }
+      },
+      "lx": {
+        "desc": "AI logistics application platform",
+        "in": {
+          "name": "Receiving · putaway"
+        },
+        "out": {
+          "name": "Inventory · shipping"
+        }
+      },
+      "vx": {
+        "desc": "AI digital twin platform",
+        "in": {
+          "name": "Equipment · safety"
+        },
+        "out": {
+          "name": "Monitoring"
+        }
+      }
     }
   },
   "company": {
@@ -119,95 +162,232 @@
       "name": "Company",
       "tagline": "Leading digital innovation through data and technology"
     },
-    "intro": {
-      "line1": "is built on deep data technology expertise,",
-      "line2": "from the manufacturing floor to integrated logistics,",
-      "line3": "driving value across every customer touchpoint and operational layer —",
-      "line4": "a Digital Transformation (DX) specialist",
-      "line5": "that delivers.",
-      "sub": "Backed by proven solutions and advanced technical capabilities,",
-      "sub2": "we are committed to delivering the best in IT services."
-    },
-    "industry": {
-      "eyebrow": "Industry Served",
-      "heading1": "Partnering with diverse",
-      "heading2": "manufacturing industries on their digital journey",
-      "keyFocus": "Key Focus",
-      "serviceScope": "Service Scope",
-      "semiconductor": {
-        "title": "Semiconductor & Display",
-        "engTitle": "Semiconductor & Display",
-        "focus": "High-volume, high-variety, high-velocity data processing with safety and environmental management",
-        "projects": [
-          "Smart factory equipment automation",
-          "Equipment engineering data integration",
-          "Integrated environmental & safety disaster monitoring"
-        ]
-      },
-      "battery": {
-        "title": "Secondary Battery",
-        "engTitle": "Secondary Battery",
-        "focus": "Capital-intensive, large-scale equipment processes with enhanced data analytics",
-        "projects": [
-          "Manufacturing IoT platform deployment",
-          "Equipment integration system build-out",
-          "Gas leak and utility integrated monitoring"
-        ]
-      },
-      "bio": {
-        "title": "Bio & Food",
-        "engTitle": "Bio & Food",
-        "focus": "GMP and CSV compliance with batch production process optimization",
-        "projects": [
-          "Smart factory equipment automation",
-          "WMS (Warehouse Management System) implementation",
-          "Integrated wastewater treatment system build-out"
-        ]
-      },
-      "automotive": {
-        "title": "Automotive & Steel",
-        "engTitle": "Automotive & Steel",
-        "focus": "Assembly operations, supplier collaboration, and multi-interface environment support",
-        "projects": [
-          "Global automotive electronics inspection system",
-          "Supplier component quality data integration",
-          "Equipment integration system build-out"
-        ]
-      },
-      "general": {
-        "title": "General Mfg & Public",
-        "engTitle": "General Mfg & Public",
-        "focus": "Safety and environmental system advancement with enterprise-wide integrated system deployment",
-        "projects": [
-          "Smart factory consulting",
-          "FEMS/ERP data integration system build-out",
-          "Enterprise-wide system optimization"
-        ]
-      }
+    "overview": {
+      "lead": "Built on deep data technology expertise,",
+      "statement": "RHISTLE drives value from the manufacturing floor to integrated logistics, customer touchpoints, and everyday operations as a ",
+      "highlight": "digital transformation (DX) specialist",
+      "end": ".",
+      "outline": [
+        "Smart factory consulting across semiconductors, displays, bio-pharma, and other manufacturing sectors",
+        "Experience and good practices from a wide range of IT-driven digital transformation projects",
+        "Software products that put the latest IT to work on a foundation of data technology"
+      ],
+      "facts": [
+        {
+          "label": "Founded",
+          "value": "2005"
+        },
+        {
+          "label": "Headquarters",
+          "value": "Seoul, Korea"
+        },
+        {
+          "label": "CEO",
+          "value": "Kyungsik Kim"
+        },
+        {
+          "label": "Industry",
+          "value": "Information technology"
+        }
+      ],
+      "stats": [
+        {
+          "value": "400",
+          "suffix": "+",
+          "label": "Solutions deployed"
+        },
+        {
+          "value": "220",
+          "suffix": "+",
+          "label": "Projects"
+        },
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Customers"
+        },
+        {
+          "value": "8",
+          "suffix": "+",
+          "label": "Partners"
+        }
+      ]
     },
     "values": {
-      "eyebrow": "Company Values",
-      "heading": "The future RHISTLE strives toward",
+      "title": "Beneficial and wise",
+      "description": "Guided by value that benefits everyone, we aim to lead digital innovation through technology and agile execution.",
       "vision": {
-        "text": "\"The leader of digital innovation, evolving through data and technology\""
+        "label": "Vision",
+        "text": "The leader of digital innovation, evolving through data and technology"
       },
       "mission": {
-        "text": "\"Through data integration and intelligent systems, we create meaningful change for our customers, industries, and the world.\""
+        "label": "Mission",
+        "text": "Create beneficial change for customers, industries, and the world through data integration and intelligent technology"
       },
-      "coreValues": {
-        "expertise": {
-          "subtitle": "Expertise",
-          "description": "We deliver best-in-class IT services backed by proven solutions and advanced technical capabilities."
-        },
-        "agility": {
-          "subtitle": "Agility",
-          "description": "We respond swiftly to a changing landscape, leading execution-driven innovation."
-        },
-        "humanCentric": {
-          "subtitle": "Human-Centric",
-          "description": "Under the ethos of 'beneficial and wise,' we pursue technology that serves people."
-        }
+      "core": {
+        "label": "Values",
+        "items": [
+          "Human First",
+          "Technology Innovation",
+          "Business Agility"
+        ],
+        "text": "We put people first, innovate with technology, and execute with agility to create value that benefits everyone."
       }
+    },
+    "products": {
+      "title": "Products",
+      "description": "We supply CoreCode Suite for data integration and Nexumm, an AI-based platform for digital transformation in manufacturing and logistics.",
+      "link": "Learn more",
+      "items": [
+        {
+          "id": "corecode",
+          "name": "CoreCode Suite",
+          "desc": "A data integration product for building, changing, testing, and running links between manufacturing equipment and IT systems through modeling."
+        },
+        {
+          "id": "lx",
+          "name": "Nexumm LX",
+          "desc": "An AI logistics application platform that runs WMS, WES, and other logistics applications on one platform."
+        },
+        {
+          "id": "vx",
+          "name": "Nexumm VX",
+          "desc": "An AI digital twin platform that monitors and visualizes equipment and safety data in real time."
+        }
+      ],
+      "nexumm": "Nexumm stands for Next Momentum to Move."
+    },
+    "services": {
+      "title": "Services",
+      "description": "Consulting, application development, solution engineering, and maintenance tailored to each customer.",
+      "items": [
+        {
+          "name": "Consulting",
+          "meta": "Consulting Services",
+          "items": [
+            "Smart factory consulting",
+            "Interface and integration consulting"
+          ]
+        },
+        {
+          "name": "Application development",
+          "meta": "Application Development",
+          "items": [
+            "Smart factory applications (MES, EAP, and more)",
+            "Environment, safety, and integrated monitoring systems"
+          ]
+        },
+        {
+          "name": "Solution engineering",
+          "meta": "Solution Engineering",
+          "items": [
+            "Intelligent systems built on our products",
+            "Custom development"
+          ]
+        },
+        {
+          "name": "Operations & maintenance",
+          "meta": "Solution/Apps Maintenance",
+          "items": [
+            "Solution and application operations",
+            "Product maintenance"
+          ]
+        }
+      ]
+    },
+    "industry": {
+      "title": "Partnering in digital transformation across manufacturing",
+      "description": "Solutions and services for semiconductors and displays, batteries, bio-pharma, automotive and steel, general manufacturing, and the public sector.",
+      "traitsLabel": "Characteristics",
+      "projectsLabel": "Projects",
+      "items": [
+        {
+          "name": "Semiconductor & display",
+          "en": "Semiconductor & Display",
+          "traits": [
+            "High-volume, high-variety, high-velocity data",
+            "Safety and environment"
+          ],
+          "projects": [
+            "Integrated environment and safety monitoring",
+            "Gas leak monitoring",
+            "Integrated utility monitoring",
+            "Smart factory equipment automation"
+          ]
+        },
+        {
+          "name": "Batteries",
+          "en": "Secondary Battery",
+          "traits": [
+            "Batch and assembly production",
+            "Safety and environment"
+          ],
+          "projects": [
+            "Smart factory equipment automation",
+            "Equipment engineering data integration"
+          ]
+        },
+        {
+          "name": "Bio-pharma & food",
+          "en": "Bio-pharma & Food",
+          "traits": [
+            "GMP and CSV (computer system validation)",
+            "Many interface methods"
+          ],
+          "projects": [
+            "Smart factory consulting",
+            "WMS implementation",
+            "Equipment integration systems",
+            "FEMS and ERP data integration"
+          ]
+        },
+        {
+          "name": "Automotive & steel",
+          "en": "Automotive & Steel",
+          "traits": [
+            "Sustainability and stronger data analytics",
+            "Capital-intensive, equipment-centric"
+          ],
+          "projects": [
+            "Manufacturing IoT platform",
+            "Equipment integration systems",
+            "Global electrical inspection system"
+          ]
+        },
+        {
+          "name": "General manufacturing & public",
+          "en": "General Manufacturing & Public",
+          "traits": [
+            "Simple assembly",
+            "Production with suppliers"
+          ],
+          "projects": [
+            "Supplier part quality data integration",
+            "Integrated wastewater treatment system"
+          ]
+        }
+      ]
+    },
+    "awards": {
+      "title": "Certifications & patents",
+      "items": [
+        {
+          "year": "2006",
+          "name": "Selected as an excellent technology company"
+        },
+        {
+          "year": "2006",
+          "name": "GS certification for CoreCode Suite and CoreCode XStore"
+        },
+        {
+          "year": "2007",
+          "name": "Patent: integrated interface device"
+        },
+        {
+          "year": "2016",
+          "name": "Minister's award for contributions to the IoT industry"
+        }
+      ]
     }
   },
   "history": {
@@ -340,7 +520,33 @@
     },
     "intro": {
       "description": "We are committed to ensuring RHISTLE's technology delivers meaningful value to your business.",
-      "address": "2F Hyunsan Bldg, 160 Baumoe-ro, Seocho-gu, Seoul, Korea"
+      "address": "2F Hyunsan Bldg, 160 Baumoe-ro, Seocho-gu, Seoul, Korea",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "addressLabel": "Address",
+      "title": "Tell us what you're working on",
+      "formTitle": "Send an inquiry",
+      "next": {
+        "title": "What happens next",
+        "steps": [
+          {
+            "name": "Received",
+            "desc": "We receive your inquiry by form or email."
+          },
+          {
+            "name": "Review",
+            "desc": "The right person on our team reviews it."
+          },
+          {
+            "name": "Reply",
+            "desc": "We answer at the email address you left."
+          }
+        ]
+      },
+      "brochures": {
+        "title": "Read a brochure first",
+        "description": "Download our solution and company brochures as PDFs."
+      }
     },
     "form": {
       "name": "Name",
@@ -359,10 +565,14 @@
         "name": "Name is required.",
         "company": "Company is required.",
         "email": "Please enter a valid email address.",
-        "content": "Please enter at least 10 characters."
+        "content": "Please enter at least 10 characters.",
+        "nameMax": "Name must be 20 characters or fewer.",
+        "category": "Please select an inquiry type."
       },
       "success": "Your inquiry has been sent successfully.",
-      "sendFail": "Failed to send your message. Please try again shortly."
+      "sendFail": "Failed to send your message. Please try again shortly.",
+      "category": "Inquiry type",
+      "content": "Message"
     }
   },
   "corecode": {
@@ -373,468 +583,1080 @@
       "tagline": "Connecting dispersed data into a single, unified flow",
       "description": "An integrated Low-Code data interface solution that collects and connects data from diverse equipment and systems in real time."
     },
-    "overview": {
-      "eyebrow": "Overview",
-      "p1": "In the Industry 4.0 era, data is a core enterprise asset and effective data collection and management are critical success factors. Yet manufacturing environments face significant constraints when it comes to gathering and managing data for continuous innovation.",
-      "p2": "CoreCode provides a unified environment that makes it easy and fast to develop, modify, and operate Low-Code IoT data integration and storage."
-    },
-    "highlights": {
-      "eyebrow": "Highlights",
+    "compare": {
+      "title": "One interface for every way equipment connects",
+      "description": "Manufacturing sites run on a mix of communication standards and protocols, and every equipment or sensor vendor connects differently. CoreCode is a low-code environment for building, changing, and operating IoT data integration and storage quickly.",
+      "before": "Limits of site data integration",
+      "after": "CoreCode",
       "items": [
         {
-          "title": "Standards-Based Architecture",
-          "details": [
-            "Support for standard communication protocols (OPC, Modbus, Ethernet/IP, and more)",
-            "Industry-standard data schema support"
+          "before": "Mixed standards and protocols",
+          "beforeDesc": "PLCs, DCS/SCADA, inspection and metrology tools, sensors, and devices each speak a different standard.",
+          "after": "100+ standard adaptors",
+          "afterDesc": "Connects standard protocols such as OPC, Modbus, and Ethernet/IP plus major PLCs, sensors, databases, and files out of the box."
+        },
+        {
+          "before": "Vendor-specific integration",
+          "beforeDesc": "A new equipment or sensor vendor means a new integration method, and dependence on specific developers.",
+          "after": "Vendor-independent",
+          "afterDesc": "Build and run integrations independent of equipment vendors and individual developers."
+        },
+        {
+          "before": "Development and maintenance burden",
+          "beforeDesc": "Hand-coded integration programs take time and money to build and maintain.",
+          "after": "Low-code development",
+          "afterDesc": "Model-based development and a Visual Debugger let you build and test without code."
+        },
+        {
+          "before": "Slow to change",
+          "beforeDesc": "Every new machine or process change means rebuilding interfaces.",
+          "after": "Fast to change",
+          "afterDesc": "Change the model, not the code, to keep up with new, replaced, or modified equipment."
+        }
+      ]
+    },
+    "keyFeatures": {
+      "title": "Fast to build, never stops, easy to change",
+      "items": [
+        {
+          "name": "Productivity",
+          "meta": "Speedy",
+          "items": [
+            "Model-based (low-code) tools and a Visual Debugger",
+            "Field-proven interfaces and built-in components",
+            "APIs for custom components"
           ]
         },
         {
-          "title": "Rich Data Integration Asset Library",
-          "details": [
-            "100+ Adaptor types (PLC, Sensors, Files, DB, and more)",
-            "Proven integration technology and deep domain know-how"
+          "name": "Stability",
+          "meta": "Stable",
+          "items": [
+            "Guaranteed high-speed throughput for large data volumes",
+            "Customer-verified 100% uptime and high availability through redundancy",
+            "Built-in system monitoring and operations utilities"
           ]
         },
         {
-          "title": "High-Efficiency Development & High-Performance Operations",
-          "details": [
-            "Low-Code development with visual debugging",
-            "High-performance 3V (Volume, Variety, Velocity) data processing"
+          "name": "Flexibility",
+          "meta": "Flexible",
+          "items": [
+            "Multiple architectures for diverse equipment and sensors",
+            "Independent of equipment vendors and developers",
+            "Fast response to new and changed equipment"
           ]
         }
       ]
     },
-    "functionalityBadge": "Functionality",
-    "functionalityItems": [
-      "Equipment connectivity & data integration",
-      "Model-based development & visual debugging",
-      "System operation monitoring & anomaly tracking",
-      "System operations management"
-    ],
-    "keyFeatures": {
-      "eyebrow": "Key Features",
-      "desc": "Modeling (Low-Code)-based development delivers high productivity, while the engine handles large-scale data quickly and reliably — giving you the flexibility to adapt as your integration landscape evolves."
+    "components": {
+      "title": "Five components from development to operations",
+      "description": "Supports every stage of an integration system: development, testing, deployment, operations, and monitoring.",
+      "items": [
+        {
+          "name": "Industrial standard adaptors",
+          "summary": "Standard adaptors connect equipment, PLCs, and DCS directly, so adding, replacing, or upgrading equipment goes through a standard interface.",
+          "items": [
+            "Adaptors for PLC and industry protocols, systems, communication, databases, bio-pharma equipment, and safety sensors",
+            "File format definition tool to parse files without writing parsers"
+          ]
+        },
+        {
+          "name": "Integrated development environment",
+          "summary": "Model-based development and testing in one environment.",
+          "items": [
+            "Modeler: drag-and-drop integration modeling with SQL and script editors",
+            "Visual Debugger: see data change inside and between components",
+            "Tag Manager: add, edit, and query tags with address and type validation, scaling, and virtual tags",
+            "Deploy & Release: ship verified adaptors to production without mistakes"
+          ]
+        },
+        {
+          "name": "Processing engine",
+          "summary": "Runs collection, processing, and delivery of integration data reliably.",
+          "items": [
+            "Runtime, resource, and transaction management with logging",
+            "Message routing, guaranteed delivery, and data encryption",
+            "Support for a wide range of standard protocols"
+          ]
+        },
+        {
+          "name": "Remote agent",
+          "summary": "Installed on production, inspection, and metrology PCs to integrate data, including direct links to supplier equipment.",
+          "items": [
+            "Runs as a compact middleware engine linked to the server",
+            "Remote adaptor operation and maintenance",
+            "Logs every message exchanged with equipment"
+          ]
+        },
+        {
+          "name": "System operations",
+          "summary": "Recovers from failures on its own and manages operations from one screen.",
+          "items": [
+            "Scheduler restarts failed adaptors automatically (e.g. every 5 seconds)",
+            "Notifications by error level and stored exception details",
+            "In-house server redundancy (active / stand-by) for high availability",
+            "Real-time monitoring of server resources, adaptors, and logs, with processing reports"
+          ]
+        }
+      ]
+    },
+    "adaptors": {
+      "title": "100+ adaptors, ready to connect",
+      "description": "Supports international industrial protocols and major PLCs, databases, message servers, bio-pharma equipment, and safety devices.",
+      "tabs": [
+        {
+          "id": "plc",
+          "tab": "PLC & standards",
+          "rows": [
+            {
+              "name": "Standards",
+              "desc": "OPC DA 1.0 · 2.0 · 3.0, OPC UA, Modbus RTU/ASCII, Modbus Ethernet, Ethernet/IP, BACnet/IP, DDE"
+            },
+            {
+              "name": "Mitsubishi",
+              "desc": "Melsec A Series, Melsec Q Series"
+            },
+            {
+              "name": "Siemens",
+              "desc": "S5 Series, S7 Series"
+            },
+            {
+              "name": "Rockwell",
+              "desc": "ControlLogix Series"
+            },
+            {
+              "name": "Omron",
+              "desc": "C, CV, CVM, CS, CJ Series"
+            },
+            {
+              "name": "LS Electric",
+              "desc": "Master-K Series, Glofa Series"
+            },
+            {
+              "name": "Others",
+              "desc": "Fuji Micrex-SX, GE PLC, Yaskawa Memobus, Honeywell Midas, Notifier, Stratos, VESDA, Simplex, and about 60 devices in total"
+            }
+          ]
+        },
+        {
+          "id": "system",
+          "tab": "Systems & DB",
+          "rows": [
+            {
+              "name": "General",
+              "desc": "Directory, File (parse files with the format definition tool, no parser code)"
+            },
+            {
+              "name": "Communication",
+              "desc": "HTTP, FTP, Socket, SMTP, SOAP, RS-232/422/485"
+            },
+            {
+              "name": "Database",
+              "desc": "Oracle, MS SQL Server, MySQL, MongoDB, ParStream, Sybase, IBM DB2, Paradox, Machbase"
+            },
+            {
+              "name": "Message Server",
+              "desc": "Tibco Rendezvous, Highway101, MQTT, Kafka"
+            },
+            {
+              "name": "JMS Provider",
+              "desc": "JoramMQ, IBM WebSphere MQ, FioranoMQ, SonicMQ"
+            }
+          ]
+        },
+        {
+          "id": "bio",
+          "tab": "Bio-pharma",
+          "rows": [
+            {
+              "name": "Industry Standards",
+              "desc": "OPC DA 1.0 · 2.0 · 3.0, OPC UA, SICS, ASTM, LIS2, Modbus RTU/ASCII, Modbus Ethernet"
+            },
+            {
+              "name": "Bio-pharma Equipment",
+              "desc": "GE Healthcare Chromatography Skid, Pall/Millipore UF/DF Skid, AT Virus Filter Skid, Lyophilizer, Advanced Instruments Osmometer, Beckman Coulter Vi-Cell XR, Siemens RAPIDPoint 500, Roche Cobas b221 · Cedex Bio"
+            },
+            {
+              "name": "Balance & Meter",
+              "desc": "Sartorius, Minebea Intec, Mettler Toledo, and CAS balances; Mettler Toledo pH meter"
+            }
+          ]
+        },
+        {
+          "id": "safety",
+          "tab": "Safety & sensors",
+          "rows": [
+            {
+              "name": "Detectors",
+              "desc": "Honeywell Midas, Gastron, NOTIFIER, SIMPLEX, VESDA, STRATOS, EWSD, Bestouch, Minipackage, Chemical Leak"
+            },
+            {
+              "name": "Other Sensors",
+              "desc": "Temperature, pressure, and humidity sensors"
+            }
+          ]
+        }
+      ]
     },
     "performance": {
-      "speedy": {
-        "title": "Developer Productivity ↑",
-        "descriptions": [
-          "Intuitive modeling (Low-Code) development tools with a Visual Debugger",
-          "Field-proven interface components and built-in Building Blocks",
-          "Open API for custom component development"
-        ]
-      },
-      "stable": {
-        "title": "Operational Stability ↑",
-        "descriptions": [
-          "High-throughput processing guaranteed for large-scale data",
-          "100% Up-time validated with high-availability redundancy",
-          "System monitoring and operational utility suite"
-        ]
-      },
-      "flexible": {
-        "title": "Flexibility ↑",
-        "descriptions": [
-          "Architecture designed for diverse equipment and sensor connectivity",
-          "Vendor-agnostic system design independent of equipment suppliers",
-          "Rapid response to new equipment additions and configuration changes"
-        ]
-      }
-    },
-    "benefits": {
-      "eyebrow": "Business Benefits",
-      "desc": "Adopting CoreCode elevates manufacturing value, strengthens operational and management capabilities, and enables continuous performance improvement."
-    },
-    "effectData": {
-      "factory": {
-        "title": "Gaining manufacturing visibility and competitive advantage to",
-        "highlight": "elevate manufacturing value",
-        "descriptions": [
-          "Strengthen manufacturing competitiveness through real-time shop-floor insight",
-          "Improve product quality via inspection and measurement data management",
-          "Advance ESG performance through manufacturing environment and safety data management"
-        ]
-      },
-      "database": {
-        "title": "Enabling real-time data-driven decision-making and analytics to",
-        "highlight": "enhance operational & management capability",
-        "descriptions": [
-          "Make timely, accurate decisions powered by real-time data",
-          "Systematically connect and manage growing equipment and sensor fleets",
-          "Reduce the cost of building and maintaining integration systems"
-        ]
-      },
-      "trending": {
-        "title": "Managing operations across equipment and IoT devices to",
-        "highlight": "drive continuous performance improvement",
-        "descriptions": [
-          "Understand key characteristics of on-site equipment and field activities",
-          "Identify issues and drive continuous improvement through data analytics"
-        ]
-      }
-    },
-    "functionalities": {
-      "eyebrow": "Functionalities",
-      "desc": "CoreCode covers the complete system development lifecycle — from development and testing to deployment, operations, and monitoring."
-    },
-    "features": {
-      "01": {
-        "title": "Industry-Standard Adaptors",
-        "desc": [
-          "Compatible with diverse equipment, PLC, and DCS systems",
-          "Standard interfaces for proactive adaptation to change"
-        ]
-      },
-      "02": {
-        "title": "Integrated Development Environment",
-        "desc": [
-          "Model-based development and testing",
-          "Adaptor Modeler / Visual Debugger",
-          "Tag Manager support"
-        ]
-      },
-      "03": {
-        "title": "Processing Engine",
-        "desc": [
-          "Run-Time system resource management",
-          "Message routing and guaranteed delivery",
-          "Standard communication protocol support"
-        ]
-      },
-      "04": {
-        "title": "System Operations Management",
-        "desc": [
-          "Real-time resource monitoring",
-          "Data statistics and analytics",
-          "Remote program change and management"
-        ]
-      },
-      "05": {
-        "title": "Remote Agent",
-        "desc": [
-          "Lightweight middleware engine functionality",
-          "Server interface connectivity",
-          "Remote maintenance and logging"
-        ]
-      }
+      "title": "100,000 tags without losing data",
+      "description": "High-volume tag tests and a three-day burn-out test ran without any data loss.",
+      "items": [
+        {
+          "value": "100K",
+          "suffix": " tags",
+          "label": "Collected, processed, stored, and sent every second",
+          "desc": "3 adaptors, 70-minute continuous test"
+        },
+        {
+          "value": "64.5",
+          "suffix": "h",
+          "label": "Burn-out test",
+          "desc": "Integrated PLC and socket test over three days"
+        },
+        {
+          "value": "1.85M",
+          "suffix": "+",
+          "label": "Transactions",
+          "desc": "Data integrity confirmed"
+        },
+        {
+          "value": "100",
+          "suffix": "%",
+          "label": "Uptime",
+          "desc": "Customer-verified, with redundancy"
+        }
+      ]
     },
     "applications": {
-      "eyebrow": "Applications",
-      "desc": "As a data integration solution, CoreCode supports a wide range of use cases — from smart factory deployment and environmental/safety monitoring to IoT platform configuration — tailored to your business needs."
+      "title": "From smart factories to IoT platforms",
+      "description": "A data integration solution that adapts to each business need.",
+      "items": [
+        {
+          "name": "Smart Factory",
+          "desc": "Connects production, logistics, metrology, and inspection equipment to MES, electronic batch records (EBR), equipment engineering (EES), and quality (QMS) systems."
+        },
+        {
+          "name": "Smart Utility/Safety",
+          "desc": "Links power and HVAC, ultrapure water and wastewater, gas and chemical, and fire systems to utility (UMS), safety (SMCS), and disaster management (IDMS) systems."
+        },
+        {
+          "name": "IoT Platform",
+          "desc": "Collects and stores data from every device, from motors and actuators to sensors, for IoT applications such as predictive maintenance and analytics."
+        }
+      ]
+    },
+    "records": {
+      "title": "Track record",
+      "description": "Since its 2005 launch, CoreCode has been supplied to manufacturers at home and abroad in semiconductors and displays, batteries, bio-pharma, automotive, steel, and more.",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "Customers"
+        },
+        {
+          "value": "400",
+          "suffix": "+",
+          "label": "Solutions deployed"
+        },
+        {
+          "value": "220",
+          "suffix": "+",
+          "label": "Projects"
+        }
+      ],
+      "items": [
+        {
+          "name": "Semiconductor & display",
+          "items": [
+            "Global integrated disaster monitoring",
+            "Standard semiconductor EES integration (incl. overseas sites)",
+            "Environmental and safety CMS for an overseas plant",
+            "Semiconductor utility monitoring",
+            "Integrated gas monitoring (GDS)",
+            "EES, GDS, and VESDA integration",
+            "Greenhouse gas (CO2) energy management"
+          ]
+        },
+        {
+          "name": "Batteries",
+          "items": [
+            "Charge/discharge equipment monitoring",
+            "FDC and EES integration",
+            "MES integration for a battery recycling plant"
+          ]
+        },
+        {
+          "name": "Bio-pharma & food",
+          "items": [
+            "Electronic batch record (EBR) integration",
+            "Logistics ERP and electronic scale integration",
+            "FEMS and ERP data collection",
+            "Production information system",
+            "Energy management system (EMS) integration"
+          ]
+        },
+        {
+          "name": "Automotive & steel",
+          "items": [
+            "Machining line MES for an engine plant",
+            "Intelligent factory system",
+            "Research center certification and electrical inspection systems",
+            "Manufacturing IoT platform for an overseas plant",
+            "Magnesium plant operations upgrade",
+            "Integrated security and disaster system"
+          ]
+        },
+        {
+          "name": "Electronics & general manufacturing",
+          "items": [
+            "Precision glass equipment interface infrastructure",
+            "Intelligent risk management system (IRMS)",
+            "Real-time supplier part quality integration",
+            "Plant RMS integration"
+          ]
+        },
+        {
+          "name": "Public & other",
+          "items": [
+            "Integrated wastewater treatment system",
+            "Theme park integration system"
+          ]
+        }
+      ]
     }
   },
   "nexumm": {
     "lx": {
-      "description": "Introducing Nexumm LX by RHISTLE: a next-generation warehouse management system (WMS) that tracks and visualizes the entire logistics flow from inbound to outbound in real time.",
+      "description": "Nexumm LX by RHISTLE: an AI-powered logistics application platform that runs WMS, WES, and other logistics applications on one platform.",
       "hero": {
         "code": "LX",
         "name": "Nexumm LX",
         "tagline": "Track every moment of your inventory",
-        "description": "A next-generation WMS that tracks and visualizes the entire logistics flow — from inbound to outbound — in real time."
+        "description": "An AI-powered logistics application platform that runs WMS, WES, and other logistics applications on one platform."
       },
-      "sections": {
-        "overview": {
-          "eyebrow": "Overview",
-          "title": "Real-Time Inventory Visibility WMS",
-          "description": "Manage inventory location, quantity, and status on a single screen across multitenant, multi-warehouse environments with bidirectional ERP integration."
-        },
-        "keyFeatures": {
-          "eyebrow": "Key Features",
-          "title": "Accurate, Traceable, and Scalable"
-        },
-        "functionalities": {
-          "eyebrow": "Functionalities",
-          "title": "End-to-End Inventory Tracking — Inbound to Outbound",
-          "description": "Covering every stage of warehouse operations: inbound, outbound, inventory tracking, master data synchronization, and mobile field work."
-        },
-        "benefits": {
-          "eyebrow": "Business Benefits",
-          "title": "Visibility drives down costs"
-        },
-        "applications": {
-          "eyebrow": "Applications",
-          "title": "Built for Diverse Warehouse Environments"
-        }
-      },
-      "highlights": {
+      "compare": {
+        "title": "One platform instead of connected systems",
+        "description": "When ERP, WMS, and automation equipment each keep their own data, operators jump between systems and every change needs development. Nexumm LX runs every logistics application on shared data and a shared UX, as one.",
+        "before": "Conventional point solutions",
+        "after": "Nexumm LX",
         "items": [
           {
-            "title": "Real-Time Inventory Visibility",
-            "detail": "Quantity and status synchronized in real time at the location level"
+            "before": "Data",
+            "beforeDesc": "Each system stores its own data, and every consolidated report needs separate development.",
+            "after": "Single data layer",
+            "afterDesc": "Every application shares the same inventory and status data in real time."
           },
           {
-            "title": "End-to-End Traceability",
-            "detail": "Full history tracking from inbound to outbound, powered by Lot and Serial numbers"
+            "before": "Expansion",
+            "beforeDesc": "Separate projects per vendor, with months of SI work.",
+            "after": "Add apps, not projects",
+            "afterDesc": "Expand by adding applications to the platform, deployed in weeks."
           },
           {
-            "title": "Automated ERP Integration",
-            "detail": "Automatically receive inbound and outbound instructions via file and API polling adaptors"
+            "before": "Intelligence",
+            "beforeDesc": "Each app has its own rule engine, and AI is a separate project.",
+            "after": "Shared AI engine",
+            "afterDesc": "Every application learns together on the same AI engine and data."
           },
           {
-            "title": "Multitenant Cloud",
-            "detail": "Isolated operation per company and warehouse, designed for global multi-site expansion"
+            "before": "User experience",
+            "beforeDesc": "Different screens, logins, and terms in every system.",
+            "after": "Common UX",
+            "afterDesc": "One console and shared KPIs for every application."
           }
         ]
       },
-      "features": {
-        "accurate": {
-          "title": "Inventory Accuracy",
-          "descriptions": [
-            "Error-free shop-floor operations via barcode scanning",
-            "Real-time sync keeps book and physical inventory aligned",
-            "Pre-receipt posting reflects quantities before formal inbound"
-          ]
-        },
-        "traceable": {
-          "title": "Traceability",
-          "descriptions": [
-            "Full history management at the Lot and Serial level",
-            "Track every step from inbound through storage to outbound",
-            "Regulatory-ready traceability for compliance requirements"
-          ]
-        },
-        "scalable": {
-          "title": "Scalability",
-          "descriptions": [
-            "Multitenant SaaS architecture",
-            "Multi-warehouse and global multi-site operations",
-            "Rapid cloud-based expansion"
-          ]
-        }
+      "apps": {
+        "title": "Starting with WMS and WES, every logistics app in one place",
+        "description": "Warehouse management (WMS) and execution (WES) at the core, expanding to material control, transportation, orders, and yards on the same platform.",
+        "featuresLabel": "Key features",
+        "extendedLabel": "Extended applications",
+        "core": [
+          {
+            "name": "WMS",
+            "full": "Warehouse Management System",
+            "ko": "Warehouse management",
+            "summary": "Manages and optimizes every warehouse operation from inbound to outbound, built on real-time inventory visibility and end-to-end traceability.",
+            "features": [
+              {
+                "title": "Receiving, inspection, putaway",
+                "desc": "ASN-based receiving appointments and automatic location assignment by inspection rules and storage priority"
+              },
+              {
+                "title": "Inventory and real-time tracking",
+                "desc": "99%+ accuracy by SKU, lot, serial, and expiry; cycle counts, adjustments, shortage alarms, history"
+              },
+              {
+                "title": "Picking, packing, shipping",
+                "desc": "Wave, zone, and batch picking, pack verification, carrier labels, shipping manifests"
+              },
+              {
+                "title": "VAS (Value Added Service)",
+                "desc": "Kitting, assembly, and other value-added services for customers and markets"
+              },
+              {
+                "title": "Multi-tenant",
+                "desc": "Independent warehouse operations per client with individual KPI dashboards"
+              }
+            ]
+          },
+          {
+            "name": "WES",
+            "full": "Warehouse Execution System",
+            "ko": "Warehouse execution",
+            "summary": "Connects people and automation into one flow and optimizes execution in real time by task priority and resource status.",
+            "features": [
+              {
+                "title": "Real-time task orchestration",
+                "desc": "Recalculates tasks for pickers, AGV/AMRs, and conveyors every second by priority, proximity, and capacity"
+              },
+              {
+                "title": "Dynamic wave re-planning",
+                "desc": "Rebuilds waves automatically for carrier delays, absent staff, and urgent orders"
+              },
+              {
+                "title": "Load balancing and traffic control",
+                "desc": "Reroutes work around bottlenecks the moment they appear"
+              },
+              {
+                "title": "AI optimization and anomaly detection",
+                "desc": "Staff and equipment scheduling, predictive maintenance, Vision AI label inspection"
+              },
+              {
+                "title": "Equipment control",
+                "desc": "Direct integration with AGV/AMR (VDA 5050) and conveyors, sorters, AS/RS (OPC UA, PLC)"
+              }
+            ]
+          }
+        ],
+        "extended": [
+          {
+            "name": "MCS",
+            "full": "Material Control System",
+            "desc": "Routing and transfer orders for materials and WIP between processes"
+          },
+          {
+            "name": "TMS",
+            "full": "Transportation Management",
+            "desc": "Routes, carriers, and freight settlement"
+          },
+          {
+            "name": "OMS",
+            "full": "Order Management",
+            "desc": "Omnichannel order consolidation"
+          },
+          {
+            "name": "YMS",
+            "full": "Yard Management",
+            "desc": "Dock scheduling and yard movement of trucks and containers"
+          },
+          {
+            "name": "+N",
+            "full": "Custom / Partner Apps",
+            "desc": "Custom apps built and deployed with reusable components and the low-code studio"
+          }
+        ]
       },
-      "functionalities": {
-        "01": {
-          "title": "Inbound Management",
-          "desc": [
-            "Receive ERP inbound instructions",
-            "Planned receipt management",
-            "Pre-receipt posting (quantity pre-applied, location unassigned)",
-            "Inbound inspection"
-          ]
-        },
-        "02": {
-          "title": "Outbound Management",
-          "desc": [
-            "Receive ERP outbound instructions",
-            "Picking & packing",
-            "Outbound verification"
-          ]
-        },
-        "03": {
-          "title": "Inventory Management & Tracking",
-          "desc": [
-            "Location management",
-            "Real-time inventory status",
-            "Lot & Serial tracking",
-            "Cycle count and inventory adjustment"
-          ]
-        },
-        "04": {
-          "title": "Master Data & Synchronization",
-          "desc": ["Item & BOM WMS synchronization (Pull)", "Standard master data management"]
-        },
-        "05": {
-          "title": "Mobile Operations",
-          "desc": [
-            "PDA barcode scan-based field operations",
-            "Mobile support for inbound, picking, and cycle count"
-          ]
-        }
-      },
-      "benefits": {
-        "packageSearch": {
-          "title": "Inventory visibility that drives",
-          "highlight": "higher inventory accuracy",
-          "descriptions": [
-            "Prevent stockouts and overstock with real-time inventory",
-            "Improve book inventory reliability",
-            "Enhance inventory turnover rate"
-          ]
-        },
-        "trendingUp": {
-          "title": "Operational efficiency gains that deliver",
-          "highlight": "lower operating costs",
-          "descriptions": [
-            "Optimize picker travel paths",
-            "Eliminate mis-picks and outbound errors",
-            "Boost throughput with barcode-driven operations"
-          ]
-        },
-        "boxes": {
-          "title": "Supply chain responsiveness for",
-          "highlight": "stronger compliance & agility",
-          "descriptions": [
-            "On-time inbound and outbound with ERP integration",
-            "Traceability-based regulatory compliance",
-            "Standardized operations across global multi-site locations"
-          ]
-        }
-      },
-      "applications": {
+      "scenarios": {
+        "title": "On-site scenarios",
+        "description": "How Nexumm LX works in manufacturing warehouses and e-commerce fulfillment centers. Figures are expected benefits.",
         "items": [
-          "Raw material, finished goods & VMI warehouses",
-          "3PL & distribution centers",
-          "Global multi-site operations",
-          "Integrated manufacturing-logistics environments"
+          {
+            "id": "raw",
+            "tab": "Raw materials",
+            "app": "WMS",
+            "title": "Manufacturing raw-material warehouse",
+            "outcomeLabel": "Expected benefit",
+            "steps": [
+              {
+                "time": "07:00",
+                "title": "Receiving with quality inspection",
+                "items": [
+                  "ASN-based receiving when supplier trucks arrive",
+                  "Automatic link to incoming quality inspection (IQC)",
+                  "Passed materials received with lot and location",
+                  "Failed materials routed to quarantine automatically"
+                ],
+                "outcome": "Receiving time down 50%"
+              },
+              {
+                "time": "08:30",
+                "title": "Material issue by production order",
+                "items": [
+                  "Work orders received from MES",
+                  "Picking orders by BOM",
+                  "Issue by FIFO and expiry rules",
+                  "Shortage alarms before production starts"
+                ],
+                "outcome": "Picker travel down 25%"
+              },
+              {
+                "time": "14:00",
+                "title": "Lot tracing",
+                "items": [
+                  "Trace the lots used when a quality issue occurs and see the impact immediately"
+                ],
+                "outcome": "Quality tracing from days to minutes"
+              },
+              {
+                "time": "17:00",
+                "title": "Inventory and ERP sync",
+                "items": [
+                  "Cycle counts with mobile scanners",
+                  "Real-time inventory sync with MES and ERP for better production planning"
+                ],
+                "outcome": "Closing time 60 → 10 min"
+              }
+            ]
+          },
+          {
+            "id": "finished",
+            "tab": "Finished goods",
+            "app": "WMS",
+            "title": "Manufacturing finished-goods warehouse",
+            "outcomeLabel": "Expected benefit",
+            "steps": [
+              {
+                "time": "Inbound",
+                "title": "Finished goods from the line",
+                "items": [
+                  "Barcode scan moves finished goods into the warehouse instantly (MES integration)"
+                ],
+                "outcome": "Real-time receiving"
+              },
+              {
+                "time": "Pack & store",
+                "title": "Palletizing and storage",
+                "items": [
+                  "Boxing and palletizing for storage",
+                  "Real-time optimal location per pallet",
+                  "Unmanned forklifts move pallets to assigned racks"
+                ],
+                "outcome": "Pack-to-store lead time down 60%"
+              },
+              {
+                "time": "Staging",
+                "title": "Forklift rack in/out",
+                "items": [
+                  "Pallets stored by forklift per shipping order",
+                  "Pallets moved to the shipping dock"
+                ],
+                "outcome": "Forklift travel down 30%"
+              },
+              {
+                "time": "Shipping",
+                "title": "Shipping and dispatch",
+                "items": [
+                  "Outbound inspection and shipping slips",
+                  "Load lists linked to dispatch"
+                ],
+                "outcome": "Shorter closing time"
+              }
+            ]
+          },
+          {
+            "id": "ecommerce",
+            "tab": "E-commerce",
+            "app": "WMS",
+            "title": "B2C e-commerce warehouse",
+            "outcomeLabel": "Expected benefit",
+            "steps": [
+              {
+                "time": "07:00",
+                "title": "Automatic inbound matching by brand",
+                "items": [
+                  "ASN-based sorting by brand, SKU, and lot with optimal locations",
+                  "Inspectors handle exceptions only"
+                ],
+                "outcome": "Inbound lead time down 40%"
+              },
+              {
+                "time": "09:00",
+                "title": "Automatic wave release",
+                "items": [
+                  "Waves built from carrier pickup times, SLAs, and order priority",
+                  "Pickers follow PDA guidance to pick locations"
+                ],
+                "outcome": "Picker travel down 25%"
+              },
+              {
+                "time": "14:00",
+                "title": "Multi-client packing",
+                "items": [
+                  "Scanning a SKU shows each brand's requirements (box, inserts, ribbon)"
+                ],
+                "outcome": "Packing errors down 90%"
+              },
+              {
+                "time": "17:00",
+                "title": "Carrier pickup and closing",
+                "items": [
+                  "Labels issued via carrier APIs",
+                  "Load lists and EDI per carrier",
+                  "Inventory deducted on pickup confirmation"
+                ],
+                "outcome": "Closing time 60 → 10 min"
+              }
+            ]
+          },
+          {
+            "id": "automation",
+            "tab": "Pack & putaway automation",
+            "app": "WES",
+            "title": "Finished-goods packing and putaway automation",
+            "outcomeLabel": "Integrates with",
+            "steps": [
+              {
+                "time": "01",
+                "title": "Transfer to warehouse",
+                "items": [
+                  "Conveyors and AMRs carry finished goods to the inbound gate",
+                  "WES directs inbound routes in real time and manages the packing queue"
+                ],
+                "outcome": "Conveyor and AMR routing"
+              },
+              {
+                "time": "02",
+                "title": "Auto packing and box labels",
+                "items": [
+                  "Auto packer input and barcode scan (MES integration)",
+                  "Automatic boxing and box label printing",
+                  "Real-time box stock with low-stock alarms"
+                ],
+                "outcome": "Packers, BCR, labelers, MES"
+              },
+              {
+                "time": "03",
+                "title": "Palletizing and pallet labels",
+                "items": [
+                  "Palletizer stacks boxes onto pallets",
+                  "Pallet labels printed and applied",
+                  "Pallet-to-box ID mapping sent to WMS"
+                ],
+                "outcome": "Palletizer, labelers, WMS"
+              },
+              {
+                "time": "04",
+                "title": "Unmanned forklift putaway",
+                "items": [
+                  "Storage location received from WMS",
+                  "Move orders to unmanned forklifts (AGV/AMR)",
+                  "Handles exceptions such as an unavailable rack",
+                  "Putaway confirmed back to WMS"
+                ],
+                "outcome": "Unmanned forklifts, WMS"
+              }
+            ]
+          },
+          {
+            "id": "disruption",
+            "tab": "Handling disruptions",
+            "app": "WES",
+            "title": "E-commerce warehouse disruption",
+            "outcomeLabel": "Stage",
+            "steps": [
+              {
+                "time": "T+0",
+                "title": "Disruption",
+                "items": [
+                  "Two pickers leave early",
+                  "AMR-07 battery at 12%",
+                  "47 urgent VIP orders arrive"
+                ],
+                "outcome": "Disruption detected"
+              },
+              {
+                "time": "T+4s",
+                "title": "Detect and recalculate",
+                "items": [
+                  "WES picks up all three events at once",
+                  "Reassignment simulation for 12 active waves and 340 tasks"
+                ],
+                "outcome": "Scenario evaluation"
+              },
+              {
+                "time": "T+2m",
+                "title": "Automatic reallocation",
+                "items": [
+                  "AMR-07 sent to the charging station",
+                  "Work reassigned to AMR-11 and AMR-13",
+                  "VIP wave released first",
+                  "Remaining staff reassigned, team lead notified"
+                ],
+                "outcome": "Automatic execution"
+              },
+              {
+                "time": "T+5m",
+                "title": "Back to normal",
+                "items": [
+                  "Overall throughput maintained",
+                  "VIP SLAs met",
+                  "Cutoff times met"
+                ],
+                "outcome": "Operations normalized"
+              }
+            ]
+          }
+        ]
+      },
+      "ai": {
+        "title": "AI is built into the platform",
+        "description": "Prediction, optimization, anomaly detection, and natural-language assistance come from one AI Foundation, and every application learns from the same data.",
+        "items": [
+          {
+            "name": "Predict",
+            "meta": "Safety Stock · Stockout Risk",
+            "summary": "Analyzes past and current logistics data to predict safety stock and stockout risk."
+          },
+          {
+            "name": "Optimize",
+            "meta": "Dynamic Slotting · Picking",
+            "summary": "Analyzes layout, SKU profiles, travel paths, and workload to recommend the best way to operate."
+          },
+          {
+            "name": "Detect",
+            "meta": "Inventory Anomaly · Process Delay",
+            "summary": "Monitors inventory, task, and equipment data in real time to catch anomalies early."
+          },
+          {
+            "name": "Assist",
+            "meta": "Warehouse Copilot",
+            "summary": "Answers natural-language questions and supports fast decisions with data analysis."
+          }
+        ]
+      },
+      "lowcode": {
+        "title": "Site changes no longer mean SI projects",
+        "description": "Build and change screens, workflows, and reports in the Low-Code Studio. Depend less on vendors and extend the system on site.",
+        "before": {
+          "label": "Traditional way",
+          "value": "3–6 months",
+          "steps": [
+            "Requirements and vendor quotes",
+            "Custom development and testing",
+            "Training and rollout"
+          ]
+        },
+        "after": {
+          "label": "Nexumm LX",
+          "value": "Days",
+          "steps": [
+            "Assemble screens, workflows, and reports",
+            "Set conditions and actions visually in the rule engine",
+            "Deploy right away"
+          ]
+        }
+      },
+      "operations": {
+        "title": "Connects to any system, runs reliably anywhere",
+        "items": [
+          {
+            "name": "Integration",
+            "desc": "Connects ERP, SCM, MES, finance, BI, 3PL client systems, carriers (CJ, Hanjin, Logen, and more), and e-commerce channel APIs to each one's specs, with OPC UA and EDI support."
+          },
+          {
+            "name": "Cloud or on-premises",
+            "desc": "Deploys to match your environment and security policy, with container-based portability across infrastructure."
+          },
+          {
+            "name": "Security and audit",
+            "desc": "Role-based access control (RBAC), encrypted credentials and personal data, and full change and access history."
+          },
+          {
+            "name": "Reliability",
+            "desc": "Independent module deployment (MSA) isolates failures, and container orchestration restarts failed services automatically."
+          }
+        ]
+      },
+      "metrics": {
+        "title": "Results by the numbers",
+        "description": "Typical operational improvements expected from WMS and WES adoption (industry benchmarks).",
+        "sourceLabel": "Source",
+        "items": [
+          {
+            "value": "10–50",
+            "suffix": "%",
+            "label": "Higher picker productivity",
+            "source": "SC Junction"
+          },
+          {
+            "value": "99",
+            "suffix": "%+",
+            "label": "Shipping accuracy",
+            "source": "SC Junction"
+          },
+          {
+            "value": "10–40",
+            "suffix": "%",
+            "label": "Better warehouse utilization",
+            "source": "SC Junction"
+          },
+          {
+            "value": "80",
+            "suffix": "%",
+            "label": "Less admin overhead (WES)",
+            "source": "Blue Yonder"
+          },
+          {
+            "value": "15",
+            "suffix": "%",
+            "label": "Higher total throughput (WES)",
+            "source": "Blue Yonder"
+          },
+          {
+            "value": "25–50",
+            "suffix": "%",
+            "label": "Annual WMS ROI in automated sites",
+            "source": "Tejas Software"
+          }
         ]
       }
     },
     "vx": {
-      "description": "Introducing Nexumm VX by RHISTLE: an integrated monitoring solution that visualizes equipment, environment, and safety data in real time with a digital twin.",
+      "description": "Introducing Nexumm VX by RHISTLE: an AI digital twin platform that monitors and visualizes equipment and safety data in real time.",
       "hero": {
         "code": "VX",
         "name": "Nexumm VX",
         "tagline": "Make data visible. Keep operations alive.",
-        "description": "An integrated monitoring solution that tracks equipment, environment, and safety data in real time and visualizes your facility through a digital twin."
+        "description": "An AI digital twin platform that monitors equipment and safety data in real time and visualizes your facility."
       },
-      "sections": {
-        "overview": {
-          "eyebrow": "Overview",
-          "title": "Unified Real-Time Monitoring & Digital Twin",
-          "description": "Receive data already collected and standardized by CoreCode, visualize your entire facility on a single screen, and detect anomalies before they escalate."
-        },
-        "synergy": {
-          "label": "Synergy with CoreCode",
-          "corecodeSub": "Data collection & standardization",
-          "vxSub": "Monitoring & digital twin",
-          "description": "VX instantly consumes the equipment and sensor data CoreCode gathers — no additional integration development required — delivering real-time monitoring and digital twin visualization."
-        },
-        "keyFeatures": {
-          "eyebrow": "Key Features",
-          "title": "Visible. Connected. Proactive."
-        },
-        "functionalities": {
-          "eyebrow": "Functionalities",
-          "title": "From data collection to analytics — the complete monitoring lifecycle"
-        },
-        "benefits": {
-          "eyebrow": "Business Benefits",
-          "title": "See more, respond faster, operate safer"
-        },
-        "applications": {
-          "eyebrow": "Applications",
-          "title": "Built for Diverse Monitoring Environments"
-        }
-      },
-      "highlights": {
+      "compare": {
+        "title": "From reactive response to proactive prediction",
+        "description": "Conventional monitoring splits systems by domain and raises alarms only after something goes wrong. Nexumm VX brings site data onto one platform and finds the warning signs first.",
+        "before": "Limits of conventional monitoring",
+        "after": "Nexumm VX",
         "items": [
           {
-            "title": "Native CoreCode Integration",
-            "detail": "Instantly leverage data collected and standardized via 100+ adaptors"
+            "before": "Siloed systems",
+            "beforeDesc": "Separate systems and screens for manufacturing, logistics, and safety slow down any overall judgment of the situation.",
+            "after": "Unified visibility",
+            "afterDesc": "Site data flows into a single platform for monitoring that crosses domains."
           },
           {
-            "title": "Digital Twin Visualization",
-            "detail": "Reproduce your facility in 3D for intuitive equipment and zone status visibility"
+            "before": "Reactive limits",
+            "beforeDesc": "Alarms fire only after an incident or a threshold breach, and sensor drift causes false and missed alarms that cost the golden time.",
+            "after": "Proactive intelligence",
+            "afterDesc": "AI and real-time complex event processing (CEP) catch signs of failures and accidents early and send smart alarms."
           },
           {
-            "title": "Unified Real-Time Dashboard",
-            "detail": "Equipment, environment, safety, and energy data — all on one screen"
+            "before": "Low scalability",
+            "beforeDesc": "Each domain runs its own platform, and every expansion means hard-coding new data models and screens.",
+            "after": "Flexible scalability",
+            "afterDesc": "MSA-based low-code modeling adds new monitoring domains quickly."
           },
           {
-            "title": "Intelligent Anomaly Detection",
-            "detail": "Threshold- and pattern-based alarms deliver early warnings before incidents occur"
+            "before": "Lack of visibility",
+            "beforeDesc": "2D drawings and text-heavy screens make it hard to see gas dispersion paths and locations inside a FAB.",
+            "after": "3D digital twin",
+            "afterDesc": "See equipment layouts and logistics flows in real time in a 3D space that mirrors the site."
           }
         ]
       },
-      "features": {
-        "visible": {
-          "title": "Visibility",
-          "descriptions": [
-            "Digital twin 3D visualization",
-            "Single unified dashboard",
-            "Zone- and equipment-level drill-down"
-          ]
-        },
-        "connected": {
-          "title": "Connectivity",
-          "descriptions": [
-            "Instant integration via CoreCode",
-            "Multi-protocol support — OPC, Modbus, and more",
-            "Heterogeneous data unification"
-          ]
-        },
-        "proactive": {
-          "title": "Proactive Response",
-          "descriptions": [
-            "Real-time anomaly detection",
-            "Early alerts and notifications",
-            "Foundation for predictive maintenance"
-          ]
-        }
+      "architecture": {
+        "title": "From collection to AI prediction in five connected stages",
+        "description": "Data collection, unified storage, modeling, visualization, and AI analysis run on one architecture.",
+        "steps": [
+          {
+            "name": "Data Edge",
+            "summary": "Structured and unstructured data collection",
+            "items": [
+              "Connects equipment, sensors, PLCs, and CCTV through a single channel",
+              "Plug-and-play collection over standard protocols such as OPC UA",
+              "Local buffering prevents data loss during network outages",
+              "On-premises and cloud support"
+            ]
+          },
+          {
+            "name": "Data Hub",
+            "summary": "Unified time-series and event data",
+            "items": [
+              "High-volume time-series storage on TimescaleDB and InfluxDB",
+              "Unified storage for events, alarms, and logs",
+              "One query API across distributed stores",
+              "Retention policies and compression to cut storage cost"
+            ]
+          },
+          {
+            "name": "Modeling",
+            "summary": "Master data and digital twin modeling",
+            "items": [
+              "Builds equipment, spaces, and processes as a 3D digital twin",
+              "Maps real equipment to data tags across logical and physical layers",
+              "One template for identical equipment (e.g. 50 gas cabinets)",
+              "Syncs site changes to the twin in real time"
+            ]
+          },
+          {
+            "name": "Visualization",
+            "summary": "Dashboards and real-time monitoring",
+            "items": [
+              "Equipment, logistics, and safety status on one dashboard",
+              "Event and alarm management by severity",
+              "2D/3D spatial views built on the digital twin",
+              "Drag-and-drop widgets, mobile and remote access"
+            ]
+          },
+          {
+            "name": "AI Anomaly Detection & Prediction",
+            "summary": "Anomaly detection and prediction",
+            "items": [
+              "Instant anomaly detection with complex event processing",
+              "Predicts time-to-threshold and risk spread",
+              "Predictive maintenance from health index and remaining useful life",
+              "Auto-prioritized alarms that cut false positives and recommend actions"
+            ]
+          }
+        ],
+        "corecode": "Simple, standardized connections run on VX's built-in Edge; non-standard and heterogeneous equipment connects through CoreCode and its 100+ adaptors.",
+        "corecodeLink": "View CoreCode"
       },
-      "functionalities": {
-        "01": {
-          "title": "Data Collection & Integration",
-          "desc": [
-            "CoreCode connectivity",
-            "Standard protocol collection (OPC, Modbus, and more)",
-            "Heterogeneous data unification"
-          ]
-        },
-        "02": {
-          "title": "Real-Time Dashboard",
-          "desc": [
-            "Equipment operation status visualization",
-            "Environmental & safety KPI monitoring",
-            "Customizable dashboards"
-          ]
-        },
-        "03": {
-          "title": "Digital Twin",
-          "desc": ["3D facility model", "Live data mapping", "Zone and equipment drill-down"]
-        },
-        "04": {
-          "title": "Event & Alarm Management",
-          "desc": [
-            "Threshold- and pattern-based alarms",
-            "Anomaly detection",
-            "Alert and response history management"
-          ]
-        },
-        "05": {
-          "title": "Statistics & Analytics",
-          "desc": [
-            "Trend analysis",
-            "Utilization and environmental statistics",
-            "Report generation"
-          ]
-        }
+      "engines": {
+        "title": "Deterministic detection meets probabilistic prediction",
+        "description": "Combining CEP's deterministic detection with AI's probabilistic prediction reduces false alarms and sends response guidance straight to site workers.",
+        "items": [
+          {
+            "name": "Real-time CEP Engine",
+            "tech": "Apache Flink",
+            "summary": "Detects defined anomaly patterns instantly with real-time complex event processing.",
+            "items": [
+              "Real-time matching of battery drops and AGV stall patterns",
+              "Compound failure detection from cross-equipment correlations",
+              "Ultra-low-latency alarms in under 500 ms"
+            ]
+          },
+          {
+            "name": "AI Predictive Engine",
+            "tech": "Isolation Forest",
+            "summary": "Learns from historical data to catch unstructured anomalies early.",
+            "items": [
+              "Detects subtle, unstructured data variations",
+              "Anomaly-score-based predictive maintenance",
+              "Stronger data security with local GPU (Ollama)"
+            ]
+          }
+        ]
+      },
+      "domains": {
+        "title": "One platform for many kinds of sites",
+        "description": "Standardized data schemas, a plug-in UI framework, and template-based rollouts add new domains fast.",
+        "items": [
+          {
+            "name": "Manufacturing & equipment",
+            "desc": "Tracks infrastructure uptime, process time-series trends, and early signs of equipment defects."
+          },
+          {
+            "name": "Intralogistics",
+            "desc": "Monitors large-scale process logistics, AGV/AMR routes, and transfer status in real time (VDA 5050)."
+          },
+          {
+            "name": "Safety",
+            "desc": "Detects entry into hazardous zones and early signs of fire and gas leaks for a zero-accident site."
+          }
+        ]
       },
       "benefits": {
-        "layoutDashboard": {
-          "title": "Unified visibility to",
-          "highlight": "elevate operational & management capability",
-          "descriptions": [
-            "Single-pane control over distributed data",
-            "Real-time insight for faster decision-making",
-            "Intuitive situational awareness via digital twin"
-          ]
-        },
-        "shieldAlert": {
-          "title": "Proactive crisis response for",
-          "highlight": "stronger safety & operational stability",
-          "descriptions": [
-            "Early detection of fire, gas, and environmental anomalies",
-            "Faster crisis response times",
-            "Incident prevention before issues arise"
-          ]
-        },
-        "trendingUp": {
-          "title": "Data-driven improvements to",
-          "highlight": "drive continuous performance gains",
-          "descriptions": [
-            "Identify issues through statistics and analytics",
-            "Build a foundation for predictive maintenance",
-            "Improve energy efficiency and ESG performance"
-          ]
-        }
-      },
-      "applications": {
+        "title": "Results",
         "items": [
-          "Smart factory equipment monitoring",
-          "Integrated disaster prevention (fire, gas, temperature, CCTV)",
-          "Energy & environmental monitoring",
-          "Safety monitoring"
+          {
+            "value": 60,
+            "label": "Higher work efficiency",
+            "desc": "Automated manual records and data entry"
+          },
+          {
+            "value": 50,
+            "label": "Lower TCO",
+            "desc": "Open-source stack and leaner IT operations"
+          },
+          {
+            "value": 40,
+            "label": "Earlier anomaly detection",
+            "desc": "AI and CEP predictive maintenance prevents failures and downtime"
+          },
+          {
+            "value": 100,
+            "label": "Data integrity",
+            "desc": "Real-time data pipeline under 500 ms"
+          }
+        ]
+      },
+      "cases": {
+        "title": "Case studies",
+        "labels": {
+          "challenge": "Challenge",
+          "solutions": "Solutions",
+          "results": "Results",
+          "benefits": "Business benefits",
+          "expected": "Expected benefits",
+          "ongoing": "In progress"
+        },
+        "items": [
+          {
+            "title": "High-tech gas detection system",
+            "subtitle": "Gas detection system for Company A",
+            "challenge": "Company A needed flexible integration of diverse gas equipment and a site safety system built on real-time gas and fire detection.",
+            "solutions": [
+              "Gas monitoring integrated with fire, gas, and temperature sensors",
+              "Real-time alarm monitoring and statistics for early response and prevention",
+              "Enterprise crisis management through hazard detection and timely alerts"
+            ],
+            "results": [
+              "Real-time hazard detection and integrated monitoring across the production complex",
+              "Higher operating efficiency through integrated data monitoring and analysis"
+            ],
+            "benefits": [
+              "KRW 5 billion saved in operating costs per year",
+              "50% higher operating efficiency"
+            ]
+          },
+          {
+            "title": "Ship engine commissioning monitoring",
+            "subtitle": "Nexumm VX for Company B's engine commissioning",
+            "ongoing": true,
+            "challenge": "Commissioning data was managed and analyzed by hand, and the team needed online sensor-tag collection, alarm settings, and up to five years of data retention.",
+            "solutions": [
+              "Real-time integration of commissioning sensors",
+              "Unified management of time-series and non-time-series data",
+              "Real-time commissioning monitoring system",
+              "Performance and anomaly analysis from historical data"
+            ],
+            "results": [
+              "Digitized commissioning data (time series, events, alarms)",
+              "3D real-time monitoring and anomaly detection",
+              "Root-cause analysis of engine anomalies"
+            ],
+            "benefits": [
+              "Faster business response",
+              "Higher productivity and operating efficiency",
+              "Stronger customer trust",
+              "Data-driven management"
+            ]
+          }
+        ]
+      },
+      "records": {
+        "title": "Track record",
+        "items": [
+          {
+            "system": "Central Monitoring System",
+            "desc": "Utility monitoring for gas, power, wastewater, and ultrapure water at a semiconductor plant",
+            "version": "VX v1.0"
+          },
+          {
+            "system": "Gas Detection System",
+            "desc": "Monitoring of general gas, specialty gas, and fire detectors in a display FAB",
+            "version": "VX v1.0 → v2.0"
+          },
+          {
+            "system": "Smart Monitoring System",
+            "desc": "Real-time engine monitoring and AI anomaly diagnosis during ship engine commissioning",
+            "version": "VX v2.0"
+          },
+          {
+            "system": "Nexumm LX for Warehouse Management",
+            "desc": "Warehouse management system (WMS) built on the Nexumm Framework",
+            "version": "VX v2.0"
+          }
         ]
       }
     }

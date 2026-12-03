@@ -5,17 +5,28 @@
     "contact": "문의하기",
     "blog": "블로그",
     "menu": "전체 메뉴",
-    "menuDescription": "사이트 메뉴 목록입니다."
+    "menuDescription": "사이트 메뉴 목록입니다.",
+    "mainNav": "주 메뉴",
+    "language": "언어 선택",
+    "newTab": "(새 창)",
+    "scrollTop": "맨 위로 이동"
   },
   "home": {
     "description": "이롭고 슬기로운 기술로 고객의 가치를 더하는 IT 전문 기업, 리슬(RHISTLE)입니다.",
     "hero": {
       "title": "리슬은 최고의 IT서비스를 통해 고객에게 차별화된 가치를 제공합니다.",
-      "subtitle": "Challenge Limits, Benefit All."
+      "subtitle": "Challenge Limits, Benefit All.",
+      "play": "배경 영상 재생",
+      "pause": "배경 영상 일시정지"
     },
     "stats": {
       "first": "우리가 걸어온 길을",
-      "second": "숫자로 증명합니다."
+      "second": "숫자로 증명합니다.",
+      "items": {
+        "deployed": "솔루션 구축",
+        "customers": "고객사",
+        "projects": "프로젝트 완료"
+      }
     },
     "business": {
       "title": "디지털 전환 성공 사례",
@@ -63,7 +74,7 @@
           "실시간 재해 요인 감지 및 통합 모니터링 시스템 운영",
           "통합 데이터 모니터링 및 분석을 통한 방지 운영 효율 향상"
         ],
-        "benefits": ["운영 비용 연간 76억 절감", "운영 효율화 50% 향상"]
+        "benefits": ["운영 비용 연간 50억 절감", "운영 효율화 50% 향상"]
       },
       "Case 04": {
         "title": "스마트팩토리 설비 자동화",
@@ -85,7 +96,7 @@
     "solutions": {
       "title": "디지털 혁신을 위한 솔루션",
       "corecode": "기업 내 산재된 데이터를 실시간으로 연결하고 최적화하는 통합 데이터 인터페이스 솔루션입니다. 복잡한 시스템 간의 데이터 흐름을 표준화하여 끊김 없는 업무 환경을 구축하며, 강력한 보안과 유연한 확장성으로 비즈니스 데이터 자산을 효율적으로 관리해 드립니다.",
-      "nexumm": "효율적인 창고 운영과 정밀한 재고 관리를 실현하는 차세대 창고 관리 시스템(WMS)입니다. 입고부터 출고까지 물류의 전 과정을g 실시간으로 가시화하여 오피킹을 방지하고 작업 동선을 최적화함으로써, 귀사의 물류 센터 운영 비용 절감과 서비스 품질 향상을 보장합니다.",
+      "nexumm": "효율적인 창고 운영과 정밀한 재고 관리를 실현하는 차세대 창고 관리 시스템(WMS)입니다. 입고부터 출고까지 물류의 전 과정을 실시간으로 가시화하여 오피킹을 방지하고 작업 동선을 최적화함으로써, 귀사의 물류 센터 운영 비용 절감과 서비스 품질 향상을 보장합니다.",
       "goto": "바로가기"
     },
     "partners": "리슬의 혁신 파트너",
@@ -104,6 +115,38 @@
         "nexummVx": "Nexumm VX 소개서_(주)리슬.pdf"
       },
       "contact": "문의하기"
+    },
+    "scrollDown": "아래로 스크롤",
+    "partnerAlt": "{name} 로고",
+    "flow": {
+      "label": "솔루션 흐름",
+      "corecode": {
+        "desc": "데이터 인터페이스",
+        "in": {
+          "name": "설비 · 시스템"
+        },
+        "out": {
+          "name": "MES · ERP"
+        }
+      },
+      "lx": {
+        "desc": "AI 물류 애플리케이션 플랫폼",
+        "in": {
+          "name": "입고 · 적치"
+        },
+        "out": {
+          "name": "재고 · 출고"
+        }
+      },
+      "vx": {
+        "desc": "AI 디지털 트윈 플랫폼",
+        "in": {
+          "name": "설비 · 안전"
+        },
+        "out": {
+          "name": "모니터링"
+        }
+      }
     }
   },
   "company": {
@@ -113,95 +156,232 @@
       "name": "Company",
       "tagline": "데이터와 기술로 디지털 혁신을 선도합니다"
     },
-    "intro": {
-      "line1": "은 데이터 기술 역량을 바탕으로",
-      "line2": "제조 현장부터 통합 물류,",
-      "line3": "고객 접점 및 업무 효율까지 가치를 선도하는",
-      "line4": "디지털 전환(DX) 전문기업",
-      "line5": "입니다.",
-      "sub": "품질이 검증된 솔루션과 고도의 기술력을 기반으로",
-      "sub2": "최고의 IT 서비스를 약속합니다."
-    },
-    "industry": {
-      "eyebrow": "Industry Served",
-      "heading1": "다양한 제조 산업의",
-      "heading2": "디지털 전환을 함께합니다",
-      "keyFocus": "Key Focus",
-      "serviceScope": "Service Scope",
-      "semiconductor": {
-        "title": "반도체 및 디스플레이",
-        "engTitle": "Semiconductor & Display",
-        "focus": "High volume, variety, velocity 데이터 처리 및 안전/환경 관리",
-        "projects": [
-          "스마트팩토리 설비 자동화",
-          "설비 엔지니어링 데이터 연계",
-          "환경/안전 통합방재 모니터링"
-        ]
-      },
-      "battery": {
-        "title": "2차 전지",
-        "engTitle": "Secondary Battery",
-        "focus": "대규모 설비 중심의 자본 집약적 공정 및 데이터 분석 강화",
-        "projects": [
-          "제조 IoT Platform 구축",
-          "설비 연계 시스템 구축",
-          "Gas Leak 및 Utility 통합 모니터링"
-        ]
-      },
-      "bio": {
-        "title": "바이오 제약 및 식품",
-        "engTitle": "Bio & Food",
-        "focus": "GMP, CSV 준수 및 배치 생산 공정 최적화",
-        "projects": [
-          "스마트팩토리 설비 자동화",
-          "WMS(창고관리시스템) 구축",
-          "통합 폐수처리 시스템 구축"
-        ]
-      },
-      "automotive": {
-        "title": "자동차 / 철강",
-        "engTitle": "Automotive & Steel",
-        "focus": "단순 조립, 협력사 협업 생산 및 다양한 인터페이스 방식 대응",
-        "projects": [
-          "글로벌 전장 검사 시스템 구축",
-          "협력사 부품 품질 데이터 연계 구축",
-          "설비 연계 시스템 구축"
-        ]
-      },
-      "general": {
-        "title": "일반 제조 및 공공",
-        "engTitle": "General Mfg & Public",
-        "focus": "안전/환경 시스템 고도화 및 전사 통합 시스템 구축",
-        "projects": [
-          "스마트팩토리 구축 컨설팅",
-          "FEMS/ERP 데이터 연동 시스템 구축",
-          "전사 통합 시스템 고도화"
-        ]
-      }
+    "overview": {
+      "lead": "리슬은 데이터 기술 역량을 바탕으로",
+      "statement": "제조 현장부터 통합 물류, 고객 접점 및 업무 효율까지 가치를 선도하는 ",
+      "highlight": "디지털 전환(DX) 전문기업",
+      "end": "입니다.",
+      "outline": [
+        "반도체·디스플레이, 바이오제약 등 다양한 제조업종 대상의 스마트팩토리 컨설팅",
+        "IT 기술 기반의 다양한 디지털 전환 프로젝트 수행 경험과 Good Practice",
+        "데이터 기술을 바탕으로 최신 IT 기술을 활용한 소프트웨어 제품 공급"
+      ],
+      "facts": [
+        {
+          "label": "설립",
+          "value": "2005년"
+        },
+        {
+          "label": "본사",
+          "value": "서울"
+        },
+        {
+          "label": "대표이사",
+          "value": "김경식"
+        },
+        {
+          "label": "업종",
+          "value": "정보기술(IT)"
+        }
+      ],
+      "stats": [
+        {
+          "value": "400",
+          "suffix": "+",
+          "label": "솔루션 구축"
+        },
+        {
+          "value": "220",
+          "suffix": "+",
+          "label": "프로젝트"
+        },
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "고객사"
+        },
+        {
+          "value": "8",
+          "suffix": "+",
+          "label": "파트너"
+        }
+      ]
     },
     "values": {
-      "eyebrow": "Company Values",
-      "heading": "리슬이 지향하는 미래",
+      "title": "리(利)롭게 슬기롭게",
+      "description": "모두에게 이로운 가치를 기준으로, 기술 혁신과 민첩한 실행을 통해 데이터와 기술로 진화하는 디지털 혁신의 리더가 됩니다.",
       "vision": {
-        "text": "\"데이터와 기술로 진화하는 디지털 혁신의 리더\""
+        "label": "Vision",
+        "text": "데이터와 기술로 진화하는 디지털 혁신의 리더"
       },
       "mission": {
-        "text": "\"데이터 통합과 지능형 시스템 구축을 통해 고객과 산업, 세상에 이로운 변화를 만든다.\""
+        "label": "Mission",
+        "text": "데이터 통합과 지능형 기술을 통해 고객과 산업, 그리고 세상에 이로운 변화를 만든다"
       },
-      "coreValues": {
-        "expertise": {
-          "subtitle": "Expertise",
-          "description": "검증된 솔루션과 고도화된 기술 역량으로 최상의 IT 서비스를 제공합니다."
-        },
-        "agility": {
-          "subtitle": "Agility",
-          "description": "변화하는 환경에 민첩하게 대응하며 실행력 중심의 혁신을 선도합니다."
-        },
-        "humanCentric": {
-          "subtitle": "Human-Centric",
-          "description": "'리(利)롭게 슬기롭게'의 가치 아래 사람을 위한 기술을 추구합니다."
-        }
+      "core": {
+        "label": "Values",
+        "items": [
+          "Human First",
+          "Technology Innovation",
+          "Business Agility"
+        ],
+        "text": "사람을 최우선으로 기술을 혁신하고, 유연한 사업 실행으로 모두에게 이로운 가치를 만든다."
       }
+    },
+    "products": {
+      "title": "제품",
+      "description": "데이터 연계 제품 CoreCode Suite와, 제조·물류의 디지털 전환을 위한 AI 기반 플랫폼 Nexumm을 공급합니다.",
+      "link": "자세히 보기",
+      "items": [
+        {
+          "id": "corecode",
+          "name": "CoreCode Suite",
+          "desc": "다양한 제조 설비와 IT 시스템의 데이터 연계를 모델링 기반으로 쉽고 빠르게 개발·변경·테스트·운영하는 데이터 연동 제품입니다."
+        },
+        {
+          "id": "lx",
+          "name": "Nexumm LX",
+          "desc": "WMS·WES 등 물류 애플리케이션을 하나의 플랫폼에서 운영하는 AI 기반 물류 애플리케이션 플랫폼입니다."
+        },
+        {
+          "id": "vx",
+          "name": "Nexumm VX",
+          "desc": "설비·안전 데이터를 실시간으로 모니터링하고 시각화하는 AI 디지털 트윈 플랫폼입니다."
+        }
+      ],
+      "nexumm": "Nexumm은 Next Momentum to Move의 의미를 담은 브랜드입니다."
+    },
+    "services": {
+      "title": "서비스",
+      "description": "고객의 요구사항에 맞춘 컨설팅, 애플리케이션 개발, 솔루션 엔지니어링, 유지보수를 제공합니다.",
+      "items": [
+        {
+          "name": "컨설팅",
+          "meta": "Consulting Services",
+          "items": [
+            "스마트팩토리 컨설팅",
+            "Interface/Integration 컨설팅"
+          ]
+        },
+        {
+          "name": "애플리케이션 개발",
+          "meta": "Application Development",
+          "items": [
+            "스마트팩토리 애플리케이션(MES, EAP 등) 개발",
+            "환경·안전 시스템, 통합관제 시스템 개발"
+          ]
+        },
+        {
+          "name": "솔루션 엔지니어링",
+          "meta": "Solution Engineering",
+          "items": [
+            "제품 기반의 지능형 시스템(솔루션) 개발",
+            "Custom Development"
+          ]
+        },
+        {
+          "name": "운영·유지보수",
+          "meta": "Solution/Apps Maintenance",
+          "items": [
+            "솔루션 및 애플리케이션 운영",
+            "제품 유지보수"
+          ]
+        }
+      ]
+    },
+    "industry": {
+      "title": "다양한 제조 산업의 디지털 전환을 함께합니다",
+      "description": "반도체·디스플레이, 2차전지, 바이오제약, 자동차·철강 등 제조와 공공 부문에 솔루션과 서비스를 제공합니다.",
+      "traitsLabel": "주요 특성",
+      "projectsLabel": "추진 사업",
+      "items": [
+        {
+          "name": "반도체·디스플레이",
+          "en": "Semiconductor & Display",
+          "traits": [
+            "High volume·variety·velocity 데이터",
+            "안전·환경"
+          ],
+          "projects": [
+            "환경·안전 통합방재 모니터링",
+            "Gas Leak 모니터링",
+            "Utility 통합 모니터링",
+            "스마트팩토리 설비 자동화"
+          ]
+        },
+        {
+          "name": "2차전지",
+          "en": "Secondary Battery",
+          "traits": [
+            "배치 생산과 조립 생산",
+            "안전·환경"
+          ],
+          "projects": [
+            "스마트팩토리 설비 자동화",
+            "설비 엔지니어링 데이터 연계"
+          ]
+        },
+        {
+          "name": "바이오제약·식품",
+          "en": "Bio-pharma & Food",
+          "traits": [
+            "GMP, CSV(Computer System Validation)",
+            "다양한 인터페이스 방식"
+          ],
+          "projects": [
+            "스마트팩토리 구축 컨설팅",
+            "WMS 구축",
+            "설비 연계 시스템 구축",
+            "FEMS·ERP 데이터 연동 시스템 구축"
+          ]
+        },
+        {
+          "name": "자동차·철강",
+          "en": "Automotive & Steel",
+          "traits": [
+            "친환경, 데이터 분석 강화",
+            "설비 중심의 자본 집약"
+          ],
+          "projects": [
+            "제조 IoT 플랫폼 구축",
+            "설비 연계 시스템 구축",
+            "글로벌 전장 검사 시스템 구축"
+          ]
+        },
+        {
+          "name": "일반 제조·공공",
+          "en": "General Manufacturing & Public",
+          "traits": [
+            "단순 조립",
+            "협력사 협업 생산"
+          ],
+          "projects": [
+            "협력사 부품 품질 데이터 연계 구축",
+            "통합 폐수처리 시스템 구축"
+          ]
+        }
+      ]
+    },
+    "awards": {
+      "title": "인증과 특허",
+      "items": [
+        {
+          "year": "2006",
+          "name": "우량기술기업 선정"
+        },
+        {
+          "year": "2006",
+          "name": "CoreCode Suite·CoreCode XStore GS 인증"
+        },
+        {
+          "year": "2007",
+          "name": "‘통합 인터페이스 장치’ 특허"
+        },
+        {
+          "year": "2016",
+          "name": "사물인터넷 산업 공로 미래창조과학부 장관상"
+        }
+      ]
     }
   },
   "history": {
@@ -319,7 +499,33 @@
     },
     "intro": {
       "description": "리슬의 기술력이 귀사의 비즈니스에 이로운 가치를 제공할 수 있도록 최선을 다하겠습니다.",
-      "address": "서울특별시 서초구 바우뫼로 160 현산빌딩 2층"
+      "address": "서울특별시 서초구 바우뫼로 160 현산빌딩 2층",
+      "emailLabel": "이메일",
+      "phoneLabel": "전화",
+      "addressLabel": "주소",
+      "title": "어떤 고민이든 편하게 남겨 주세요",
+      "formTitle": "문의 남기기",
+      "next": {
+        "title": "문의 후에는",
+        "steps": [
+          {
+            "name": "접수",
+            "desc": "양식이나 이메일로 보내 주신 문의를 받습니다."
+          },
+          {
+            "name": "검토",
+            "desc": "내용에 맞는 담당자가 확인합니다."
+          },
+          {
+            "name": "회신",
+            "desc": "남겨 주신 이메일로 답변드립니다."
+          }
+        ]
+      },
+      "brochures": {
+        "title": "소개서 먼저 보기",
+        "description": "솔루션과 회사 소개서를 PDF로 받아 보실 수 있습니다."
+      }
     },
     "form": {
       "name": "성함",
@@ -338,10 +544,14 @@
         "name": "이름은 필수입니다.",
         "company": "회사명은 필수입니다.",
         "email": "올바른 이메일 형식이 아닙니다.",
-        "content": "문의 내용을 10자 이상 입력해주세요."
+        "content": "문의 내용을 10자 이상 입력해주세요.",
+        "nameMax": "이름은 20자 이내로 입력해주세요.",
+        "category": "문의 유형을 선택해주세요."
       },
       "success": "문의가 성공적으로 전송되었습니다.",
-      "sendFail": "메일 전송에 실패했습니다. 잠시 후 다시 시도해 주세요."
+      "sendFail": "메일 전송에 실패했습니다. 잠시 후 다시 시도해 주세요.",
+      "category": "문의 유형",
+      "content": "문의 내용"
     }
   },
   "corecode": {
@@ -352,414 +562,1080 @@
       "tagline": "흩어진 데이터를 하나로 잇다",
       "description": "다양한 설비·시스템의 데이터를 실시간으로 수집·연계하는 로우코드(Low-Code) 기반 통합 데이터 인터페이스 솔루션입니다."
     },
-    "overview": {
-      "eyebrow": "Overview",
-      "p1": "Industry 4.0시대, 데이터는 기업의 핵심 자산이며 데이터 수집과 관리는 주요 성공 요소입니다. 그러나 지속적인 혁신을 위한 제조 현장의 데이터 수집 및 관리에는 많은 제약이 있습니다.",
-      "p2": "로우 코드(Low-Code) 기반의 IoT 데이터 연계 및 저장을 쉽고 빠르게 개발, 변경, 운영할 수 있는 통합 환경을 제공합니다."
-    },
-    "highlights": {
-      "eyebrow": "Highlights",
+    "compare": {
+      "title": "설비마다 다른 연결 방식을, 하나의 인터페이스로",
+      "description": "제조 현장은 통신 표준과 프로토콜이 제각각이고, 설비·센서 벤더마다 연계 방법이 다릅니다. CoreCode는 로우코드 기반으로 IoT 데이터 연계와 저장을 쉽고 빠르게 개발·변경·운영하는 통합 환경을 제공합니다.",
+      "before": "제조 현장 데이터 연계의 제약",
+      "after": "CoreCode",
       "items": [
         {
-          "title": "표준 체계 지원",
-          "details": [
-            "표준 통신 프로토콜 지원 (OPC, Modbus, Ethernet/IP 등)",
-            "산업별 표준 데이터 체계 지원"
+          "before": "다양한 통신 표준과 프로토콜",
+          "beforeDesc": "PLC, DCS/SCADA, 검사·계측 설비, 센서, 디바이스가 저마다 다른 표준과 프로토콜을 씁니다.",
+          "after": "100여 종 이상의 표준 Adaptor",
+          "afterDesc": "OPC·Modbus·Ethernet/IP 등 표준 프로토콜과 주요 PLC, 센서, DB, 파일을 바로 연결합니다."
+        },
+        {
+          "before": "벤더마다 다른 연계 방법",
+          "beforeDesc": "설비·센서 벤더가 바뀌면 연계 방식도 바뀌고, 특정 개발자에게 의존하게 됩니다.",
+          "after": "벤더에 묶이지 않는 구축",
+          "afterDesc": "설비·센서 벤더와 개발자에 독립적으로 연계 시스템을 구축하고 운영합니다."
+        },
+        {
+          "before": "개발과 유지보수 부담",
+          "beforeDesc": "연계 프로그램을 코드로 개발하고 유지보수하느라 시간과 비용이 듭니다.",
+          "after": "로우코드 개발",
+          "afterDesc": "모델링 기반 개발과 Visual Debugger로 코딩 없이 빠르게 개발하고 테스트합니다."
+        },
+        {
+          "before": "변경에 느린 대응",
+          "beforeDesc": "설비를 추가하거나 공정을 바꿀 때마다 인터페이스를 다시 만들어야 합니다.",
+          "after": "빠른 변경 대응",
+          "afterDesc": "모델만 바꾸면 되므로 설비 추가·교체·변경에 신속하게 대응합니다."
+        }
+      ]
+    },
+    "keyFeatures": {
+      "title": "빠르게 만들고, 멈추지 않고, 쉽게 바꿉니다",
+      "items": [
+        {
+          "name": "개발 생산성",
+          "meta": "Speedy",
+          "items": [
+            "모델링(Low-Code) 기반 개발 도구와 Visual Debugger",
+            "현장에서 검증된 인터페이스와 Built-In 컴포넌트",
+            "Custom 컴포넌트 개발용 API"
           ]
         },
         {
-          "title": "다양한 데이터 연계/통합 자산",
-          "details": [
-            "100여종 이상의 Adaptors (PLC, Sensors, Files, DB 등)",
-            "연계 기술 및 노하우 탑재"
+          "name": "운영 안정성",
+          "meta": "Stable",
+          "items": [
+            "대용량 데이터의 초고속 처리 Throughput 보장",
+            "고객 검증 Up-time 100%, 솔루션 이중화로 고가용성 보장",
+            "시스템 모니터링과 운영 유틸리티 내장"
           ]
         },
         {
-          "title": "개발/운영 고효율 및 고성능",
-          "details": [
-            "로우 코드 기반 개발 및 시각적 디버깅",
-            "고성능 3V (Volume, Variety, Velocity) 데이터 처리"
+          "name": "유연성",
+          "meta": "Flexible",
+          "items": [
+            "다양한 설비·센서 연계를 위한 여러 아키텍처 구성",
+            "설비·센서 벤더와 개발자에 독립적인 구축",
+            "신규 설비 추가와 변경에 신속 대응"
           ]
         }
       ]
     },
-    "functionalityBadge": "Functionality",
-    "functionalityItems": [
-      "설비 연계 및 데이터 인티그레이션",
-      "모델링 기반 개발 및 시각적 디버깅",
-      "시스템 가동 현황 모니터링 및 이상 추적",
-      "시스템 운영 관리"
-    ],
-    "keyFeatures": {
-      "eyebrow": "Key Features",
-      "desc": "모델링 (Modeling, Low-Code) 기반의 개발 방법으로 개발 생산성이 높으며, 대용량 데이터를 빠르고 안정적으로 처리하고, 데이터 연계 환경 변화에 유연하게 대응할 수 있습니다."
+    "components": {
+      "title": "개발부터 운영까지 다섯 가지 구성 요소",
+      "description": "개발, 테스트, 배포, 운영, 모니터링까지 연계 시스템의 전체 단계를 지원합니다.",
+      "items": [
+        {
+          "name": "산업용 표준 Adaptor",
+          "summary": "설비, PLC, DCS 등과 바로 연결하는 산업 표준 어댑터를 제공합니다. 표준 인터페이스로 설비의 추가, 교체, 개선에 대응합니다.",
+          "items": [
+            "PLC·산업 표준 프로토콜, 시스템·통신·DB, 바이오제약 설비, 방재·센서 어댑터",
+            "파일 형식 정의 도구로 파서 개발 없이 파일 해석"
+          ]
+        },
+        {
+          "name": "통합 개발 환경",
+          "summary": "모델링 기반 개발과 테스트를 한 환경에서 합니다.",
+          "items": [
+            "Modeler: Drag & Drop 데이터 연계 모델링, SQL·Script 편집기",
+            "Visual Debugger: 컴포넌트 안팎의 데이터 변화를 눈으로 확인",
+            "Tag Manager: Tag 추가·수정·조회, 주소·데이터 타입 검증, Scaling, 가상 Tag",
+            "Deploy & Release: 검증한 Adaptor를 운영 서버에 실수 없이 배포"
+          ]
+        },
+        {
+          "name": "프로세싱 엔진",
+          "summary": "연계 데이터의 수집, 처리, 전송을 안정적으로 실행합니다.",
+          "items": [
+            "Run-Time 환경, 시스템 자원, 트랜잭션 관리와 로깅",
+            "메시지 라우팅, 전달 보증, 송수신 데이터 암·복호화",
+            "다양한 표준 통신 프로토콜 지원"
+          ]
+        },
+        {
+          "name": "원격 에이전트",
+          "summary": "생산·검사·계측 설비 PC에 설치해 데이터를 연계합니다. 협력사 설비와 직접 연동할 때도 씁니다.",
+          "items": [
+            "소형 미들웨어 엔진으로 동작하며 서버와 연동",
+            "원격 Adaptor 운영과 유지관리",
+            "설비와 주고받은 모든 통신 로그 기록"
+          ]
+        },
+        {
+          "name": "시스템 운영 관리",
+          "summary": "장애에 스스로 대응하고, 운영 현황을 한 화면에서 관리합니다.",
+          "items": [
+            "장애 시 스케줄러가 Adaptor 자동 재가동(예: 5초 주기)",
+            "에러 수준별 담당자 통지와 예외 정보 저장",
+            "자체 서버 이중화(Active / Stand-by)로 고가용성 보장",
+            "서버 자원·Adaptor 상태·로그 실시간 모니터링과 처리 통계 리포트"
+          ]
+        }
+      ]
+    },
+    "adaptors": {
+      "title": "100여 종 이상의 Adaptor로 바로 연결합니다",
+      "description": "국제 산업 표준 프로토콜과 주요 PLC, 데이터베이스, 메시지 서버, 바이오제약 설비, 방재 장비를 지원합니다.",
+      "tabs": [
+        {
+          "id": "plc",
+          "tab": "PLC·산업 표준",
+          "rows": [
+            {
+              "name": "Standards",
+              "desc": "OPC DA 1.0 · 2.0 · 3.0, OPC UA, Modbus RTU/ASCII, Modbus Ethernet, Ethernet/IP, BACnet/IP, DDE"
+            },
+            {
+              "name": "Mitsubishi",
+              "desc": "Melsec A Series, Melsec Q Series"
+            },
+            {
+              "name": "Siemens",
+              "desc": "S5 Series, S7 Series"
+            },
+            {
+              "name": "Rockwell",
+              "desc": "ControlLogix Series"
+            },
+            {
+              "name": "Omron",
+              "desc": "C, CV, CVM, CS, CJ Series"
+            },
+            {
+              "name": "LS산전",
+              "desc": "Master-K Series, Glofa Series"
+            },
+            {
+              "name": "기타",
+              "desc": "Fuji Micrex-SX, GE PLC, Yaskawa Memobus, Honeywell Midas, Notifier, Stratos, VESDA, Simplex 등 60여 개 디바이스"
+            }
+          ]
+        },
+        {
+          "id": "system",
+          "tab": "시스템·통신·DB",
+          "rows": [
+            {
+              "name": "General",
+              "desc": "Directory, File (파일 형식 정의 도구로 파서 개발 없이 해석)"
+            },
+            {
+              "name": "Communication",
+              "desc": "HTTP, FTP, Socket, SMTP, SOAP, RS-232/422/485"
+            },
+            {
+              "name": "Database",
+              "desc": "Oracle, MS SQL Server, MySQL, MongoDB, ParStream, Sybase, IBM DB2, Paradox, Machbase"
+            },
+            {
+              "name": "Message Server",
+              "desc": "Tibco Rendezvous, Highway101, MQTT, Kafka"
+            },
+            {
+              "name": "JMS Provider",
+              "desc": "JoramMQ, IBM WebSphere MQ, FioranoMQ, SonicMQ"
+            }
+          ]
+        },
+        {
+          "id": "bio",
+          "tab": "바이오제약",
+          "rows": [
+            {
+              "name": "Industry Standards",
+              "desc": "OPC DA 1.0 · 2.0 · 3.0, OPC UA, SICS, ASTM, LIS2, Modbus RTU/ASCII, Modbus Ethernet"
+            },
+            {
+              "name": "Bio-pharma Equipment",
+              "desc": "GE Healthcare Chromatography Skid, Pall/Millipore UF/DF Skid, AT Virus Filter Skid, Lyophilizer, Advanced Instruments Osmometer, Beckman Coulter Vi-Cell XR, Siemens RAPIDPoint 500, Roche Cobas b221 · Cedex Bio"
+            },
+            {
+              "name": "Balance & Meter",
+              "desc": "Sartorius, Minebea Intec, Mettler Toledo, CAS 저울, Mettler Toledo pH Meter"
+            }
+          ]
+        },
+        {
+          "id": "safety",
+          "tab": "방재·센서",
+          "rows": [
+            {
+              "name": "Detectors",
+              "desc": "Honeywell Midas, Gastron, NOTIFIER, SIMPLEX, VESDA, STRATOS, EWSD, Bestouch, Minipackage, Chemical Leak"
+            },
+            {
+              "name": "Other Sensors",
+              "desc": "온도 센서, 압력 센서, 습도 센서"
+            }
+          ]
+        }
+      ]
     },
     "performance": {
-      "speedy": {
-        "title": "개발 생산성 ↑",
-        "descriptions": [
-          "모델링(Low-Code) 기반 개발 도구와 Visual Debugger 등 직관적 개발 환경",
-          "현장에서 검증된 인터페이스 및 Built-In 컴포넌트 제공",
-          "Custom 컴포넌트 개발을 위한 API 제공"
-        ]
-      },
-      "stable": {
-        "title": "운영 안정성 ↑",
-        "descriptions": [
-          "대용량 데이터 초고속 처리 Throughput 보장",
-          "Up-time 100% 검증 및 솔루션 이중화 기반 고가용성",
-          "System Monitoring 및 운영 Utility 제공"
-        ]
-      },
-      "flexible": {
-        "title": "유연성 ↑",
-        "descriptions": [
-          "다양한 설비 및 센서 연계를 위한 아키텍처 구성",
-          "설비/센서 벤더와 독립적인 시스템 구축",
-          "신규 설비 추가 및 변경에 빠르게 대응"
-        ]
-      }
-    },
-    "benefits": {
-      "eyebrow": "Business Benefits",
-      "desc": "CoreCode 솔루션 도입을 통해 제조의 가치를 제고하고, 제조 운영 및 관리 역량을 강화하여 지속적으로 성과를 개선할 수 있습니다."
-    },
-    "effectData": {
-      "factory": {
-        "title": "제조 가시성 확보 및 경쟁력 강화로",
-        "highlight": "제조 가치 제고",
-        "descriptions": [
-          "제조 현장의 실시간 파악을 통한 제조 경쟁력 강화",
-          "검사/계측 설비 데이터 관리를 통한 제품 품질 향상",
-          "제조 환경 및 안전 관련 데이터 관리를 통한 ESG 성과 개선"
-        ]
-      },
-      "database": {
-        "title": "실시간 데이터 기반 의사결정 및 분석을 통한",
-        "highlight": "운영/관리 역량 제고",
-        "descriptions": [
-          "실시간 데이터 기반으로 적기, 정확한 의사 결정",
-          "설비, 센서 증가에 대한 체계적 연결 및 데이터 관리",
-          "연계 시스템 구축 및 관리 비용 절감"
-        ]
-      },
-      "trending": {
-        "title": "설비, IoT 디바이스에 대한 운영 관리로",
-        "highlight": "지속적 성과 개선",
-        "descriptions": [
-          "현장 설비 및 현장 활동의 주요 특성 파악",
-          "데이터 분석을 통한 문제점 식별 및 지속적 개선"
-        ]
-      }
-    },
-    "functionalities": {
-      "eyebrow": "Functionalities",
-      "desc": "개발, 테스트, 배포, 운영 및 모니터링 등 시스템 개발 전체 단계를 지원할 수 있는 기능으로 구성되어 있습니다."
-    },
-    "features": {
-      "01": {
-        "title": "산업용 표준 Adaptor",
-        "desc": ["다양한 설비, PLC, DCS 대응", "표준 인터페이스로 능동적 변화 대응"]
-      },
-      "02": {
-        "title": "통합 개발 환경",
-        "desc": [
-          "모델링 기반 개발 및 테스트",
-          "Adaptor Modeler / Visual Debugger",
-          "Tag Manager 지원"
-        ]
-      },
-      "03": {
-        "title": "프로세싱 엔진",
-        "desc": [
-          "Run-Time 시스템 자원 관리",
-          "메시지 Routing 및 전달 보증",
-          "표준 통신 프로토콜 지원"
-        ]
-      },
-      "04": {
-        "title": "시스템 운영 관리",
-        "desc": ["실시간 자원 모니터링", "데이터 통계 및 분석", "원격 프로그램 변경/관리"]
-      },
-      "05": {
-        "title": "원격 에이전트",
-        "desc": ["소형 미들웨어 엔진 기능", "서버 인터페이스 연동", "원격 유지관리 및 Logging"]
-      }
+      "title": "10만 태그도 데이터 손실 없이",
+      "description": "대용량 태그 처리 테스트와 3일간의 Burn-out 테스트에서 데이터 손실 없이 안정적으로 처리했습니다.",
+      "items": [
+        {
+          "value": "10만",
+          "suffix": "태그",
+          "label": "1초 주기 수집·처리·저장·전송",
+          "desc": "Adaptor 3개, 70분 연속 테스트"
+        },
+        {
+          "value": "64.5",
+          "suffix": "시간",
+          "label": "Burn-out 테스트",
+          "desc": "PLC·Socket 연계 통합 테스트 3일 연속 수행"
+        },
+        {
+          "value": "185만",
+          "suffix": "+",
+          "label": "트랜잭션 처리",
+          "desc": "데이터 정합성 이상 없음"
+        },
+        {
+          "value": "100",
+          "suffix": "%",
+          "label": "Up-time",
+          "desc": "고객 검증, 솔루션 이중화"
+        }
+      ]
     },
     "applications": {
-      "eyebrow": "Applications",
-      "desc": "데이터 연계 솔루션으로 비즈니스 요구에 따라 스마트팩토리 구축, 환경/안전 관제, IoT Platform 구성 등 다양하게 활용할 수 있습니다."
+      "title": "스마트팩토리부터 IoT 플랫폼까지",
+      "description": "데이터 연계 솔루션으로 비즈니스 요구에 따라 다양하게 활용합니다.",
+      "items": [
+        {
+          "name": "Smart Factory",
+          "desc": "MES, 전자 배치 기록(EBR), 설비 엔지니어링(EES), 품질 관리(QMS) 시스템에 생산·물류·계측·검사 설비 데이터를 연계합니다."
+        },
+        {
+          "name": "Smart Utility/Safety",
+          "desc": "전력·공조, 초순수·오폐수, 가스·케미컬, 소방 설비를 유틸리티 관리(UMS), 안전 관제(SMCS), 지능형 방재(IDMS) 시스템과 연결합니다."
+        },
+        {
+          "name": "IoT Platform",
+          "desc": "모터, 액추에이터, 센서 등 모든 디바이스의 데이터를 수집·저장해 설비 예지보전 같은 IoT 애플리케이션과 분석에 씁니다."
+        }
+      ]
+    },
+    "records": {
+      "title": "구축 실적",
+      "description": "2005년 출시 이후 반도체·디스플레이, 2차전지, 바이오제약, 자동차·철강 등 국내외 제조 고객에게 공급했습니다.",
+      "stats": [
+        {
+          "value": "50",
+          "suffix": "+",
+          "label": "고객사"
+        },
+        {
+          "value": "400",
+          "suffix": "+",
+          "label": "솔루션 구축"
+        },
+        {
+          "value": "220",
+          "suffix": "+",
+          "label": "프로젝트"
+        }
+      ],
+      "items": [
+        {
+          "name": "반도체·디스플레이",
+          "items": [
+            "글로벌 통합방재 모니터링 시스템",
+            "반도체 표준 EES 연계(해외 사업장 포함)",
+            "해외 공장 환경안전 통합 CMS",
+            "반도체 Utility 통합 모니터링",
+            "통합 가스 모니터링 시스템(GDS)",
+            "EES·GDS·VESDA 시스템 연계",
+            "온실가스(CO2) 에너지 경영시스템"
+          ]
+        },
+        {
+          "name": "2차전지",
+          "items": [
+            "충·방전기 통합 모니터링 시스템",
+            "FDC·EES 연계 시스템",
+            "2차전지 리사이클 공장 MES 연계"
+          ]
+        },
+        {
+          "name": "바이오제약·식품",
+          "items": [
+            "전자 배치 기록(EBR) 연계",
+            "물류 ERP·전자저울 연계",
+            "FEMS·ERP 데이터 수집 시스템",
+            "생산정보시스템",
+            "에너지관리시스템(EMS) 연계"
+          ]
+        },
+        {
+          "name": "자동차·철강",
+          "items": [
+            "엔진공장 가공라인 MES",
+            "지능형 공장 시스템",
+            "연구소 환경인증관리·전장검사 시스템",
+            "해외 공장 제조 IoT 플랫폼",
+            "마그네슘 공장 조업시스템 고도화",
+            "통합보안방재 시스템"
+          ]
+        },
+        {
+          "name": "전기·전자·일반제조",
+          "items": [
+            "정밀유리 설비 I/F 인프라",
+            "지능형 위기관리 시스템(IRMS)",
+            "협력사 부품 품질 실시간 연계",
+            "공장 RMS 연계"
+          ]
+        },
+        {
+          "name": "공공·기타",
+          "items": [
+            "통합 폐수처리 시스템",
+            "테마파크 연계 시스템"
+          ]
+        }
+      ]
     }
   },
   "nexumm": {
     "lx": {
-      "description": "입고부터 출고까지 물류 전 과정을 실시간으로 추적·가시화하는 차세대 창고 관리 시스템(WMS), 리슬(RHISTLE)의 Nexumm LX를 소개합니다.",
+      "description": "WMS·WES 등 물류 애플리케이션을 하나의 플랫폼에서 운영하는 AI 기반 물류 애플리케이션 플랫폼, 리슬(RHISTLE)의 Nexumm LX를 소개합니다.",
       "hero": {
         "code": "LX",
         "name": "Nexumm LX",
         "tagline": "재고의 모든 순간을 추적하다",
-        "description": "입고부터 출고까지 물류 전 과정을 실시간으로 추적·가시화하는 차세대 창고 관리 시스템(WMS)입니다."
+        "description": "WMS·WES 등 물류 애플리케이션을 하나의 플랫폼에서 운영하는 AI 기반 물류 애플리케이션 플랫폼입니다."
       },
-      "sections": {
-        "overview": {
-          "eyebrow": "Overview",
-          "title": "실시간 재고 가시성 기반 WMS",
-          "description": "멀티테넌트·다중 창고 환경에서 재고의 위치·수량·상태를 단일 화면에서 관리하고, ERP와 양방향으로 연계합니다."
-        },
-        "keyFeatures": {
-          "eyebrow": "Key Features",
-          "title": "정확하고, 추적 가능하며, 확장된다"
-        },
-        "functionalities": {
-          "eyebrow": "Functionalities",
-          "title": "입고부터 출고까지, 재고 추적의 전 과정",
-          "description": "재고 관리·추적을 중심으로 입고·출고·동기화·모바일 작업까지 창고 운영 전 단계를 지원합니다."
-        },
-        "benefits": {
-          "eyebrow": "Business Benefits",
-          "title": "재고를 보이게 하면, 비용이 줄어든다"
-        },
-        "applications": {
-          "eyebrow": "Applications",
-          "title": "다양한 창고 운영 환경에 적용"
-        }
-      },
-      "highlights": {
+      "compare": {
+        "title": "시스템을 잇는 대신, 하나의 플랫폼으로",
+        "description": "ERP, WMS, 자동화 설비가 각자 데이터를 관리하면 운영자는 여러 시스템을 오가며 일하고, 바뀔 때마다 개발이 필요합니다. Nexumm LX는 모든 물류 애플리케이션을 공통 데이터와 공통 UX 위에서 하나처럼 동작하게 합니다.",
+        "before": "기존 개별 솔루션",
+        "after": "Nexumm LX",
         "items": [
           {
-            "title": "실시간 재고 가시성",
-            "detail": "로케이션 단위로 수량·상태를 실시간 동기화"
+            "before": "데이터",
+            "beforeDesc": "시스템마다 따로 저장하고, 통합 리포트를 만들 때마다 별도로 개발합니다.",
+            "after": "단일 데이터 레이어",
+            "afterDesc": "모든 애플리케이션이 같은 재고와 상태 정보를 실시간으로 공유합니다."
           },
           {
-            "title": "End-to-End 추적성",
-            "detail": "Lot·Serial 기반으로 입고부터 출고까지 전 이력 추적"
+            "before": "확장",
+            "beforeDesc": "벤더별로 따로 프로젝트를 진행하고, 개월 단위 SI가 필요합니다.",
+            "after": "앱을 더하듯 확장",
+            "afterDesc": "플랫폼 위에 애플리케이션을 추가하는 방식으로 주 단위에 적용합니다."
           },
           {
-            "title": "ERP 자동 연계",
-            "detail": "파일 어댑터와 API 폴링 어댑터로 입·출고 지시 자동 수신"
+            "before": "지능화",
+            "beforeDesc": "앱마다 룰 엔진을 따로 두고, AI는 별도 프로젝트로 진행합니다.",
+            "after": "플랫폼 공용 AI 엔진",
+            "afterDesc": "모든 애플리케이션이 같은 AI 엔진과 데이터로 함께 학습합니다."
           },
           {
-            "title": "멀티테넌트 클라우드",
-            "detail": "회사·창고별 격리 운영, 글로벌 다거점 확산형"
+            "before": "사용자 경험",
+            "beforeDesc": "시스템마다 화면, 로그인, 용어가 다릅니다.",
+            "after": "공통 UX",
+            "afterDesc": "하나의 콘솔과 공통 관리 지표로 모든 애플리케이션을 운영합니다."
           }
         ]
       },
-      "features": {
-        "accurate": {
-          "title": "재고 정확도",
-          "descriptions": [
-            "바코드 스캔 기반 무오류 현장 작업",
-            "실시간 동기화로 장부-실물 재고 일치",
-            "가입고로 입고 지연 없이 수량 선반영"
-          ]
-        },
-        "traceable": {
-          "title": "추적성",
-          "descriptions": [
-            "Lot·Serial 단위 전 이력 관리",
-            "입고→보관→출고 전 과정 추적",
-            "규제 대응을 위한 이력 추적성 확보"
-          ]
-        },
-        "scalable": {
-          "title": "확장성",
-          "descriptions": [
-            "멀티테넌트 SaaS 아키텍처",
-            "다중 창고·글로벌 다거점 운영",
-            "클라우드 기반 빠른 확산"
-          ]
-        }
+      "apps": {
+        "title": "WMS와 WES를 시작으로, 물류 애플리케이션을 한곳에",
+        "description": "창고 관리(WMS)와 창고 실행(WES)을 핵심으로, 공정 반송부터 운송·오더·야드까지 같은 플랫폼 위에서 넓혀 갑니다.",
+        "featuresLabel": "주요 기능",
+        "extendedLabel": "확장 애플리케이션",
+        "core": [
+          {
+            "name": "WMS",
+            "full": "Warehouse Management System",
+            "ko": "창고 관리 시스템",
+            "summary": "실시간 재고 가시성과 End-to-End 추적성을 바탕으로 입고부터 출고까지 창고 운영을 통합 관리하고 최적화합니다.",
+            "features": [
+              {
+                "title": "입고·검수·로케이션 지정",
+                "desc": "ASN 기반 입고 예약, 검수 조건과 저장 우선순위에 따른 로케이션 자동 배정"
+              },
+              {
+                "title": "재고 관리·실시간 추적",
+                "desc": "SKU·로트·시리얼·유통기한 단위 재고 정확도 99% 이상, 재고 실사·조정, 재고 부족 알람, 이력 추적"
+              },
+              {
+                "title": "피킹·패킹·출하",
+                "desc": "웨이브·존·배치 피킹 전략, 패킹 검증, 운송장 발행, 출하 명세서 생성"
+              },
+              {
+                "title": "VAS(Value Added Service)",
+                "desc": "고객과 시장 요구에 맞춘 조립·가공 등 부가 서비스 관리"
+              },
+              {
+                "title": "멀티 테넌트",
+                "desc": "고객별 창고를 독립적으로 운영하고 개별 KPI 대시보드 제공"
+              }
+            ]
+          },
+          {
+            "name": "WES",
+            "full": "Warehouse Execution System",
+            "ko": "창고 실행 시스템",
+            "summary": "사람과 자동화 설비를 하나의 흐름으로 연결하고, 작업 우선순위와 자원 상태에 따라 실행을 실시간으로 최적화합니다.",
+            "features": [
+              {
+                "title": "실시간 태스크 오케스트레이션",
+                "desc": "피커·AGV/AMR·컨베이어의 태스크를 우선순위, 근접성, 처리 능력에 따라 초 단위로 재계산"
+              },
+              {
+                "title": "동적 웨이브 재편성",
+                "desc": "운송차량 지연, 인력 결원, 긴급 오더에 맞춰 웨이브 자동 재구성"
+              },
+              {
+                "title": "설비 부하 분산·트래픽 관리",
+                "desc": "병목을 감지하면 우회 경로로 즉시 재배분"
+              },
+              {
+                "title": "AI 최적화·이상 탐지",
+                "desc": "인력·설비 스케줄 조정, 물류설비 예지 정비, Vision AI 기반 라벨 검사"
+              },
+              {
+                "title": "물류설비 제어",
+                "desc": "AGV/AMR(VDA 5050), 컨베이어·소터·AS/RS(OPC UA, PLC)와 직접 연동해 명령 전송과 상태 수집"
+              }
+            ]
+          }
+        ],
+        "extended": [
+          {
+            "name": "MCS",
+            "full": "Material Control System",
+            "desc": "공정 간 자재·WIP 반송 경로 선정과 이동 지시"
+          },
+          {
+            "name": "TMS",
+            "full": "Transportation Management",
+            "desc": "경로·운송사·화물 정산"
+          },
+          {
+            "name": "OMS",
+            "full": "Order Management",
+            "desc": "옴니채널 오더 통합"
+          },
+          {
+            "name": "YMS",
+            "full": "Yard Management",
+            "desc": "도크 스케줄링과 야드 내 트럭·컨테이너 이동 관제"
+          },
+          {
+            "name": "+N",
+            "full": "Custom / Partner Apps",
+            "desc": "재사용 컴포넌트와 로우코드 스튜디오로 고객 맞춤 앱 개발·배포"
+          }
+        ]
       },
-      "functionalities": {
-        "01": {
-          "title": "입고 관리",
-          "desc": [
-            "ERP 입고 지시 수신",
-            "입고 예정 관리",
-            "가입고(수량 선반영·로케이션 미배정)",
-            "입고 검수"
-          ]
-        },
-        "02": {
-          "title": "출고 관리",
-          "desc": ["ERP 출고 지시 수신", "피킹·패킹", "출고 검증"]
-        },
-        "03": {
-          "title": "재고 관리·추적",
-          "desc": [
-            "로케이션 관리",
-            "실시간 재고 현황",
-            "Lot·Serial 추적",
-            "재고 실사(Cycle Count) 및 조정"
-          ]
-        },
-        "04": {
-          "title": "기준정보·동기화",
-          "desc": ["품목·BOM WMS 동기화(Pull)", "표준 기준정보 관리"]
-        },
-        "05": {
-          "title": "모바일 작업",
-          "desc": ["PDA 바코드 스캔 기반 현장 작업", "입고·피킹·실사 모바일 지원"]
-        }
-      },
-      "benefits": {
-        "packageSearch": {
-          "title": "재고 가시성 확보로",
-          "highlight": "재고 정확도 향상",
-          "descriptions": [
-            "실시간 재고로 결품·과재고 방지",
-            "장부 재고 신뢰도 제고",
-            "재고 회전율 개선"
-          ]
-        },
-        "trendingUp": {
-          "title": "작업 효율 제고로",
-          "highlight": "운영비 절감",
-          "descriptions": ["작업 동선 최적화", "오피킹(오출고) 방지", "바코드 작업으로 처리량 향상"]
-        },
-        "boxes": {
-          "title": "공급망 대응으로",
-          "highlight": "규제 준수·대응력 강화",
-          "descriptions": [
-            "ERP 연계로 적기 입·출고",
-            "이력 추적성 기반 규제 준수",
-            "글로벌 다거점 표준 운영"
-          ]
-        }
-      },
-      "applications": {
+      "scenarios": {
+        "title": "현장 시나리오",
+        "description": "제조 창고와 이커머스 물류센터에서 Nexumm LX가 일하는 방식입니다. 수치는 도입 시 기대 효과입니다.",
         "items": [
-          "원자재·완제품·VMI 창고",
-          "3PL·물류센터",
-          "글로벌 다거점 운영",
-          "제조-물류 통합 환경"
+          {
+            "id": "raw",
+            "tab": "원자재 창고",
+            "app": "WMS",
+            "title": "제조업 원자재 창고",
+            "outcomeLabel": "기대 효과",
+            "steps": [
+              {
+                "time": "07:00",
+                "title": "원자재 입고·품질검사 연동",
+                "items": [
+                  "협력업체 트럭 도착 시 ASN 기반 입고 예약",
+                  "품질검사(IQC) 결과와 자동 연동",
+                  "합격 자재는 로트·위치를 관리하며 입고",
+                  "불합격 자재는 격리 구역으로 자동 분리"
+                ],
+                "outcome": "입고 시간 50% 단축"
+              },
+              {
+                "time": "08:30",
+                "title": "생산 오더 기반 원자재 불출",
+                "items": [
+                  "MES에서 작업지시 수신",
+                  "BOM에 따라 필요 자재 피킹 지시",
+                  "선입선출·유통기한 기준에 따라 불출",
+                  "자재 부족 시 생산 착수 전 사전 알람"
+                ],
+                "outcome": "피커 이동거리 25% 단축"
+              },
+              {
+                "time": "14:00",
+                "title": "로트 추적",
+                "items": [
+                  "품질 이슈 발생 시 사용된 로트를 역추적해 영향 범위 즉시 확인"
+                ],
+                "outcome": "품질 이슈 추적 일 → 분"
+              },
+              {
+                "time": "17:00",
+                "title": "재고 관리·ERP 동기화",
+                "items": [
+                  "모바일 스캐너 기반 순환 실사",
+                  "MES·ERP와 재고를 실시간 동기화해 생산계획 정확도 향상"
+                ],
+                "outcome": "마감 시간 60분 → 10분"
+              }
+            ]
+          },
+          {
+            "id": "finished",
+            "tab": "완제품 창고",
+            "app": "WMS",
+            "title": "제조업 완제품 창고",
+            "outcomeLabel": "기대 효과",
+            "steps": [
+              {
+                "time": "입고",
+                "title": "생산라인 완성품 입고",
+                "items": [
+                  "완제품 바코드 스캔과 동시에 완제품 창고 이동 처리(MES 연동)"
+                ],
+                "outcome": "입고 실시간 처리"
+              },
+              {
+                "time": "포장·보관",
+                "title": "팔레타이징과 보관",
+                "items": [
+                  "보관용 박스 포장과 팔레타이징",
+                  "팔레트 단위 최적 로케이션 실시간 자동 배정",
+                  "완성 팔레트는 무인지게차가 지정 랙으로 자동 이동"
+                ],
+                "outcome": "포장~보관 리드타임 60% 단축"
+              },
+              {
+                "time": "출하 준비",
+                "title": "지게차 기반 랙 입·출고",
+                "items": [
+                  "출하 지시에 따라 지게차로 팔레트 입고",
+                  "팔레트를 출하장으로 옮겨 출고"
+                ],
+                "outcome": "지게차 이동거리 30% 단축"
+              },
+              {
+                "time": "출하",
+                "title": "출하와 배차 연동",
+                "items": [
+                  "출하검사와 출하전표 발행",
+                  "출하적재목록 발행과 배차 연동"
+                ],
+                "outcome": "마감 시간 단축"
+              }
+            ]
+          },
+          {
+            "id": "ecommerce",
+            "tab": "이커머스 창고",
+            "app": "WMS",
+            "title": "B2C 이커머스 창고",
+            "outcomeLabel": "기대 효과",
+            "steps": [
+              {
+                "time": "07:00",
+                "title": "브랜드별 입고 자동 매칭",
+                "items": [
+                  "ASN으로 브랜드·SKU·로트별 자동 분류와 최적 로케이션 지정",
+                  "검수자는 예외만 확인"
+                ],
+                "outcome": "입고 리드타임 40% 단축"
+              },
+              {
+                "time": "09:00",
+                "title": "웨이브 자동 릴리스",
+                "items": [
+                  "운송사 픽업 시간·SLA·주문 우선순위를 고려한 웨이브 자동 생성",
+                  "피커는 PDA 안내에 따라 피킹 장소로 이동"
+                ],
+                "outcome": "피커 이동거리 25% 단축"
+              },
+              {
+                "time": "14:00",
+                "title": "멀티 클라이언트 패킹",
+                "items": [
+                  "SKU를 스캔하면 브랜드별 요구사항(박스, 추가품, 리본)을 자동 표시"
+                ],
+                "outcome": "패킹 오류 90% 감소"
+              },
+              {
+                "time": "17:00",
+                "title": "운송사 픽업과 마감",
+                "items": [
+                  "운송사 API로 운송장 자동 발행·부착",
+                  "운송사별 출하적재목록 생성과 EDI 전송",
+                  "픽업 확인 시 재고 자동 차감"
+                ],
+                "outcome": "마감 시간 60분 → 10분"
+              }
+            ]
+          },
+          {
+            "id": "automation",
+            "tab": "포장·적치 자동화",
+            "app": "WES",
+            "title": "완제품 창고 포장·적치 자동화",
+            "outcomeLabel": "연계",
+            "steps": [
+              {
+                "time": "01",
+                "title": "완제품 창고 이동",
+                "items": [
+                  "컨베이어·AMR로 완제품을 창고 투입구까지 이동",
+                  "WES가 입고 동선을 실시간 지시하고 포장 대기열 관리"
+                ],
+                "outcome": "컨베이어·AMR 동선 지시"
+              },
+              {
+                "time": "02",
+                "title": "자동 포장·박스 라벨 부착",
+                "items": [
+                  "자동포장기 투입과 바코드 스캔(MES 연동)",
+                  "박스 단위 자동 포장, 박스 라벨 자동 발행·부착",
+                  "박스 잔여량 실시간 관리, 부족 시 사전 알람"
+                ],
+                "outcome": "포장설비·BCR·라벨기, MES"
+              },
+              {
+                "time": "03",
+                "title": "팔레트 적재·라벨 발행",
+                "items": [
+                  "팔레타이저가 박스를 팔레트 단위로 자동 적재",
+                  "팔레트 라벨 자동 발행·부착",
+                  "팔레트 ID와 박스 ID 매핑 정보를 WMS로 전송"
+                ],
+                "outcome": "팔레타이저·라벨기, WMS"
+              },
+              {
+                "time": "04",
+                "title": "무인지게차 랙 적치",
+                "items": [
+                  "WMS에서 팔레트 저장 위치 수신",
+                  "무인지게차(AGV/AMR)에 이동 지시",
+                  "지정 랙 사용 불가 등 비상 상황 대응",
+                  "적치 완료 후 WMS로 전송"
+                ],
+                "outcome": "무인지게차, WMS"
+              }
+            ]
+          },
+          {
+            "id": "disruption",
+            "tab": "돌발 상황 대응",
+            "app": "WES",
+            "title": "이커머스 창고 돌발 상황",
+            "outcomeLabel": "단계",
+            "steps": [
+              {
+                "time": "T+0",
+                "title": "돌발 상황 발생",
+                "items": [
+                  "피커 2명 조퇴",
+                  "AMR-07 배터리 12%",
+                  "VIP 긴급 오더 47건 유입"
+                ],
+                "outcome": "돌발 상황 인지"
+              },
+              {
+                "time": "T+4초",
+                "title": "감지·재계산 시작",
+                "items": [
+                  "WES가 세 이벤트를 동시에 인지",
+                  "진행 중인 웨이브 12개, 태스크 340건의 재할당 시뮬레이션"
+                ],
+                "outcome": "시나리오 평가"
+              },
+              {
+                "time": "T+2분",
+                "title": "자동 재배치 실행",
+                "items": [
+                  "AMR-07은 충전 스테이션으로 이동",
+                  "AMR-11·AMR-13에 업무 재할당",
+                  "VIP 긴급 오더 웨이브 우선 릴리스",
+                  "잔여 인력 재배치, 작업 리더에게 통보"
+                ],
+                "outcome": "자동 업무 실행"
+              },
+              {
+                "time": "T+5분",
+                "title": "정상 리듬 회복",
+                "items": [
+                  "전체 처리량 유지",
+                  "VIP 오더 SLA 준수",
+                  "마감 시간 준수"
+                ],
+                "outcome": "작업 정상화"
+              }
+            ]
+          }
+        ]
+      },
+      "ai": {
+        "title": "AI는 플랫폼의 기본 역량입니다",
+        "description": "예측, 최적화, 이상 탐지, 자연어 지원을 하나의 AI Foundation으로 제공하고, 모든 애플리케이션이 같은 데이터로 학습합니다.",
+        "items": [
+          {
+            "name": "Predict",
+            "meta": "Safety Stock · Stockout Risk",
+            "summary": "과거와 현재의 물류 데이터를 분석해 안전 재고와 재고 부족 위험을 예측합니다."
+          },
+          {
+            "name": "Optimize",
+            "meta": "Dynamic Slotting · Picking",
+            "summary": "창고 레이아웃, SKU 특성, 작업 동선과 작업량을 분석해 최적의 운영 방법을 제시합니다."
+          },
+          {
+            "name": "Detect",
+            "meta": "Inventory Anomaly · Process Delay",
+            "summary": "재고·작업·설비 데이터를 실시간으로 모니터링해 이상 징후를 조기에 감지합니다."
+          },
+          {
+            "name": "Assist",
+            "meta": "Warehouse Copilot",
+            "summary": "자연어 질문에 답하고, 데이터 분석으로 운영자의 빠른 의사결정을 돕습니다."
+          }
+        ]
+      },
+      "lowcode": {
+        "title": "현장이 바뀔 때마다 SI 프로젝트를 하지 않습니다",
+        "description": "Low-Code Studio로 화면, 워크플로우, 리포트를 직접 만들고 바꿉니다. 벤더 의존도는 낮추고 현장에서 시스템을 넓혀 갑니다.",
+        "before": {
+          "label": "기존 방식",
+          "value": "3–6개월",
+          "steps": [
+            "요건 정의와 벤더 견적",
+            "커스터마이징 개발과 테스트",
+            "사용자 교육과 배포"
+          ]
+        },
+        "after": {
+          "label": "Nexumm LX",
+          "value": "일 단위",
+          "steps": [
+            "화면·워크플로우·리포트 조립",
+            "룰 엔진으로 조건과 액션을 시각적으로 설정",
+            "바로 배포"
+          ]
+        }
+      },
+      "operations": {
+        "title": "어떤 시스템과도 연결되고, 어디서든 안정적으로",
+        "items": [
+          {
+            "name": "시스템 연동",
+            "desc": "ERP·SCM·MES, 재무·정산, BI와 3PL 화주사, 운송사(CJ·한진·로젠 등), 이커머스 채널 API를 각 규격에 맞춰 연동합니다. OPC UA·EDI 등 산업 표준을 지원합니다."
+          },
+          {
+            "name": "클라우드·온프레미스",
+            "desc": "고객 환경과 보안 정책에 맞춰 배포하고, 컨테이너 기반 구성으로 특정 인프라에 묶이지 않습니다."
+          },
+          {
+            "name": "보안·감사",
+            "desc": "역할 기반 접근 제어(RBAC), 계정·개인정보 암호화, 데이터 변경과 접근 이력 관리를 제공합니다."
+          },
+          {
+            "name": "운영 안정성",
+            "desc": "모듈별 독립 배포(MSA)로 장애를 격리하고, 장애를 감지하면 컨테이너를 자동으로 다시 띄웁니다."
+          }
+        ]
+      },
+      "metrics": {
+        "title": "숫자로 보는 도입 효과",
+        "description": "WMS·WES 도입 시 일반적으로 기대되는 운영 개선 지표입니다(업계 벤치마크).",
+        "sourceLabel": "출처",
+        "items": [
+          {
+            "value": "10–50",
+            "suffix": "%",
+            "label": "피커 생산성 향상",
+            "source": "SC Junction"
+          },
+          {
+            "value": "99",
+            "suffix": "%+",
+            "label": "출하 정확도",
+            "source": "SC Junction"
+          },
+          {
+            "value": "10–40",
+            "suffix": "%",
+            "label": "창고 활용률 향상",
+            "source": "SC Junction"
+          },
+          {
+            "value": "80",
+            "suffix": "%",
+            "label": "관리 오버헤드 감소(WES)",
+            "source": "Blue Yonder"
+          },
+          {
+            "value": "15",
+            "suffix": "%",
+            "label": "총 물동 처리량 향상(WES)",
+            "source": "Blue Yonder"
+          },
+          {
+            "value": "25–50",
+            "suffix": "%",
+            "label": "자동화 환경 WMS 연간 ROI",
+            "source": "Tejas Software"
+          }
         ]
       }
     },
     "vx": {
-      "description": "설비·환경·안전 데이터를 실시간으로 모니터링하고 디지털 트윈으로 시각화하는 통합 관제 솔루션, 리슬(RHISTLE)의 Nexumm VX를 소개합니다.",
+      "description": "설비·안전 데이터를 실시간으로 모니터링하고 시각화하는 AI 디지털 트윈 플랫폼, 리슬(RHISTLE)의 Nexumm VX를 소개합니다.",
       "hero": {
         "code": "VX",
         "name": "Nexumm VX",
         "tagline": "데이터를 보이게, 현장을 살아있게",
-        "description": "설비·환경·안전 데이터를 실시간으로 모니터링하고 디지털 트윈으로 시각화하는 통합 관제 솔루션입니다."
+        "description": "설비·안전 데이터를 실시간으로 모니터링하고 시각화하는 AI 디지털 트윈 플랫폼입니다."
       },
-      "sections": {
-        "overview": {
-          "eyebrow": "Overview",
-          "title": "실시간 통합 관제 & 디지털 트윈",
-          "description": "CoreCode가 수집·표준화한 데이터를 그대로 받아 한 화면에서 현장을 가시화하고 이상을 조기에 감지합니다."
-        },
-        "synergy": {
-          "label": "Synergy with CoreCode",
-          "corecodeSub": "데이터 수집·표준화",
-          "vxSub": "관제·디지털 트윈",
-          "description": "CoreCode가 모은 설비·센서 데이터를 별도 연계 개발 없이 즉시 받아, VX가 실시간 관제와 디지털 트윈으로 시각화합니다."
-        },
-        "keyFeatures": {
-          "eyebrow": "Key Features",
-          "title": "보이고, 연결되고, 앞서 대응한다"
-        },
-        "functionalities": {
-          "eyebrow": "Functionalities",
-          "title": "수집부터 분석까지, 통합 관제의 전 과정"
-        },
-        "benefits": {
-          "eyebrow": "Business Benefits",
-          "title": "보이면 빨라지고, 빨라지면 안전해진다"
-        },
-        "applications": {
-          "eyebrow": "Applications",
-          "title": "다양한 관제 환경에 적용"
-        }
-      },
-      "highlights": {
+      "compare": {
+        "title": "사후 대응에서 선제적 예지로",
+        "description": "기존 관제는 영역마다 시스템이 나뉘고 사고가 난 뒤에야 알람이 울립니다. Nexumm VX는 현장 데이터를 한 플랫폼으로 모아 이상 징후를 먼저 찾아냅니다.",
+        "before": "기존 관제의 한계",
+        "after": "Nexumm VX",
         "items": [
           {
-            "title": "CoreCode 네이티브 연계",
-            "detail": "100여 종 어댑터로 수집·표준화된 데이터를 즉시 활용"
+            "before": "파편화된 시스템",
+            "beforeDesc": "제조·물류·안전 영역별로 관제 시스템과 화면이 분리되어 종합적인 상황 판단이 늦어집니다.",
+            "after": "통합 가시성",
+            "afterDesc": "현장 데이터를 단일 플랫폼으로 모아 도메인을 넘나드는 관제를 실현합니다."
           },
           {
-            "title": "디지털 트윈 시각화",
-            "detail": "현장을 3D로 재현해 설비·구역 상태를 직관적으로 표현"
+            "before": "사후 대응 중심",
+            "beforeDesc": "사고가 나거나 임계치를 넘은 뒤에야 알람이 울리고, 센서 드리프트로 오탐·미탐이 생겨 골든타임을 놓칩니다.",
+            "after": "선제적 지능형 관제",
+            "afterDesc": "AI와 실시간 복합 이벤트 처리(CEP)로 고장과 사고 징후를 미리 포착하고 스마트 알람을 보냅니다."
           },
           {
-            "title": "실시간 통합 대시보드",
-            "detail": "설비·환경·안전·에너지 데이터를 단일 화면에서"
+            "before": "낮은 확장성",
+            "beforeDesc": "도메인마다 별도 플랫폼을 쓰고, 영역을 넓힐 때마다 데이터와 화면을 하드코딩으로 새로 만듭니다.",
+            "after": "유연한 확장성",
+            "afterDesc": "MSA 기반 로우코드 모델링으로 새 관제 영역을 빠르게 추가합니다."
           },
           {
-            "title": "지능형 이상 감지",
-            "detail": "임계치·패턴 기반 알람으로 조기 경보"
+            "before": "현장 가시성 부족",
+            "beforeDesc": "2D 도면과 텍스트 중심 화면으로는 FAB 안의 가스 확산 경로와 위치를 입체적으로 파악하기 어렵습니다.",
+            "after": "3D 디지털 트윈 가시화",
+            "afterDesc": "설비 배치와 물류 동선을 실제와 같은 3D 공간에서 실시간으로 확인합니다."
           }
         ]
       },
-      "features": {
-        "visible": {
-          "title": "가시성",
-          "descriptions": ["디지털 트윈 3D 시각화", "단일 통합 대시보드", "구역·설비 단위 드릴다운"]
-        },
-        "connected": {
-          "title": "연계성",
-          "descriptions": [
-            "CoreCode 기반 즉시 연계",
-            "OPC·Modbus 등 멀티 프로토콜",
-            "이기종 데이터 통합"
-          ]
-        },
-        "proactive": {
-          "title": "선제 대응",
-          "descriptions": ["실시간 이상 감지", "조기 경보 및 알림", "예지보전 기반 마련"]
-        }
+      "architecture": {
+        "title": "수집부터 AI 예측까지, 5단계로 연결됩니다",
+        "description": "현장 데이터 수집, 통합 저장, 모델링, 시각화, AI 분석이 하나의 아키텍처로 이어집니다.",
+        "steps": [
+          {
+            "name": "Data Edge",
+            "summary": "정형·비정형 데이터 수집",
+            "items": [
+              "설비·센서·PLC·CCTV 등 현장 소스를 단일 채널로 연결",
+              "OPC UA 등 표준 프로토콜, 플러그 앤 플레이 수집",
+              "로컬 버퍼링으로 네트워크 단절 시 데이터 유실 방지",
+              "온프레미스·클라우드 지원"
+            ]
+          },
+          {
+            "name": "Data Hub",
+            "summary": "시계열·이벤트 데이터 통합 관리",
+            "items": [
+              "TimescaleDB·InfluxDB 기반 대용량 시계열 저장",
+              "이벤트·알람·로그 통합 저장",
+              "분산 저장된 데이터를 단일 조회 API로 제공",
+              "보존 정책과 압축으로 저장 비용 최적화"
+            ]
+          },
+          {
+            "name": "Modeling",
+            "summary": "기준정보·디지털 트윈 모델링",
+            "items": [
+              "설비·공간·프로세스를 3D 디지털 트윈으로 구성",
+              "실제 설비와 데이터 태그를 논리·물리 계층으로 매핑",
+              "같은 설비는 템플릿 하나로 반복 적용(예: Gas Cabinet 50대)",
+              "현장 변화를 트윈에 실시간 동기화"
+            ]
+          },
+          {
+            "name": "Visualization",
+            "summary": "대시보드와 실시간 모니터링",
+            "items": [
+              "설비·물류·안전 현황을 단일 대시보드에서 확인",
+              "심각도별 이벤트·알람 관리",
+              "디지털 트윈 기반 2D/3D 공간 시각화",
+              "드래그 앤 드롭 위젯, 모바일·원격 접근"
+            ]
+          },
+          {
+            "name": "AI Anomaly Detection & Prediction",
+            "summary": "이상 감지와 예측",
+            "items": [
+              "복합 이벤트 처리로 이상 징후 즉시 감지",
+              "임계치 도달 시간과 위험 확산 예측",
+              "건전성 지수·잔존 수명 기반 예지 정비",
+              "알람 우선순위 자동 분류로 오탐 최소화, 권고 조치 제공"
+            ]
+          }
+        ],
+        "corecode": "단순하고 표준화된 연계는 VX에 내장된 Edge로, 비표준·이기종 설비 연계는 100여 종 이상의 어댑터를 갖춘 CoreCode로 처리합니다.",
+        "corecodeLink": "CoreCode 보기"
       },
-      "functionalities": {
-        "01": {
-          "title": "데이터 수집·연계",
-          "desc": ["CoreCode 연동", "표준 프로토콜(OPC·Modbus 등) 수집", "이기종 데이터 통합"]
-        },
-        "02": {
-          "title": "실시간 대시보드",
-          "desc": ["설비 가동 현황 시각화", "환경·안전 KPI 모니터링", "사용자 정의 대시보드"]
-        },
-        "03": {
-          "title": "디지털 트윈",
-          "desc": ["3D 현장 모델", "실데이터 매핑", "구역·설비 드릴다운"]
-        },
-        "04": {
-          "title": "이벤트·알람 관리",
-          "desc": ["임계치·패턴 기반 알람", "이상 감지", "알림 및 대응 이력 관리"]
-        },
-        "05": {
-          "title": "통계·분석",
-          "desc": ["추세 분석", "가동률·환경 통계", "리포트 생성"]
-        }
+      "engines": {
+        "title": "확정적 탐지와 확률적 예측을 함께 씁니다",
+        "description": "CEP의 확정적 탐지와 AI의 확률적 예측을 결합해 오탐을 줄이고, 현장 작업자에게 바로 대응 가이드를 보냅니다.",
+        "items": [
+          {
+            "name": "Real-time CEP Engine",
+            "tech": "Apache Flink",
+            "summary": "정의된 패턴의 이상 징후를 실시간 복합 이벤트 처리로 즉시 감지합니다.",
+            "items": [
+              "배터리 급락·AGV 스톨 패턴 실시간 매칭",
+              "다중 설비 간 상관관계 기반 복합 장애 탐지",
+              "500ms 이내 초저지연 알람 발행"
+            ]
+          },
+          {
+            "name": "AI Predictive Engine",
+            "tech": "Isolation Forest",
+            "summary": "과거 데이터를 학습해 정형화되지 않은 이상 징후를 먼저 포착합니다.",
+            "items": [
+              "정형화되지 않은 미세한 데이터 변동 감지",
+              "이상 점수(Anomaly Score) 기반 예지 정비 지원",
+              "로컬 GPU(Ollama) 연동으로 데이터 보안 강화"
+            ]
+          }
+        ]
+      },
+      "domains": {
+        "title": "한 플랫폼으로 여러 현장을 관제합니다",
+        "description": "데이터 스키마 표준화, 플러그인 방식 UI 프레임워크, 템플릿 기반 롤아웃으로 새 도메인을 빠르게 추가합니다.",
+        "items": [
+          {
+            "name": "제조·설비",
+            "desc": "주요 인프라 가동 상태와 공정 시계열 트렌드, 생산 설비의 결함 징후를 추적합니다."
+          },
+          {
+            "name": "물류·이송",
+            "desc": "대규모 공정 물류와 AGV·AMR의 이동 경로, 실시간 이송 상태를 모니터링합니다(VDA 5050)."
+          },
+          {
+            "name": "안전",
+            "desc": "위험 구역 진입과 화재·가스 징후를 감지해 무재해 현장을 만듭니다."
+          }
+        ]
       },
       "benefits": {
-        "layoutDashboard": {
-          "title": "통합 가시성으로",
-          "highlight": "운영·관리 역량 제고",
-          "descriptions": [
-            "분산 데이터의 단일 관제",
-            "실시간 기반 의사결정",
-            "디지털 트윈으로 직관적 파악"
-          ]
-        },
-        "shieldAlert": {
-          "title": "선제적 위기 대응으로",
-          "highlight": "안전·안정성 강화",
-          "descriptions": ["화재·가스·환경 이상 조기 감지", "위기 대응 속도 향상", "사고 사전 예방"]
-        },
-        "trendingUp": {
-          "title": "데이터 기반 개선으로",
-          "highlight": "지속적 성과 제고",
-          "descriptions": ["통계·분석으로 문제 식별", "예지보전 기반 마련", "에너지·ESG 성과 개선"]
-        }
-      },
-      "applications": {
+        "title": "도입 효과",
         "items": [
-          "스마트팩토리 설비 관제",
-          "통합 방재(화재·가스·온도·CCTV)",
-          "에너지·환경 모니터링",
-          "안전 관제"
+          {
+            "value": 60,
+            "label": "업무 효율성 향상",
+            "desc": "수동 기록과 데이터 입력 자동화"
+          },
+          {
+            "value": 50,
+            "label": "TCO 절감",
+            "desc": "오픈소스 스택과 IT 운영 효율화"
+          },
+          {
+            "value": 40,
+            "label": "이상 조기 감지율 향상",
+            "desc": "AI·CEP 기반 예지 정비로 장애와 다운타임 예방"
+          },
+          {
+            "value": 100,
+            "label": "데이터 정합성 확보",
+            "desc": "500ms 이내 실시간 데이터 파이프라인"
+          }
+        ]
+      },
+      "cases": {
+        "title": "구축 사례",
+        "labels": {
+          "challenge": "과제",
+          "solutions": "해결",
+          "results": "결과",
+          "benefits": "사업 성과",
+          "expected": "기대 효과",
+          "ongoing": "진행 중"
+        },
+        "items": [
+          {
+            "title": "하이테크 가스 감지 시스템",
+            "subtitle": "A사 가스 감지 시스템 구축",
+            "challenge": "다양한 가스 설비를 유연하게 연계하고, 실시간 가스·화재 감지 모니터링으로 제조 현장 안전 체계를 갖춰야 했습니다.",
+            "solutions": [
+              "화재·가스·온도 감지 센서 연동 가스 모니터링 시스템 구축",
+              "설비 알람 실시간 모니터링과 통계 분석으로 조기 대응·사전 예방 체계 구축",
+              "위험 감지와 적기 안내로 전사 위기 관리 시스템 구축"
+            ],
+            "results": [
+              "생산 단지 내 실시간 재해 요인 감지·통합 모니터링 운영",
+              "통합 데이터 모니터링과 분석으로 운영 효율 향상"
+            ],
+            "benefits": [
+              "운영 비용 연 50억 절감",
+              "운영 효율 50% 향상"
+            ]
+          },
+          {
+            "title": "선박엔진 시운전 모니터링 시스템",
+            "subtitle": "B사 엔진 시운전 관제에 Nexumm VX 도입",
+            "ongoing": true,
+            "challenge": "시운전 데이터 관리와 분석을 수기로 처리해 업무 부하가 컸고, 센서 태그 온라인 수집과 알람 설정, 최대 5년 데이터 보관이 필요했습니다.",
+            "solutions": [
+              "시운전 계측 센서 실시간 연계",
+              "시계열·비시계열 데이터 통합 관리",
+              "시운전 데이터 실시간 모니터링 시스템 구축",
+              "과거 데이터 분석으로 성능·이상 분석"
+            ],
+            "results": [
+              "시운전 데이터(시계열, 이벤트·알람) 디지털화",
+              "3D 기반 실시간 모니터링과 이상 징후 탐지",
+              "엔진 이상 원인 분석"
+            ],
+            "benefits": [
+              "비즈니스 대응력 강화",
+              "생산성과 운영 효율 향상",
+              "고객 신뢰성 강화",
+              "데이터 기반 경영 전환"
+            ]
+          }
+        ]
+      },
+      "records": {
+        "title": "구축 실적",
+        "items": [
+          {
+            "system": "Central Monitoring System",
+            "desc": "반도체 공장의 가스·전력·오폐수·초순수 등 Utility 통합 모니터링",
+            "version": "VX v1.0"
+          },
+          {
+            "system": "Gas Detection System",
+            "desc": "디스플레이 FAB의 일반가스·특수가스·화재 감지기 모니터링",
+            "version": "VX v1.0 → v2.0"
+          },
+          {
+            "system": "Smart Monitoring System",
+            "desc": "선박엔진 시운전 중 엔진 상태를 실시간 모니터링하고 AI로 이상 진단",
+            "version": "VX v2.0"
+          },
+          {
+            "system": "Nexumm LX for Warehouse Management",
+            "desc": "Nexumm Framework로 구축한 창고 관리 시스템(WMS)",
+            "version": "VX v2.0"
+          }
         ]
       }
     }

@@ -1,47 +1,31 @@
 "use client";
 
-import { CircleArrowUp } from "lucide-react";
-import { useEffect, useState } from "react";
+import { ArrowUp } from "lucide-react";
+import { useTranslations } from "next-intl";
+import { Button } from "@/components/ui/button";
+import { prefersReducedMotion, useScrolled } from "@/hooks/use-scrolled";
 
 const ScrollToTopButton = () => {
-  const [isScrolled, setIsScrolled] = useState(false);
+	const t = useTranslations("header");
+	const isVisible = useScrolled(600);
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const scrollY = window.scrollY;
-      setIsScrolled(scrollY > 600);
-    };
+	// 숨겨진 상태에서는 렌더링하지 않아 Tab 순서에서도 빠진다.
+	if (!isVisible) return null;
 
-    window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, []);
-
-  const handleClick = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  };
-
-  return (
-    <button
-      type="button"
-      onClick={handleClick}
-      aria-label="Scroll to top"
-      className="fixed right-8 bottom-10 z-30"
-    >
-      <div
-        className={`flex ${!isScrolled && "hidden"} h-9 w-9 cursor-pointer items-center justify-center rounded-full bg-ink opacity-85 md:h-12 md:w-12 xl:h-15 xl:w-15`}
-      >
-        <CircleArrowUp
-          className="scale-105 text-white md:scale-125 xl:scale-150"
-          aria-hidden="true"
-        />
-      </div>
-    </button>
-  );
+	return (
+		<Button
+			aria-label={t("scrollTop")}
+			className="fixed end-6 bottom-6 z-30"
+			onClick={() =>
+				window.scrollTo({
+					top: 0,
+					behavior: prefersReducedMotion() ? "auto" : "smooth",
+				})
+			}
+			size="icon-lg"
+		>
+			<ArrowUp />
+		</Button>
+	);
 };
 export default ScrollToTopButton;
