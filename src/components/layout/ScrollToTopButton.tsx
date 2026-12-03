@@ -9,7 +9,6 @@ const ScrollToTopButton = () => {
 	const t = useTranslations("header");
 	const isVisible = useScrolled(600);
 
-	// 숨겨진 상태에서는 렌더링하지 않아 Tab 순서에서도 빠진다.
 	if (!isVisible) return null;
 
 	return (

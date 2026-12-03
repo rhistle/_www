@@ -1,14 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
-import { rampBorder } from "@/lib/ramp";
 import { cn } from "@/lib/utils";
 
-/**
- * 여러 페이지가 함께 쓰는 구성 블록.
- * 카드 대신 1px 구분선과 12열 그리드로 내용을 나눈다.
- */
-
-/** 섹션 사이 전체 폭 구분선 */
 export const Band = ({ children }: { children: ReactNode }) => (
 	<div className="border-t">{children}</div>
 );
@@ -34,7 +27,6 @@ export const BulletList = ({
 	</ul>
 );
 
-/** dl 안에서 쓰는 작은 라벨 + 내용 */
 export const Field = ({
 	label,
 	children,
@@ -55,7 +47,6 @@ export type CompareItem = {
 	afterDesc: string;
 };
 
-/** 기존 방식 → 우리 방식을 한 행씩 짝지어 보여 준다. */
 export const CompareRows = ({
 	beforeLabel,
 	afterLabel,
@@ -109,10 +100,6 @@ export type Column = {
 	items?: string[];
 };
 
-/**
- * 나란히 놓인 열. numbered면 순서를 뜻하는 단계 번호를 붙이고 위쪽 선을 진하게 한다.
- * 열 수는 className(grid-cols-*)으로 정한다.
- */
 export const ColumnGrid = ({
 	items,
 	numbered = false,
@@ -126,13 +113,7 @@ export const ColumnGrid = ({
 }) => (
 	<ol className={cn("mt-12 grid gap-10 md:mt-16", className)}>
 		{items.map((item, i) => (
-			<li
-				className={cn(
-					"flex flex-col gap-4 pt-6",
-					numbered ? cn("border-t-2", rampBorder(i, items.length)) : "border-t",
-				)}
-				key={item.name}
-			>
+			<li className="flex flex-col gap-4 pt-6" key={item.name}>
 				{numbered && (
 					<p className="text-primary font-mono text-sm font-semibold">
 						{String(i + 1).padStart(2, "0")}
@@ -173,9 +154,8 @@ export const ColumnGrid = ({
 
 export type NameRow = { name: string; desc: string };
 
-/** 이름을 크게, 설명을 옆에 둔 행 목록 */
 export const NameRows = ({ items }: { items: NameRow[] }) => (
-	<ul className="mt-12 border-t md:mt-16">
+	<ul className="mt-12 md:mt-16">
 		{items.map((item) => (
 			<li
 				className="grid gap-3 border-b py-8 md:grid-cols-12 md:items-baseline md:gap-8"
@@ -200,20 +180,36 @@ export type Metric = {
 	source?: string;
 };
 
-/** 수치 목록. 숫자는 Geist Mono, 단위만 primary. */
+const lgGridCols = { 3: "lg:grid-cols-3", 4: "lg:grid-cols-4" } as const;
+
+const isRowEnd = (i: number, cols: number, count: number) =>
+	(i + 1) % cols === 0 || i === count - 1;
+
 export const MetricList = ({
 	items,
+	columns = 3,
 	sourceLabel,
 	className,
 }: {
 	items: Metric[];
+	columns?: 3 | 4;
 	sourceLabel?: string;
 	className?: string;
 }) => (
-	<ul className={cn("grid gap-y-10 sm:grid-cols-2", className)}>
-		{items.map((item) => (
+	<ul
+		className={cn(
+			"grid gap-y-10 sm:grid-cols-2 sm:gap-x-6",
+			lgGridCols[columns],
+			className,
+		)}
+	>
+		{items.map((item, i) => (
 			<li
-				className="border-chart-2 flex flex-col gap-3 border-t pt-6 sm:border-s sm:border-t-0 sm:ps-6 sm:pt-0"
+				className={cn(
+					"flex flex-col gap-2 sm:pe-6",
+					!isRowEnd(i, 2, items.length) && "sm:border-e",
+					isRowEnd(i, columns, items.length) ? "lg:border-e-0" : "lg:border-e",
+				)}
 				key={item.label}
 			>
 				<p className="flex items-baseline font-bold">

@@ -16,7 +16,7 @@ const SiteFooter = () => {
 
 	return (
 		<footer className="border-t py-10 md:py-16">
-			<div className="mx-auto flex max-w-7xl flex-col gap-8 px-8 text-sm md:text-base">
+			<div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 text-sm sm:px-8 md:text-base">
 				<div className="flex flex-col gap-6">
 					<p className="text-primary font-(family-name:--font-audiowide) text-3xl">
 						RHISTLE

@@ -14,7 +14,7 @@ export default async function OgImage() {
 				flexDirection: "column",
 				justifyContent: "center",
 				padding: "80px",
-				background: "#09090b", // zinc-950, 히어로와 같은 바탕
+				background: "#09090b",
 				color: "#fff",
 				position: "relative",
 			}}

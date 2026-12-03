@@ -30,7 +30,7 @@ web
 
 - 방문자는 대부분 업무 중에 데스크톱으로 사이트를 보고, 소개서를 내려받아 내부 보고에 쓴다. 모바일 방문도 지원해야 한다.
 - 한국어가 기본이고 영어를 지원한다(next-intl, `ko`/`en`).
-- 문의는 서버 액션으로 메일이 발송된다(카테고리, 이름, 회사, 연락처, 이메일, 내용).
+- 문의는 서버 액션으로 메일과 Slack 알림이 발송된다(문의 유형, 이름, 회사, 이메일, 연락처(선택), 내용). 개인정보 수집·이용 동의(필수)를 받는다.
 - 회사 연락처: 02-3018-5114, contact@rhistle.com, 서울 서초구 바우뫼로 160 현산빌딩 2층.
 
 ## Capabilities and Constraints
@@ -51,12 +51,11 @@ web
 
 - 연혁 2005~2025: `messages/*.json`의 `history`
 - 실적 수치(400+ / 50+ / 220+): `home.stats`
-- 성공 사례 3건(스마트팩토리 컨설팅, WMS 구축 등): `home.business`. 고객사명은 익명(예: "A 제조사")이다.
+- 성공 사례 4건(스마트팩토리 컨설팅, WMS 구축 등): `home.business`. 고객사명은 익명(예: "A 제조사")이다.
 - 파트너·협력사 로고 8개: `public/image`(현대오토에버, LG CNS, 포스코ICT, 삼성SDS, SK C&C, LS티라유텍, KPMG, PwC)
 - 인증 마크 3개: GS, INNOBIZ, KIBO
 - 소개서 PDF 4종(회사, CoreCode, Nexumm LX, Nexumm VX): `public/pdf`
-- 홈 히어로 영상 `public/hero.mp4`, 페이지 대표 사진(company, contact, corecode, nexumm), CoreCode 다이어그램 3장
-- **없는 것:** 고객 추천사, 실제 제품 화면 캡처(LX·VX), 실명 사례 상세, 가격 정보. 이런 내용은 지어내지 않는다.
+- **없는 것:** 고객 추천사, 제품 화면 캡처, 현장·제품 사진과 영상, 실명 사례 상세, 가격 정보. 이런 내용은 지어내지 않는다.
 
 ## Product Principles
 

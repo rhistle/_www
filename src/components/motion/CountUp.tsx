@@ -3,11 +3,8 @@
 import { useEffect, useState } from "react";
 import { useInView } from "react-intersection-observer";
 import { prefersReducedMotion } from "@/hooks/use-scrolled";
+import { cn } from "@/lib/utils";
 
-/**
- * 화면에 들어오면 0 → end로 센다. 처음부터 렌더링해 자리를 차지하므로 레이아웃이 밀리지 않는다.
- * 애니메이션 중인 숫자는 스크린리더에서 숨기고, 최종 값은 호출 측에서 sr-only로 제공한다.
- */
 const CountUp = ({
 	end,
 	duration,
@@ -38,7 +35,12 @@ const CountUp = ({
 	}, [inView, end, duration]);
 
 	return (
-		<span aria-hidden="true" className={className} ref={ref}>
+		<span
+			aria-hidden="true"
+			className={cn("inline-block text-end", className)}
+			ref={ref}
+			style={{ minWidth: `${String(end).length}ch` }}
+		>
 			{count}
 		</span>
 	);

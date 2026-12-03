@@ -1,6 +1,5 @@
 import { cn } from "@/lib/utils";
 
-/** 섹션 제목과 설명. 제목 위 작은 라벨(eyebrow)은 쓰지 않는다. */
 const SectionHeading = ({
 	title,
 	description,
@@ -15,7 +14,7 @@ const SectionHeading = ({
 			{title}
 		</h2>
 		{description && (
-			<p className="text-muted-foreground max-w-3xl break-keep md:text-lg">
+			<p className="text-muted-foreground break-keep md:text-lg">
 				{description}
 			</p>
 		)}

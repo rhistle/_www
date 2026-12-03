@@ -22,7 +22,6 @@ const partners = [
 	{ name: "PwC", image: pwcImg },
 ];
 
-/** 파트너 로고. 같은 크기의 칸에 로고를 같은 높이로 맞춰 둔다(실적 구간과 같은 1px 구분선). */
 const PartnerGrid = () => {
 	const t = useTranslations("home");
 

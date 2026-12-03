@@ -4,7 +4,6 @@ import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import ContactForm from "@/components/forms/ContactForm";
 import PageSection from "@/components/layout/PageSection";
-import { Band } from "@/components/sections/blocks";
 import PageHero from "@/components/sections/PageHero";
 import { buttonVariants } from "@/components/ui/button";
 import { brochures } from "@/lib/brochures";
@@ -29,7 +28,6 @@ export async function generateMetadata({
 
 type Step = { name: string; desc: string };
 
-/** 소개서 목록. CtaBand와 같은 파일 이름·표시 이름을 쓴다. */
 const brochureList = [
 	{ key: "company", href: brochures.company },
 	{ key: "corecode", href: brochures.corecode },
@@ -42,7 +40,6 @@ const ContactPage = () => {
 	const tCta = useTranslations("home.cta");
 	const steps = t.raw("intro.next.steps") as Step[];
 
-	// 연락처: 이메일·전화는 바로 걸 수 있는 링크로
 	const details = [
 		{
 			label: t("intro.emailLabel"),
@@ -66,51 +63,48 @@ const ContactPage = () => {
 				tagline={t("hero.tagline")}
 			/>
 
-			{/* 모바일에서는 소개 → 폼 → 흐름 순서, 넓은 화면에서는 폼이 오른쪽 두 줄을 차지한다. */}
-			<PageSection className="grid gap-16 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-12">
-				<div className="flex flex-col gap-10 lg:col-span-5">
-					<div className="flex flex-col gap-4">
-						<h2 className="text-3xl font-bold tracking-tight text-balance break-keep md:text-4xl xl:text-5xl">
-							{t("intro.title")}
-						</h2>
-						<p className="text-muted-foreground text-pretty break-keep md:text-lg">
-							{t("intro.description")}
-						</p>
-					</div>
-					<dl className="border-t">
-						{details.map((row) => (
-							<div
-								className="grid gap-1 border-b py-5 sm:grid-cols-[6rem_1fr] sm:gap-6"
-								key={row.label}
-							>
-								<dt className="text-muted-foreground text-sm font-semibold sm:pt-1">
-									{row.label}
-								</dt>
-								<dd className="text-lg font-semibold break-keep">
-									{row.href ? (
-										<a
-											className="hover:text-primary underline-offset-4 transition-colors hover:underline"
-											href={row.href}
-										>
-											{row.value}
-										</a>
-									) : (
-										row.value
-									)}
-								</dd>
-							</div>
-						))}
-					</dl>
+			<PageSection className="grid gap-12 lg:grid-cols-12 lg:grid-rows-[auto_auto_1fr] lg:gap-x-12 lg:gap-y-10">
+				<div className="flex flex-col gap-4 lg:col-span-5">
+					<h2 className="text-3xl font-bold tracking-tight text-balance break-keep md:text-4xl xl:text-5xl">
+						{t("intro.title")}
+					</h2>
+					<p className="text-muted-foreground text-pretty break-keep md:text-lg">
+						{t("intro.description")}
+					</p>
 				</div>
 
-				<div className="flex flex-col gap-6 lg:col-span-7 lg:row-span-2">
+				<div className="flex flex-col gap-6 lg:col-span-7 lg:row-span-3">
 					<h2 className="border-primary border-t-2 pt-6 text-2xl font-bold tracking-tight md:text-3xl">
 						{t("intro.formTitle")}
 					</h2>
 					<ContactForm />
 				</div>
 
-				{/* 문의 후 흐름. 순서가 있어 단계 색을 쓴다. */}
+				<dl className="lg:col-span-5">
+					{details.map((row) => (
+						<div
+							className="grid gap-1 border-b py-5 sm:grid-cols-[6rem_1fr] sm:gap-6"
+							key={row.label}
+						>
+							<dt className="text-muted-foreground text-sm font-semibold sm:pt-1">
+								{row.label}
+							</dt>
+							<dd className="text-lg font-semibold break-keep">
+								{row.href ? (
+									<a
+										className="hover:text-primary underline-offset-4 transition-colors hover:underline"
+										href={row.href}
+									>
+										{row.value}
+									</a>
+								) : (
+									row.value
+								)}
+							</dd>
+						</div>
+					))}
+				</dl>
+
 				<div className="flex flex-col gap-6 lg:col-span-5">
 					<h3 className="text-muted-foreground text-sm font-semibold">
 						{t("intro.next.title")}
@@ -137,8 +131,7 @@ const ContactPage = () => {
 				</div>
 			</PageSection>
 
-			{/* 소개서 내려받기 */}
-			<Band>
+			<div className="dark text-foreground bg-slate-900">
 				<PageSection className="grid gap-10 lg:grid-cols-12 lg:items-end">
 					<div className="flex flex-col gap-3 lg:col-span-5">
 						<h2 className="text-2xl font-bold tracking-tight md:text-3xl">
@@ -152,7 +145,7 @@ const ContactPage = () => {
 						{brochureList.map((b) => (
 							<li key={b.key}>
 								<a
-									className={buttonVariants({ variant: "outline", size: "lg" })}
+									className={buttonVariants({})}
 									download={tCta(`download.${b.key}`)}
 									href={b.href}
 								>
@@ -163,7 +156,7 @@ const ContactPage = () => {
 						))}
 					</ul>
 				</PageSection>
-			</Band>
+			</div>
 		</main>
 	);
 };

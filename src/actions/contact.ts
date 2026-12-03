@@ -9,14 +9,15 @@ import {
 	contactFields,
 } from "@/types/contact";
 
-// Messages are returned as i18n keys (relative to the "contact.form" namespace)
-// and translated on the client so feedback follows the viewer's locale.
 const contactSchema = z.object({
 	name: z.string().trim().min(1, "errors.name").max(20, "errors.nameMax"),
 	company: z.string().trim().min(1, "errors.company"),
 	email: z.email("errors.email"),
+	phone: z.string().trim().max(20, "errors.phoneMax"),
 	category: z.string().min(1, "errors.category"),
 	content: z.string().trim().min(10, "errors.content"),
+	privacy: z.literal("on", "errors.privacy"),
+	phoneConsent: z.string(),
 });
 
 const pickValues = (formData: FormData) =>
@@ -28,6 +29,7 @@ async function sendSlackMessage(payload: {
 	name: string;
 	company: string;
 	email: string;
+	phone: string;
 	category: string;
 	content: string;
 }) {
@@ -50,6 +52,7 @@ async function sendSlackMessage(payload: {
 					{ type: "mrkdwn", text: `*회사:*\n${payload.company}` },
 					{ type: "mrkdwn", text: `*카테고리:*\n${payload.category}` },
 					{ type: "mrkdwn", text: `*이메일:*\n${payload.email}` },
+					{ type: "mrkdwn", text: `*연락처:*\n${payload.phone || "-"}` },
 				],
 			},
 			{
@@ -79,19 +82,25 @@ export async function submitContact(
 	const values = pickValues(formData);
 	const validated = contactSchema.safeParse(values);
 
+	const fieldErrors: ContactFormState["fieldErrors"] = {};
 	if (!validated.success) {
-		const fieldErrors: ContactFormState["fieldErrors"] = {};
 		for (const issue of validated.error.issues) {
 			const field = issue.path[0] as ContactField;
 			fieldErrors[field] ??= issue.message;
 		}
+	}
+	if (values.phone.trim() && values.phoneConsent !== "on") {
+		fieldErrors.phoneConsent = "errors.phoneConsent";
+	}
+	if (!validated.success || Object.keys(fieldErrors).length > 0) {
 		return { status: "error", fieldErrors, values };
 	}
 
-	const { name, company, email, category, content } = validated.data;
+	const { name, company, email, phone, category, content } = validated.data;
 
 	const cleanName = stripHtml(name);
 	const cleanCompany = stripHtml(company);
+	const cleanPhone = stripHtml(phone);
 	const cleanCategory = stripHtml(category);
 	const cleanContent = stripHtml(content);
 	const htmlContent = cleanContent.replace(/\n/g, "<br/>");
@@ -121,6 +130,7 @@ export async function submitContact(
             <p><strong>회사:</strong> ${cleanCompany}</p>
             <p><strong>카테고리:</strong> ${cleanCategory}</p>
             <p><strong>이메일:</strong> ${email}</p>
+            <p><strong>연락처:</strong> ${cleanPhone || "-"}</p>
             <p><strong>내용:</strong></p>
             <p>
               ${htmlContent}
@@ -134,6 +144,7 @@ export async function submitContact(
 			name: cleanName,
 			company: cleanCompany,
 			email,
+			phone: cleanPhone,
 			category: cleanCategory,
 			content: cleanContent,
 		});

@@ -4,7 +4,6 @@ import { useTranslations } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import PageSection from "@/components/layout/PageSection";
 import {
-	Band,
 	BulletList,
 	type Column,
 	ColumnGrid,
@@ -47,7 +46,6 @@ type Industry = {
 };
 type Award = { year: string; name: string };
 
-/** 연혁 연도(최신순). 문구는 messages(history.entries.*)에 있다. */
 const years = [
 	"2025",
 	"2024",
@@ -87,7 +85,6 @@ const CompanyPage = () => {
 		<main>
 			<PageHero
 				aside={
-					// 배너 오른쪽의 핵심 수치
 					<dl className="grid grid-cols-2 gap-6 border-t pt-6">
 						{stats.map((stat) => (
 							<div className="flex flex-col gap-1" key={stat.label}>
@@ -107,7 +104,6 @@ const CompanyPage = () => {
 				tagline={t("hero.tagline")}
 			/>
 
-			{/* 한 문장 소개와 회사 개요 */}
 			<PageSection>
 				<div className="grid gap-12 lg:grid-cols-12 lg:gap-10">
 					<div className="flex flex-col gap-6 lg:col-span-8">
@@ -124,7 +120,7 @@ const CompanyPage = () => {
 							items={t.raw("overview.outline") as string[]}
 						/>
 					</div>
-					<dl className="border-t lg:col-span-4 lg:self-end">
+					<dl className="lg:col-span-4 lg:self-end">
 						{facts.map((fact) => (
 							<div
 								className="flex items-baseline justify-between gap-6 border-b py-4"
@@ -142,58 +138,54 @@ const CompanyPage = () => {
 				</div>
 			</PageSection>
 
-			{/* 비전·미션·가치. 어두운 면 하나로 페이지 가운데를 잡는다. */}
-			<section className="dark bg-background text-foreground">
-				<PageSection>
-					<SectionHeading
-						description={t("values.description")}
-						title={t("values.title")}
-					/>
-					<dl className="mt-12 border-t md:mt-16">
-						{(["vision", "mission"] as const).map((key) => (
-							<div
-								className="grid gap-3 border-b py-8 md:grid-cols-12 md:gap-8 md:py-10"
-								key={key}
-							>
-								<dt className="text-chart-1 font-mono text-sm font-semibold md:col-span-3 md:pt-2">
-									{t(`values.${key}.label`)}
-								</dt>
-								<dd className="text-2xl leading-snug font-bold tracking-tight text-balance break-keep md:col-span-9 md:text-4xl">
-									{t(`values.${key}.text`)}
-								</dd>
-							</div>
-						))}
-						<div className="grid gap-3 py-8 md:grid-cols-12 md:gap-8 md:py-10">
-							<dt className="text-chart-1 font-mono text-sm font-semibold md:col-span-3 md:pt-2">
-								{t("values.core.label")}
+			<PageSection>
+				<SectionHeading
+					description={t("values.description")}
+					title={t("values.title")}
+				/>
+				<dl className="mt-12 md:mt-16">
+					{(["vision", "mission"] as const).map((key) => (
+						<div
+							className="grid gap-3 border-b py-8 md:grid-cols-12 md:gap-8 md:py-10"
+							key={key}
+						>
+							<dt className="text-primary font-mono text-sm font-semibold md:col-span-3 md:pt-2">
+								{t(`values.${key}.label`)}
 							</dt>
-							<dd className="flex flex-col gap-6 md:col-span-9">
-								<ul className="flex flex-col gap-1">
-									{coreValues.map((value) => (
-										<li
-											className="text-2xl font-bold tracking-tight md:text-4xl"
-											key={value}
-										>
-											{value}
-										</li>
-									))}
-								</ul>
-								<p className="text-muted-foreground max-w-2xl text-pretty break-keep md:text-lg">
-									{t("values.core.text")}
-								</p>
+							<dd className="text-2xl leading-snug font-bold tracking-tight text-balance break-keep md:col-span-9 md:text-4xl">
+								{t(`values.${key}.text`)}
 							</dd>
 						</div>
-					</dl>
-				</PageSection>
-			</section>
+					))}
+					<div className="grid gap-3 border-b py-8 md:grid-cols-12 md:gap-8 md:py-10">
+						<dt className="text-primary font-mono text-sm font-semibold md:col-span-3 md:pt-2">
+							{t("values.core.label")}
+						</dt>
+						<dd className="flex flex-col gap-6 md:col-span-9">
+							<ul className="flex flex-col gap-1">
+								{coreValues.map((value) => (
+									<li
+										className="text-2xl font-bold tracking-tight md:text-4xl"
+										key={value}
+									>
+										{value}
+									</li>
+								))}
+							</ul>
+							<p className="text-muted-foreground max-w-2xl text-pretty break-keep md:text-lg">
+								{t("values.core.text")}
+							</p>
+						</dd>
+					</div>
+				</dl>
+			</PageSection>
 
-			{/* 제품 세 가지. 각 솔루션 페이지로 이어진다. */}
 			<PageSection>
 				<SectionHeading
 					description={t("products.description")}
 					title={t("products.title")}
 				/>
-				<ul className="mt-12 border-t md:mt-16">
+				<ul className="mt-12 md:mt-16">
 					{products.map((item) => {
 						const href = solutions.find((s) => s.id === item.id)?.href;
 						return (
@@ -235,135 +227,119 @@ const CompanyPage = () => {
 				</p>
 			</PageSection>
 
-			{/* 서비스 네 영역 */}
-			<Band>
-				<PageSection>
-					<SectionHeading
-						description={t("services.description")}
-						title={t("services.title")}
-					/>
-					<ColumnGrid
-						className="md:grid-cols-2 lg:grid-cols-4 lg:gap-6"
-						items={t.raw("services.items") as Column[]}
-					/>
-				</PageSection>
-			</Band>
+			<PageSection>
+				<SectionHeading
+					description={t("services.description")}
+					title={t("services.title")}
+				/>
+				<ColumnGrid
+					className="md:grid-cols-2 lg:grid-cols-4 lg:gap-6"
+					items={t.raw("services.items") as Column[]}
+				/>
+			</PageSection>
 
-			{/* 산업별 주요 특성과 추진 사업 */}
-			<Band>
-				<PageSection>
-					<SectionHeading
-						description={t("industry.description")}
-						title={t("industry.title")}
-					/>
-					<div className="mt-12 md:mt-16">
-						<div className="text-muted-foreground hidden gap-8 border-b pb-4 text-sm font-semibold lg:grid lg:grid-cols-12">
-							<p className="lg:col-span-4 lg:col-start-5">
-								{t("industry.traitsLabel")}
-							</p>
-							<p className="lg:col-span-4">{t("industry.projectsLabel")}</p>
-						</div>
-						<ul>
-							{industries.map((item) => (
-								<li
-									className="grid gap-6 border-b py-8 lg:grid-cols-12 lg:gap-8"
-									key={item.name}
-								>
-									<div className="flex flex-col gap-1 lg:col-span-4">
-										<h3 className="text-2xl font-bold tracking-tight break-keep md:text-3xl">
-											{item.name}
-										</h3>
-										<p className="text-primary font-mono text-sm">{item.en}</p>
-									</div>
-									<dl className="contents">
-										<div className="flex flex-col gap-2 lg:col-span-4">
-											<dt className="text-muted-foreground text-sm font-semibold lg:sr-only">
-												{t("industry.traitsLabel")}
-											</dt>
-											<dd>
-												<BulletList items={item.traits} />
-											</dd>
-										</div>
-										<div className="flex flex-col gap-2 lg:col-span-4">
-											<dt className="text-muted-foreground text-sm font-semibold lg:sr-only">
-												{t("industry.projectsLabel")}
-											</dt>
-											<dd>
-												<BulletList items={item.projects} />
-											</dd>
-										</div>
-									</dl>
-								</li>
-							))}
-						</ul>
+			<PageSection>
+				<SectionHeading
+					description={t("industry.description")}
+					title={t("industry.title")}
+				/>
+				<div className="mt-12 md:mt-16">
+					<div className="text-muted-foreground hidden gap-8 border-b pb-4 text-sm font-semibold lg:grid lg:grid-cols-12">
+						<p className="lg:col-span-4 lg:col-start-5">
+							{t("industry.traitsLabel")}
+						</p>
+						<p className="lg:col-span-4">{t("industry.projectsLabel")}</p>
 					</div>
-				</PageSection>
-			</Band>
-
-			{/* 인증과 특허 */}
-			<Band>
-				<PageSection>
-					<SectionHeading title={t("awards.title")} />
-					<ul className="mt-12 grid gap-10 sm:grid-cols-2 md:mt-16 lg:grid-cols-4 lg:gap-6">
-						{awards.map((item) => (
-							<li className="flex flex-col gap-3 border-t pt-6" key={item.name}>
-								<p className="text-primary font-mono text-sm font-semibold">
-									{item.year}
-								</p>
-								<p className="text-lg font-bold tracking-tight text-balance break-keep">
-									{item.name}
-								</p>
+					<ul>
+						{industries.map((item) => (
+							<li
+								className="grid gap-6 border-b py-8 lg:grid-cols-12 lg:gap-8"
+								key={item.name}
+							>
+								<div className="flex flex-col gap-1 lg:col-span-4">
+									<h3 className="text-2xl font-bold tracking-tight break-keep md:text-3xl">
+										{item.name}
+									</h3>
+									<p className="text-primary font-mono text-sm">{item.en}</p>
+								</div>
+								<dl className="contents">
+									<div className="flex flex-col gap-2 lg:col-span-4">
+										<dt className="text-muted-foreground text-sm font-semibold lg:sr-only">
+											{t("industry.traitsLabel")}
+										</dt>
+										<dd>
+											<BulletList items={item.traits} />
+										</dd>
+									</div>
+									<div className="flex flex-col gap-2 lg:col-span-4">
+										<dt className="text-muted-foreground text-sm font-semibold lg:sr-only">
+											{t("industry.projectsLabel")}
+										</dt>
+										<dd>
+											<BulletList items={item.projects} />
+										</dd>
+									</div>
+								</dl>
 							</li>
 						))}
 					</ul>
-				</PageSection>
-			</Band>
+				</div>
+			</PageSection>
 
-			{/* 연혁 */}
-			<Band>
-				<PageSection className="grid grid-cols-1 gap-6 md:grid-cols-2">
-					{/* 항상 sticky: inView에 따라 토글하면 화면이 튄다 */}
-					<div className="flex flex-col gap-4 self-start md:sticky md:top-24">
-						<h2 className="text-3xl font-bold break-keep md:text-4xl xl:text-5xl">
-							{tHistory("heading")}
-						</h2>
-						<p className="text-muted-foreground max-w-xs leading-relaxed">
-							{tHistory("description1")} {tHistory("description2")}
-						</p>
-					</div>
+			<PageSection>
+				<SectionHeading title={t("awards.title")} />
+				<ul className="mt-12 grid gap-10 sm:grid-cols-2 md:mt-16 lg:grid-cols-4 lg:gap-6">
+					{awards.map((item) => (
+						<li className="flex flex-col gap-3 border-t pt-6" key={item.name}>
+							<p className="text-primary font-mono text-sm font-semibold">
+								{item.year}
+							</p>
+							<p className="text-lg font-bold tracking-tight text-balance break-keep">
+								{item.name}
+							</p>
+						</li>
+					))}
+				</ul>
+			</PageSection>
 
-					<ol className="border-chart-1 flex flex-col gap-12 border-s py-2 ps-6">
-						{years.map((year, i) => (
-							<li className="relative" key={year}>
-								<span
-									aria-hidden="true"
-									// 최근 연도일수록 짙은 파랑(목록은 최신순)
-									className={cn(
-										"absolute -start-7.25 top-2.5 size-2 rounded-full",
-										rampBg(years.length - 1 - i, years.length),
-									)}
-								/>
-								<h3 className="font-mono text-2xl font-bold">
-									{tHistory(`entries.${year}.date`)}
-								</h3>
-								<ul className="text-muted-foreground mt-2 flex flex-col gap-2">
-									{(tHistory.raw(`entries.${year}.items`) as string[]).map(
-										(item) => (
-											<li className="leading-relaxed break-keep" key={item}>
-												{item}
-											</li>
-										),
-									)}
-								</ul>
-							</li>
-						))}
-					</ol>
-				</PageSection>
-			</Band>
+			<PageSection className="grid grid-cols-1 gap-6 md:grid-cols-2">
+				<div className="flex flex-col gap-4 self-start md:sticky md:top-24">
+					<h2 className="text-3xl font-bold break-keep md:text-4xl xl:text-5xl">
+						{tHistory("heading")}
+					</h2>
+					<p className="text-muted-foreground max-w-xs leading-relaxed">
+						{tHistory("description1")} {tHistory("description2")}
+					</p>
+				</div>
 
-			<Band>
-				<PartnerGrid />
-			</Band>
+				<ol className="border-chart-1 flex flex-col gap-12 border-s py-2 ps-6">
+					{years.map((year, i) => (
+						<li className="relative" key={year}>
+							<span
+								aria-hidden="true"
+								className={cn(
+									"absolute -inset-s-7.25 top-2.5 size-2 rounded-full",
+									rampBg(years.length - 1 - i, years.length),
+								)}
+							/>
+							<h3 className="font-mono text-2xl font-bold">
+								{tHistory(`entries.${year}.date`)}
+							</h3>
+							<ul className="text-muted-foreground mt-2 flex flex-col gap-2">
+								{(tHistory.raw(`entries.${year}.items`) as string[]).map(
+									(item) => (
+										<li className="leading-relaxed break-keep" key={item}>
+											{item}
+										</li>
+									),
+								)}
+							</ul>
+						</li>
+					))}
+				</ol>
+			</PageSection>
+
+			<PartnerGrid />
 
 			<CtaBand href={brochures.company} name="company" />
 		</main>

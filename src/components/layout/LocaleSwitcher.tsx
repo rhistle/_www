@@ -7,7 +7,6 @@ import {
 	DropdownMenu,
 	DropdownMenuContent,
 	DropdownMenuGroup,
-	DropdownMenuLabel,
 	DropdownMenuRadioGroup,
 	DropdownMenuRadioItem,
 	DropdownMenuTrigger,
@@ -29,14 +28,13 @@ const LocaleSwitcher = () => {
 		<DropdownMenu>
 			<DropdownMenuTrigger
 				render={
-					<Button aria-label={t("language")} size="icon-lg" variant="ghost" />
+					<Button aria-label={t("language")} variant="ghost">
+						<Globe />
+					</Button>
 				}
-			>
-				<Globe />
-			</DropdownMenuTrigger>
-			<DropdownMenuContent align="end">
+			/>
+			<DropdownMenuContent>
 				<DropdownMenuGroup>
-					<DropdownMenuLabel>{t("language")}</DropdownMenuLabel>
 					<DropdownMenuRadioGroup
 						onValueChange={(next: string) =>
 							router.replace(pathname, { locale: next })

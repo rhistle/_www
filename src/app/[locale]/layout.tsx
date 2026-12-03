@@ -18,7 +18,6 @@ const audiowide = localFont({
 	variable: "--font-audiowide",
 });
 
-// 숫자 표기용(통계, 기능 번호, 연혁 연도). 한글("2025년"의 "년")은 Pretendard로 폴백.
 const geistMono = localFont({
 	src: "../fonts/GeistMono-VariableFont_wght.woff2",
 	weight: "100 900",

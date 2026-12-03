@@ -6,20 +6,27 @@ import { useActionState, useEffect, useRef } from "react";
 import { submitContact } from "@/actions/contact";
 import { Alert, AlertTitle } from "@/components/ui/alert";
 import { Button } from "@/components/ui/button";
+import { Checkbox } from "@/components/ui/checkbox";
 import {
 	Field,
+	FieldContent,
 	FieldError,
 	FieldGroup,
 	FieldLabel,
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import {
-	NativeSelect,
-	NativeSelectOption,
-} from "@/components/ui/native-select";
+	Select,
+	SelectContent,
+	SelectGroup,
+	SelectItem,
+	SelectTrigger,
+	SelectValue,
+} from "@/components/ui/select";
 import { Spinner } from "@/components/ui/spinner";
 import { Textarea } from "@/components/ui/textarea";
 import type { ContactField, ContactFormState } from "@/types/contact";
+import PrivacyNoticeDialog from "./PrivacyNoticeDialog";
 
 const initialState: ContactFormState = { status: "idle" };
 const categories = ["solution", "support", "etc"] as const;
@@ -29,12 +36,14 @@ const ContactForm = () => {
 	const formRef = useRef<HTMLFormElement>(null);
 	const [state, action, pending] = useActionState(submitContact, initialState);
 
-	// React 19는 action 종료 후 uncontrolled 필드를 defaultValue로 초기화한다.
-	// 실패 시 서버가 돌려준 값을 defaultValue로 넣어 입력 내용이 사라지지 않게 한다.
+	const categoryItems = categories.map((c) => {
+		const label = t(`categories.${c}`);
+		return { value: label, label };
+	});
+
 	const values = state.values ?? {};
 	const errors = state.fieldErrors ?? {};
 
-	// 검증 실패 시 첫 번째 오류 필드로 포커스 이동
 	useEffect(() => {
 		if (!state.fieldErrors) return;
 		formRef.current
@@ -80,37 +89,58 @@ const ContactForm = () => {
 					</Field>
 				</FieldGroup>
 
-				<Field data-invalid={Boolean(errors.email)}>
-					<FieldLabel htmlFor="contact-email">{t("email")}</FieldLabel>
-					<Input
-						{...fieldProps("email")}
-						autoComplete="email"
-						required
-						type="email"
-					/>
-					{renderError("email")}
-				</Field>
+				<FieldGroup className="grid sm:grid-cols-2">
+					<Field data-invalid={Boolean(errors.email)}>
+						<FieldLabel htmlFor="contact-email">{t("email")}</FieldLabel>
+						<Input
+							{...fieldProps("email")}
+							autoComplete="email"
+							required
+							type="email"
+						/>
+						{renderError("email")}
+					</Field>
+					<Field data-invalid={Boolean(errors.phone)}>
+						<FieldLabel htmlFor="contact-phone">{t("phone")}</FieldLabel>
+						<Input
+							{...fieldProps("phone")}
+							autoComplete="tel"
+							maxLength={20}
+							type="tel"
+						/>
+						{renderError("phone")}
+					</Field>
+				</FieldGroup>
 
 				<Field data-invalid={Boolean(errors.category)}>
 					<FieldLabel htmlFor="contact-category">{t("category")}</FieldLabel>
-					<NativeSelect
-						{...fieldProps("category")}
-						className="w-full"
-						defaultValue={values.category ?? ""}
-						// <select>는 마운트 후 defaultValue 변경이 반영되지 않으므로 값이 바뀌면 다시 마운트한다.
+					<Select
+						defaultValue={values.category || null}
+						id="contact-category"
+						items={categoryItems}
 						key={values.category ?? ""}
+						name="category"
 						required
 					>
-						{/* NativeSelect는 옵션을 props로 넘기므로 모두 key를 단다 */}
-						<NativeSelectOption disabled key="placeholder" value="">
-							{t("categoryPlaceholder")}
-						</NativeSelectOption>
-						{categories.map((c) => (
-							<NativeSelectOption key={c} value={t(`categories.${c}`)}>
-								{t(`categories.${c}`)}
-							</NativeSelectOption>
-						))}
-					</NativeSelect>
+						<SelectTrigger
+							aria-describedby={
+								errors.category ? "contact-category-error" : undefined
+							}
+							aria-invalid={Boolean(errors.category)}
+							className="w-full"
+						>
+							<SelectValue placeholder={t("categoryPlaceholder")} />
+						</SelectTrigger>
+						<SelectContent>
+							<SelectGroup>
+								{categoryItems.map((item) => (
+									<SelectItem key={item.value} value={item.value}>
+										{item.label}
+									</SelectItem>
+								))}
+							</SelectGroup>
+						</SelectContent>
+					</Select>
 					{renderError("category")}
 				</Field>
 
@@ -124,6 +154,52 @@ const ContactForm = () => {
 						rows={8}
 					/>
 					{renderError("content")}
+				</Field>
+
+				<Field data-invalid={Boolean(errors.privacy)} orientation="horizontal">
+					<FieldContent>
+						<div className="flex items-center gap-2">
+							<Checkbox
+								aria-describedby={
+									errors.privacy ? "contact-privacy-error" : undefined
+								}
+								aria-invalid={Boolean(errors.privacy)}
+								defaultChecked={values.privacy === "on"}
+								id="contact-privacy"
+								key={values.privacy ?? ""}
+								name="privacy"
+								required
+							/>
+							<FieldLabel htmlFor="contact-privacy">{t("privacy")}</FieldLabel>
+							<PrivacyNoticeDialog notice="privacyNotice" />
+						</div>
+						{renderError("privacy")}
+					</FieldContent>
+				</Field>
+
+				<Field
+					data-invalid={Boolean(errors.phoneConsent)}
+					orientation="horizontal"
+				>
+					<FieldContent>
+						<div className="flex items-center gap-2">
+							<Checkbox
+								aria-describedby={
+									errors.phoneConsent ? "contact-phoneConsent-error" : undefined
+								}
+								aria-invalid={Boolean(errors.phoneConsent)}
+								defaultChecked={values.phoneConsent === "on"}
+								id="contact-phoneConsent"
+								key={values.phoneConsent ?? ""}
+								name="phoneConsent"
+							/>
+							<FieldLabel htmlFor="contact-phoneConsent">
+								{t("phoneConsent")}
+							</FieldLabel>
+							<PrivacyNoticeDialog notice="phoneNotice" />
+						</div>
+						{renderError("phoneConsent")}
+					</FieldContent>
 				</Field>
 			</FieldGroup>
 

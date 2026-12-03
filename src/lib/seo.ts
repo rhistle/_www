@@ -3,24 +3,20 @@ import type { Metadata } from "next";
 export const SITE_URL = "https://rhistle.com";
 export const SITE_NAME = "RHISTLE";
 
-/** 모든 페이지 공통 정적 타이틀(로케일별). */
 export const SITE_TITLE: Record<string, string> = {
 	ko: "스마트팩토리 컨설팅·구축 전문 IT기업 | 리슬",
 	en: "Smart Factory Consulting & Implementation IT Company | RHISTLE",
 };
 
-/** 로케일별 정적 타이틀(미지원 로케일은 ko로 폴백). */
 export function siteTitle(locale: string): string {
 	return SITE_TITLE[locale] ?? SITE_TITLE.ko;
 }
 
-/** 로케일별 절대 경로. ko는 prefix 없음(as-needed), en은 /en. */
 export function localizedPath(locale: string, path = ""): string {
 	const base = locale === "ko" ? SITE_URL : `${SITE_URL}/${locale}`;
 	return `${base}${path}`;
 }
 
-/** canonical + hreflang alternates (canonical은 ko 절대경로). */
 export function languageAlternates(path = "") {
 	return {
 		canonical: `${SITE_URL}${path}`,
@@ -32,7 +28,6 @@ export function languageAlternates(path = "") {
 	};
 }
 
-/** 페이지 metadata 공통 빌더. */
 export function buildMetadata(params: {
 	locale: string;
 	path?: string;
@@ -61,7 +56,6 @@ export function buildMetadata(params: {
 	};
 }
 
-/** 조직 정보 구조화 데이터(JSON-LD). 검색 결과 노출/지식패널용. */
 export function organizationJsonLd(locale: string) {
 	return {
 		"@context": "https://schema.org",

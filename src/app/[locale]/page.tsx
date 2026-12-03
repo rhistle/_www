@@ -11,11 +11,10 @@ import SectionHeading from "@/components/sections/SectionHeading";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { brochures } from "@/lib/brochures";
-import { fadeUp, heroEase } from "@/lib/motion";
+import { delay, drawLine, fadeUp, riseUp } from "@/lib/motion";
 import { solutions } from "@/lib/solutions";
 import { cn } from "@/lib/utils";
 
-/** 솔루션 목록의 구분선이 그려지기 시작하는 시점과 행 사이 간격(초) */
 const LINE_START = 0.6;
 const ROW_GAP = 0.12;
 
@@ -25,7 +24,6 @@ const stats = [
 	{ id: "projects", end: 220 },
 ] as const;
 
-// 사례 문구는 messages(home.business.*)에 있고 여기서는 키만 쓴다.
 const cases = ["Case 01", "Case 02", "Case 03", "Case 04"];
 
 const HomePage = () => {
@@ -36,18 +34,12 @@ const HomePage = () => {
 
 	const slogan = home("hero.subtitle");
 	const words = slogan.split(" ");
-	// 쉼표 뒤 구절(Benefit All.)은 chart-1로 강조한다.
 	const comma = words.findIndex((w) => w.endsWith(","));
 
 	return (
 		<main>
-			{/* 헤더와 같은 .dark 스코프: shadcn 토큰이 어두운 값으로 바뀐다 */}
-			<section className="dark bg-background text-foreground relative overflow-hidden">
+			<section className="dark text-foreground relative overflow-hidden bg-slate-900">
 				<div className="relative mx-auto flex max-w-7xl flex-col gap-16 px-4 pt-36 pb-10 sm:px-8 md:gap-24 md:pt-48 md:pb-14">
-					{/*
-					 * 슬로건은 단어 단위로 아래에서 올라오고(마스크 안에서), 설명과 버튼이 뒤따른다.
-					 * MotionProvider의 reducedMotion="user"로 모션 축소 설정에서는 이동 없이 나타난다.
-					 */}
 					<div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-12">
 						<h1
 							aria-label={slogan}
@@ -58,91 +50,80 @@ const HomePage = () => {
 								<Fragment key={`${word}-${i}`}>
 									<span
 										aria-hidden="true"
-										className="-my-[0.25em] inline-block overflow-hidden py-[0.25em] align-bottom"
+										className="my-[-0.25em] inline-block overflow-hidden py-[0.25em] align-bottom"
 									>
-										<m.span
-											animate={{ y: 0 }}
+										<span
 											className={cn(
 												"inline-block",
 												comma >= 0 && i > comma && "text-chart-1",
+												riseUp,
 											)}
-											initial={{ y: "135%" }}
-											transition={{
-												duration: 0.9,
-												delay: 0.1 + i * 0.07,
-												ease: heroEase,
-											}}
+											style={delay(0.1 + i * 0.07)}
 										>
 											{word}
-										</m.span>
+										</span>
 									</span>
-									{/* 단어 사이 공백은 inline-block 밖에 둬야 줄바꿈·간격이 유지된다 */}
 									{i < words.length - 1 && " "}
 								</Fragment>
 							))}
 						</h1>
 
-						<m.div
-							className="flex flex-col gap-6 lg:col-span-4"
-							{...fadeUp(0.45)}
+						<div
+							className={cn("flex flex-col gap-6 lg:col-span-4", fadeUp)}
+							style={delay(0.45)}
 						>
-							<p className="text-muted-foreground text-lg text-pretty break-keep">
+							<p className="text-lg text-pretty break-keep md:text-xl">
 								{home("hero.title")}
 							</p>
 							<div className="flex flex-wrap gap-3">
-								<Link
-									className={buttonVariants({ size: "lg" })}
-									href="/contact"
-								>
+								<Link className={buttonVariants()} href="/contact">
 									{header("contact")}
 									<ArrowRight aria-hidden="true" data-icon="inline-end" />
 								</Link>
 								<Link
-									className={buttonVariants({ variant: "outline", size: "lg" })}
+									className={buttonVariants({
+										variant: "secondary",
+									})}
 									href="/company"
 								>
 									{header("company")}
 								</Link>
 							</div>
-						</m.div>
+						</div>
 					</div>
 
-					{/*
-					 * 솔루션 목록. 세 솔루션을 화면 폭 전체의 큰 행으로 나란히 둔다.
-					 * 등장: 구분선이 왼쪽부터 그려지고 행이 차례로 올라온다. 이후 각 행의 "입력 → 결과" 선 위로 데이터 펄스가 주기적으로 흐른다.
-					 * 한 행에 마우스를 올리거나 포커스하면 나머지 행이 물러나고, 그 행의 선이 채워진다.
-					 */}
 					<nav aria-label={flow("label")}>
 						<ul className="group/list relative">
-							<m.span
-								animate={{ scaleX: 1 }}
+							<span
 								aria-hidden="true"
-								className="bg-border pointer-events-none absolute inset-x-0 top-0 h-px origin-left"
-								initial={{ scaleX: 0 }}
-								transition={{ duration: 1, delay: LINE_START, ease: heroEase }}
+								className={cn(
+									"bg-border pointer-events-none absolute inset-x-0 top-0 h-px origin-left",
+									drawLine,
+								)}
+								style={delay(LINE_START)}
 							/>
 							{solutions.map((s, i) => {
 								const rowDelay = LINE_START + 0.1 + i * ROW_GAP;
 								return (
 									<li className="relative" key={s.id}>
-										<m.span
-											animate={{ scaleX: 1 }}
+										<span
 											aria-hidden="true"
-											className="bg-border pointer-events-none absolute inset-x-0 bottom-0 h-px origin-left"
-											initial={{ scaleX: 0 }}
-											transition={{
-												duration: 1,
-												delay: rowDelay,
-												ease: heroEase,
-											}}
+											className={cn(
+												"bg-border pointer-events-none absolute inset-x-0 bottom-0 h-px origin-left",
+												drawLine,
+											)}
+											style={delay(rowDelay)}
 										/>
 										<Link
 											className="group/row focus-visible:ring-ring/50 block transition-opacity duration-300 outline-none group-hover/list:opacity-40 hover:opacity-100 focus-visible:opacity-100 focus-visible:ring-3 motion-reduce:transition-none"
 											href={s.href}
 										>
-											<m.span
-												className="flex flex-col gap-2 py-6 md:grid md:grid-cols-12 md:items-center md:gap-8 md:py-8"
-												{...fadeUp(rowDelay + 0.1)}
+											<span
+												className={cn(
+													"flex flex-col gap-2 py-6 md:grid md:grid-cols-12 md:items-center md:gap-8 md:py-8",
+													fadeUp,
+												)}
+												style={delay(rowDelay + 0.1)}
 											>
 												<span className="flex items-center justify-between gap-4 md:col-span-5">
 													<span className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">
@@ -162,9 +143,7 @@ const HomePage = () => {
 														aria-hidden="true"
 														className="bg-border relative h-px flex-1 overflow-hidden"
 													>
-														{/* 호버 시 왼쪽부터 채워지는 선 */}
 														<span className="bg-chart-2 absolute inset-0 origin-left scale-x-0 transition-transform duration-500 ease-out group-hover/row:scale-x-100 group-focus-visible/row:scale-x-100 motion-reduce:transition-none" />
-														{/* 주기적으로 흐르는 데이터 펄스: 선 길이의 1/5짜리 조각이 왼쪽 밖에서 오른쪽 끝까지. 모션 축소 설정에서는 숨긴다. */}
 														<m.span
 															animate={{ x: ["-100%", "500%"] }}
 															className="via-chart-1 absolute inset-y-0 left-0 w-1/5 bg-linear-to-r from-transparent to-transparent motion-reduce:hidden"
@@ -173,8 +152,6 @@ const HomePage = () => {
 																duration: 1.4,
 																delay: 2 + i * 0.5,
 																ease: "easeInOut",
-																repeat: Number.POSITIVE_INFINITY,
-																repeatDelay: 2.6,
 															}}
 														/>
 													</span>
@@ -186,7 +163,7 @@ const HomePage = () => {
 														className="text-foreground size-5 shrink-0 transition-transform duration-300 group-hover/row:translate-x-1 motion-reduce:transition-none"
 													/>
 												</span>
-											</m.span>
+											</span>
 										</Link>
 									</li>
 								);
@@ -196,8 +173,7 @@ const HomePage = () => {
 				</div>
 			</section>
 
-			{/* 실적 수치 */}
-			<section className="border-b">
+			<section>
 				<div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 py-20 sm:px-8 md:py-28 lg:grid-cols-12 lg:items-end">
 					<h2 className="text-3xl leading-tight font-bold text-balance break-keep md:text-4xl lg:col-span-5">
 						{home("stats.first")}
@@ -233,14 +209,10 @@ const HomePage = () => {
 				</div>
 			</section>
 
-			{/*
-			 * 성공 사례. 카드 대신 한 사례를 한 행으로 둔다.
-			 * 왼쪽: 사례 이름, 가운데: 과제와 해결, 오른쪽: 사업 성과(가장 크게)와 결과.
-			 */}
 			<PageSection>
 				<SectionHeading title={business("title")} />
 
-				<ol className="mt-12 border-t md:mt-16">
+				<ol className="mt-12 md:mt-16">
 					{cases.map((id) => (
 						<li
 							className="grid gap-8 border-b py-10 md:py-14 lg:grid-cols-12 lg:gap-10"
