@@ -2,10 +2,6 @@ import { ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
-export const Band = ({ children }: { children: ReactNode }) => (
-	<div className="border-t">{children}</div>
-);
-
 export const BulletList = ({
 	items,
 	className,
