@@ -24,6 +24,7 @@
 - **Node.js 24**
 - **pnpm** — `package.json`의 `devEngines`에 버전이 명시되어 있어 Corepack 사용 시 자동으로 맞춰집니다.
 - **[Infisical CLI](https://infisical.com/docs/cli/overview)** — 개발 서버 실행에 필요합니다.
+
   ```
   # Windos
   winget install infisical
@@ -70,12 +71,12 @@ pnpm dev
 
 ## 스크립트 (Scripts)
 
-| 명령어 | 설명 |
-| --- | --- |
-| `pnpm dev` | 개발 서버 실행 (Infisical `dev` 환경변수 주입) |
-| `pnpm build` | 프로덕션 빌드 |
-| `pnpm start` | 빌드 결과물 실행 |
-| `pnpm check` | Biome 린트 + 포맷 검사 및 자동 수정 (`./src`) |
+| 명령어       | 설명                                           |
+| ------------ | ---------------------------------------------- |
+| `pnpm dev`   | 개발 서버 실행 (Infisical `dev` 환경변수 주입) |
+| `pnpm build` | 프로덕션 빌드                                  |
+| `pnpm start` | 빌드 결과물 실행                               |
+| `pnpm check` | Biome 린트 + 포맷 검사 및 자동 수정 (`./src`)  |
 
 ---
 
@@ -83,11 +84,11 @@ pnpm dev
 
 Infisical에서 관리되며, 로컬에 `.env` 파일을 만들 필요는 없습니다.
 
-| 변수 | 용도 |
-| --- | --- |
-| `MAIL_USER` | 문의 메일 발송 계정 및 수신 주소 |
-| `MAIL_PASS` | 문의 메일 발송 계정 비밀번호 |
-| `SLACK_WEBHOOK_URL` | 문의 접수 시 Slack 알림 |
+| 변수                | 용도                             |
+| ------------------- | -------------------------------- |
+| `MAIL_USER`         | 문의 메일 발송 계정 및 수신 주소 |
+| `MAIL_PASS`         | 문의 메일 발송 계정 비밀번호     |
+| `SLACK_WEBHOOK_URL` | 문의 접수 시 Slack 알림          |
 
 ---
 
